@@ -1,6 +1,6 @@
-# Navigation
+## Navigation
 
-<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups">
   <colgroup>
     <col  class="left" />
     <col  class="left" />
