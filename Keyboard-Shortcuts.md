@@ -1,16 +1,20 @@
 ## Navigation
 
-<table border="2" cellspacing="0" cellpadding="6" rules="groups"  frame="void">
+<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
+
+
   <colgroup>
     <col  class="left" />
+
     <col  class="left" />
   </colgroup>
-  <tbody>
+  <thead>
     <tr>
-      <td class="left">Command</td>
-      <td class="left">Shortcut</td>
+      <th scope="col" class="left">Command</th>
+      <th scope="col" class="left">Shortcut</th>
     </tr>
-
+  </thead>
+  <tbody>
     <tr>
       <td class="left">Move to next chat</td>
       <td class="left">Ctrl + Tab</td>
