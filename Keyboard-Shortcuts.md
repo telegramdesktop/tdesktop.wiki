@@ -26,6 +26,11 @@
     </tr>
 
     <tr>
+      <td class="left">Move to next chat</td>
+      <td class="left">Alt + Arrow Down</td>
+    </tr>
+
+    <tr>
       <td class="left">Move to previous chat</td>
       <td class="left">Ctrl + Shift + Tab</td>
     </tr>
@@ -33,6 +38,10 @@
     <tr>
       <td class="left">Move to previous chat</td>
       <td class="left">Ctrl + PageUp</td>
+    </tr>
+    <tr>
+      <td class="left">Move to previous chat</td>
+      <td class="left">Ctrl + Arrow Up</td>
     </tr>
   </tbody>
 </table>
