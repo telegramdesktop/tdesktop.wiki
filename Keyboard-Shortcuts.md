@@ -41,7 +41,7 @@
     </tr>
     <tr>
       <td class="left">Move to previous chat</td>
-      <td class="left">Ctrl + Arrow Up</td>
+      <td class="left">Alt + Arrow Up</td>
     </tr>
   </tbody>
 </table>
