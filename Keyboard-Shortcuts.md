@@ -48,7 +48,7 @@
       <td class="left">Ctrl + F</td>
     </tr>
     <tr>
-      <td class="left">Exit display of current chat/channel.</td>
+      <td class="left">Exit display of current chat/channel</td>
       <td class="left">Alt + Arrow Up</td>
     </tr>
     <tr>
