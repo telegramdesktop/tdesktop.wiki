@@ -43,5 +43,17 @@
       <td class="left">Move to previous chat</td>
       <td class="left">Alt + Arrow Up</td>
     </tr>
+    <tr>
+      <td class="left">Search Telegram</td>
+      <td class="left">Ctrl + F</td>
+    </tr>
+    <tr>
+      <td class="left">Exit display of current chat/channel.</td>
+      <td class="left">Alt + Arrow Up</td>
+    </tr>
+    <tr>
+      <td class="left">Delete currently selected message</td>
+      <td class="left">Delete</td>
+    </tr>
   </tbody>
 </table>
