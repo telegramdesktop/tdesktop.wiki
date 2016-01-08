@@ -44,8 +44,12 @@
       <td class="left">Alt + Arrow Up</td>
     </tr>
     <tr>
-      <td class="left">Search Telegram</td>
+      <td class="left">Search selected chat</td>
       <td class="left">Ctrl + F</td>
+    </tr>
+    <tr>
+      <td class="left">Exit selected chat and search Telegram</td>
+      <td class="left">Esc</td>
     </tr>
     <tr>
       <td class="left">Exit display of current chat/channel</td>
