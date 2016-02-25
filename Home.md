@@ -1,1 +1,3 @@
-Welcome to the tdesktop wiki!
+Welcome to the official Telegram Desktop wiki!
+
+Please see [Keyboard Shortcuts](https://github.com/telegramdesktop/tdesktop/wiki/Keyboard-Shortcuts) page to learn about easy navigation using your keyboard.
