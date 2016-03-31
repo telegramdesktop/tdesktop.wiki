@@ -59,5 +59,17 @@
       <td class="left">Delete currently selected message</td>
       <td class="left">Delete</td>
     </tr>
+    <tr>
+      <td class="left">Quit Telegram</td>
+      <td class="left">Ctrl + Q</td>
+    </tr>
+    <tr>
+      <td class="left">Lock Telegram (if Local Password is set)</td>
+      <td class="left">Ctrl + L</td>
+    </tr>
+    <tr>
+      <td class="left">Iconifie (Minimize) Telegram</td>
+      <td class="left">Ctrl + M</td>
+    </tr>
   </tbody>
 </table>
