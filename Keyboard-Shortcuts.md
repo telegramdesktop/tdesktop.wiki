@@ -68,8 +68,12 @@
       <td class="left">Ctrl + L</td>
     </tr>
     <tr>
-      <td class="left">Iconifie (Minimize) Telegram</td>
+      <td class="left">Iconify (Minimize) Telegram</td>
       <td class="left">Ctrl + M</td>
+    </tr>
+    <tr>
+      <td class="left">Iconify (Minimize) Telegram to System Tray</td>
+      <td class="left">Ctrl + W</td>
     </tr>
   </tbody>
 </table>
