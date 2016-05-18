@@ -7,6 +7,7 @@ I couldn't find any forum to discuss these issues so I note them here for other 
 
 * Qt
  * Failed in:
+
 > D:\TBuild\Libraries\qt5_6_0>cd qtbase && git apply ../../../tdesktop/Telegram/Pa
 tches/qtbase_5_6_0.diff && cd ..
 ../../../tdesktop/Telegram/Patches/qtbase_5_6_0.diff:12: trailing whitespace.
