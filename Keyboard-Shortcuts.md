@@ -75,5 +75,9 @@
       <td class="left">Iconify (Minimize) Telegram to System Tray</td>
       <td class="left">Ctrl + W</td>
     </tr>
+    <tr>
+      <td class="left">Edit Previous Message</td>
+      <td class="left">Arrow Up</td>
+    </tr>
   </tbody>
 </table>
