@@ -1,6 +1,6 @@
 ## Navigation
 
-<table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
+<table border="0" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
 
 
   <colgroup>
