@@ -1,4 +1,4 @@
-_This reference wiki is a community work in progress. Your contributions are welcome._
+_This reference wiki is [a community work in progress](https://github.com/telegramdesktop/tdesktop/issues/2809). Your contributions are welcome._
 
 This is a help reference for Telegram Desktop themes. You can find new themes in the [Desktop Themes Channel](https://t.me/themes). You can also share and exchange themes with your friends by simply sending and receiving them as regular files in the Telegram client.
 
