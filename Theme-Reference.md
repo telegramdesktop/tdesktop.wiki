@@ -2,7 +2,9 @@ This is a reference for creating Telegram Desktop themes. Some general introduct
 
 # Color Constants
 
-The standard list of color constants (shown below) define colors for user interface components of Telegram Desktop. The color of a constant is defined in hexadecimal format with RGB or RGBA notation. The A in RGBA stands for alpha, which defines the amount of transparency.
+The standard list of color constants (shown below) define colors for user interface components of Telegram Desktop. The default colors are defined in the [default theme color file](https://github.com/telegramdesktop/tdesktop/blob/master/Telegram/Resources/default.tdesktop-theme).
+
+The color of a constant is defined in hexadecimal format with RGB or RGBA notation. The A in RGBA stands for alpha, which defines the amount of transparency.
 
     activeButtonBgOver: #00a32b; //RGB
     msgStickerOverlay: #2223237f; //RGBA
@@ -705,6 +707,11 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left"></td>
     </tr>
     <tr>
+      <td class="left">historyReplyIconFg</td>
+      <td class="left"></td>
+      <td class="left"></td>
+    </tr>
+    <tr>
       <td class="left">historyScrollBarBg</td>
       <td class="left">Scrollbar (history view) background</td>
       <td class="left"></td>
@@ -1335,6 +1342,11 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left"></td>
     </tr>
     <tr>
+      <td class="left">msgImgReplyBarColor</td>
+      <td class="left"></td>
+      <td class="left"></td>
+    </tr>
+    <tr>
       <td class="left">msgInBg</td>
       <td class="left">Incoming message background</td>
       <td class="left"></td>
@@ -1822,11 +1834,6 @@ Beyond the standard list, custom constants can also be defined for easy referenc
     <tr>
       <td class="left">titleFg</td>
       <td class="left">Inactive title bar text (Mac)</td>
-      <td class="left"></td>
-    </tr>
-    <tr>
-      <td class="left">titleFgActive</td>
-      <td class="left"></td>
       <td class="left"></td>
     </tr>
     <tr>
