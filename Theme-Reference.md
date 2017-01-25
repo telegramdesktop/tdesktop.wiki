@@ -1,10 +1,24 @@
 This is a reference for creating Telegram Desktop themes. Some general introduction to be added later...
 
-# Constants
+# Color Constants
 
-## Guide
+The standard list of color constants (shown below) define colors for user interface components of Telegram Desktop. The color of a constant is defined in hexadecimal format with RGB or RGBA notation. The A in RGBA stands for alpha, which defines the amount of transparency.
 
-## Reference
+    activeButtonBgOver: #00a32b; //RGB
+    msgStickerOverlay: #2223237f; //RGBA
+
+A constant can reuse the color defined for another constant:
+
+    windowActiveTextFg: #15cd7d;
+    msgInServiceFg: windowActiveTextFg;
+
+Beyond the standard list, custom constants can also be defined for easy reference and constant reuse:
+
+    COLOR_GREEN_LIGHT: #15cd7d;
+    windowBoldFgOver: COLOR_GREEN_LIGHT;
+    menuIconFgOver: COLOR_GREEN_LIGHT;
+
+## Standard Color Constants
 
 <table border="0" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
   <thead>
