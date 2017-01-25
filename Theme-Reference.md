@@ -39,7 +39,7 @@ A constant can reuse the color defined for another constant:
     windowActiveTextFg: #15cd7d;
     msgInServiceFg: windowActiveTextFg;
 
-Beyond the standard list, custom constants can also be defined for easy reference and constant reuse:
+Beyond the standard list, custom constants can also be defined for easy reference and reuse:
 
     COLOR_GREEN_LIGHT: #15cd7d;
     windowBoldFgOver: COLOR_GREEN_LIGHT;
