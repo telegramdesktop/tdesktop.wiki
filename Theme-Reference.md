@@ -1,6 +1,16 @@
-This is a help reference for Telegram Desktop themes. _**Note:** This is a work in progress. Your contributions are welcome._
+_This reference wiki is a community work in progress. Your contributions are welcome._
 
-# Creating a Theme
+This is a help reference for Telegram Desktop themes. You can find new themes in the [Desktop Themes Channel](https://t.me/themes). You can also share and exchange themes with your friends by simply sending and receiving them as regular files in the Telegram client.
+
+# Applying a Theme
+
+To apply a theme, download the theme in the _Telegram Desktop_ client and click on it within the client window. In the _Theme Preview_ window, click the **Apply This Theme** button and then the **Keep Changes** button.
+
+If you downloaded the theme from an external source, upload the theme in the _Telegram Desktop_ client (any chat; perhaps in your own chat), download it again in the client, and click on it within the client window.
+
+You can also apply a theme by visiting _Settings_ and clicking on **Choose from file** in the _Chat background_ section. Open the `.tdesktop-theme` file here to load the theme. **Tip:** If you load a theme this way, it is reloaded each time you launch the app. This maybe helpful if you're making changes to the theme.
+
+# Creating a New Theme
 
 To create a theme with just a color scheme, you only need a single text file with the extension `.tdesktop-theme` (instead of `.txt`). The text is a list of color constants and their defined colors.
 
