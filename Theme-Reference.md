@@ -1,4 +1,19 @@
-This is a reference for creating Telegram Desktop themes. Some general introduction to be added later...
+This is a help reference for Telegram Desktop themes. _**Note:** This is a work in progress. Your contributions are welcome._
+
+# Creating a Theme
+
+To create a theme with just a color scheme, you only need a single text file with the extension `.tdesktop-theme` (instead of `.txt`). The text is a list of color constants and their defined colors.
+
+To create a theme with a background image included you should put two files in a ZIP archive:
+
+1. The color scheme in a text file. This file should be named `colors.tdesktop-theme`.
+1. The background image in JPEG or PNG format. It can be named `background.jpg`, `background.png`, `tiled.jpg` or `tiled.png`. You should name it `background` if you'd like it not to be tiled, or `tiled` if you'd like it to be tiled.
+
+After that you need to change the extension of your ZIP archive from `.zip` to `.tdesktop-theme`, so you'll have:
+
+    mytheme.tdesktop-theme (a ZIP archive)
+    |-colors.tdesktop-theme (a text file)
+    '-background.jpg (or tiled.jpg, background.png, tiled.png)
 
 # Color Constants
 
