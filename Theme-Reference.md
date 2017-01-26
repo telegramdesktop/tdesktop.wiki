@@ -68,11 +68,11 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Primary button background color (and active chat) - Press & hold </td>
     </tr>
     <tr>
-      <td class="left">activeButtonFg</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22336569/a63109a8-e41d-11e6-9463-12da99518ab7.png">activeButtonFg</a></td>
       <td class="left">Currently selected button text</td>
     </tr>
     <tr>
-      <td class="left">activeButtonFgOver</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22336570/a637a128-e41d-11e6-824b-f9b96fd5db1a.png">activeButtonFgOver</a></td>
       <td class="left">Mouse over currently selected button text</td>
     </tr>
     <tr>
@@ -84,7 +84,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Counter color on primary button (hover)</td>
     </tr>
     <tr>
-      <td class="left">activeLineFg</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22336571/a63d6194-e41d-11e6-8b74-47bebb18ef0c.png">activeLineFg</a></td>
       <td class="left">Active input field line color (normal)</td>
     </tr>
     <tr>
