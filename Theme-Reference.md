@@ -1959,7 +1959,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
     <tr>
       <td class="left">windowBgRipple</td>
       <td class="left">Inactive chat in chats list (press & hold)</td>
-      <td class="left"></td>
+      <td class="left"><a target="_blank" href="https://cloud.githubusercontent.com/assets/6047296/22325403/cbf0bfe2-e3e8-11e6-847a-8f5459f46c9f.png">View</a></td>
     </tr>
     <tr>
       <td class="left">windowBoldFg</td>
@@ -1984,7 +1984,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
     <tr>
       <td class="left">windowFgOver</td>
       <td class="left">black: fallback for over text color</td>
-      <td class="left"></td>
+      <td class="left">?</td>
     </tr>
     <tr>
       <td class="left">windowShadowFg</td>
