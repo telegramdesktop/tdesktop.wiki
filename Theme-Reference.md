@@ -56,15 +56,15 @@ Beyond the standard list, custom constants can also be defined for easy referenc
   </thead>
   <tbody>
     <tr>
-      <td class="left">activeButtonBg</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22335151/7a9e765e-e418-11e6-8d55-ffc409bf0901.png">activeButtonBg</a></td>
       <td class="left">Currently selected button background</td>
     </tr>
     <tr>
-      <td class="left">activeButtonBgOver</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22335152/7ac3d0b6-e418-11e6-9287-25ea428acee6.png">activeButtonBgOver</a></td>
       <td class="left">Mouse over currently selected button background</td>
     </tr>
     <tr>
-      <td class="left">activeButtonBgRipple</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22335153/7af74770-e418-11e6-8eda-cfb3f1a9eda6.png">activeButtonBgRipple</a></td>
       <td class="left">Primary button background color (and active chat) - Press & hold </td>
     </tr>
     <tr>
@@ -1384,7 +1384,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Search results text color</td>
     </tr>
     <tr>
-      <td class="left">shadowFg</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22335155/7b0f4e92-e418-11e6-8032-926761cf216d.png">shadowFg</a></td>
       <td class="left">Internal border shadows</td>
     </tr>
     <tr>
@@ -1560,7 +1560,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left"></td>
     </tr>
     <tr>
-      <td class="left">windowActiveTextFg</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22333709/6b4537ca-e412-11e6-89ae-359f9a2626ba.png">windowActiveTextFg</a></td>
       <td class="left">Online status, links, recording cancel, etc</td>
     </tr>
     <tr>
@@ -1600,7 +1600,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">black: fallback for over text color</td>
     </tr>
     <tr>
-      <td class="left">windowShadowFg</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22333710/6b4eff80-e412-11e6-801b-8cc2d0453fa1.png">windowShadowFg</a></td>
       <td class="left">Window border shadows</td>
     </tr>
     <tr>
