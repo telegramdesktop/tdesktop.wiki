@@ -1564,7 +1564,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Online status, links, recording cancel, etc</td>
     </tr>
     <tr>
-      <td class="left">windowBg</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22325908/715ed9f8-e3eb-11e6-8318-9fabba052eaf.png">windowBg</a></td>
       <td class="left">Window backgrounds</td>
     </tr>
     <tr>
@@ -1572,7 +1572,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Active button background (+ checkboxes background)</td>
     </tr>
     <tr>
-      <td class="left">windowBgOver</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22325935/9c641b7c-e3eb-11e6-9c18-69ee4c70f064.png">windowBgOver</a></td>
       <td class="left">Search field background + buttons color in context menu</td>
     </tr>
     <tr>
@@ -1588,7 +1588,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Mouse over chats list chat name text (+ Left menu options on hover)</td>
     </tr>
     <tr>
-      <td class="left">windowFg</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22325954/bd014350-e3eb-11e6-82c9-9a1decf2dc04.png">windowFg</a></td>
       <td class="left">Main text / chat text</td>
     </tr>
     <tr>
