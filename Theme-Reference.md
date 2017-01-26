@@ -1568,7 +1568,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Window backgrounds</td>
     </tr>
     <tr>
-      <td class="left">windowBgActive</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22326800/2ee709b6-e3ef-11e6-9963-d839b5f2118a.png">windowBgActive</a></td>
       <td class="left">Active button background (+ checkboxes background)</td>
     </tr>
     <tr>
@@ -1580,11 +1580,11 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Inactive chat in chats list (press & hold)</td>
     </tr>
     <tr>
-      <td class="left">windowBoldFg</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22326801/2f144660-e3ef-11e6-834e-4e51e33fdc0f.png">windowBoldFg</a></td>
       <td class="left">Bold font (titles in Settings, Left menu options)</td>
     </tr>
     <tr>
-      <td class="left">windowBoldFgOver</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22326802/2f201bb6-e3ef-11e6-8e50-d64c882fbe69.png">windowBoldFgOver</a></td>
       <td class="left">Mouse over chats list chat name text (+ Left menu options on hover)</td>
     </tr>
     <tr>
@@ -1592,7 +1592,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Main text / chat text</td>
     </tr>
     <tr>
-      <td class="left">windowFgActive</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22326803/2f44c52e-e3ef-11e6-90d1-e3cefdf7a4b8.png">windowFgActive</a></td>
       <td class="left">Active selected chats list text / button text + checkboxes' "ticks" color</td>
     </tr>
     <tr>
@@ -1608,11 +1608,11 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Notification border</td>
     </tr>
     <tr>
-      <td class="left">windowSubTextFg</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22326539/1bc0e8f8-e3ee-11e6-8195-5f9a54165389.png">windowSubTextFg</a></td>
       <td class="left">Chats list message preview text</td>
     </tr>
     <tr>
-      <td class="left">windowSubTextFgOver</td>
+      <td class="left"><a href="https://cloud.githubusercontent.com/assets/6047296/22326542/1ecc7e5e-e3ee-11e6-9cd3-a2bc38f81d73.png">windowSubTextFgOver</a></td>
       <td class="left">Mouse over chats list message preview text</td>
     </tr>
     <tr>
