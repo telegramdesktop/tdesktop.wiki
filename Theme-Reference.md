@@ -1625,3 +1625,5 @@ Beyond the standard list, custom constants can also be defined for easy referenc
     </tr>
   </tbody>
 </table>
+
+_This reference wiki ends here._
