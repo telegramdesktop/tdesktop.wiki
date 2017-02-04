@@ -636,18 +636,6 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Outbox sending message icon (clock)</td>
     </tr>
     <tr>
-      <td class="left">historySystemBg</td>
-      <td class="left"></td>
-    </tr>
-    <tr>
-      <td class="left">historySystemBgSelected</td>
-      <td class="left"></td>
-    </tr>
-    <tr>
-      <td class="left">historySystemFg</td>
-      <td class="left"></td>
-    </tr>
-    <tr>
       <td class="left">historyTextInFg</td>
       <td class="left">Inbox message text</td>
     </tr>
@@ -1374,10 +1362,6 @@ Beyond the standard list, custom constants can also be defined for easy referenc
     <tr>
       <td class="left">searchedBarBg</td>
       <td class="left">Search results bar background (in chats list, contacts box..)</td>
-    </tr>
-    <tr>
-      <td class="left">searchedBarBorder</td>
-      <td class="left"></td>
     </tr>
     <tr>
       <td class="left">searchedBarFg</td>
