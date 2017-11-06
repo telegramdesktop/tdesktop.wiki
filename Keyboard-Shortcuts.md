@@ -1,11 +1,7 @@
 ## Navigation
-
 <table border="0" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
-
-
   <colgroup>
     <col  class="left" />
-
     <col  class="left" />
   </colgroup>
   <thead>
@@ -16,31 +12,23 @@
   </thead>
   <tbody>
     <tr>
-      <td class="left">Move to next chat</td>
+      <td class="left" rowspan="3">Move to next chat</td>
       <td class="left">Ctrl + Tab</td>
     </tr>
-
     <tr>
-      <td class="left">Move to next chat</td>
       <td class="left">Ctrl + PageDown</td>
     </tr>
-
     <tr>
-      <td class="left">Move to next chat</td>
       <td class="left">Alt + Arrow Down</td>
     </tr>
-
     <tr>
-      <td class="left">Move to previous chat</td>
+      <td class="left" rowspan="3">Move to previous chat</td>
       <td class="left">Ctrl + Shift + Tab</td>
     </tr>
-
     <tr>
-      <td class="left">Move to previous chat</td>
       <td class="left">Ctrl + PageUp</td>
     </tr>
     <tr>
-      <td class="left">Move to previous chat</td>
       <td class="left">Alt + Arrow Up</td>
     </tr>
     <tr>
@@ -49,11 +37,23 @@
     </tr>
     <tr>
       <td class="left">Exit selected chat and search Telegram</td>
-      <td class="left">Esc</td>
+      <td class="left" rowspan="2">Esc</td>
     </tr>
     <tr>
       <td class="left">Exit display of current chat/channel</td>
-      <td class="left">Alt + Arrow Up</td>
+    </tr>
+    <tr>
+      <td class="left" rowspan="4">Navigation in chat/channel list</td>
+      <td class="left">Arrow Up</td>
+    </tr>
+    <tr>
+      <td class="left">Arrow Down</td>
+    </tr>
+    <tr>
+      <td class="left">PageUp</td>
+    </tr>
+    <tr>
+      <td class="left">PageDown</td>
     </tr>
     <tr>
       <td class="left">Delete currently selected message</td>
