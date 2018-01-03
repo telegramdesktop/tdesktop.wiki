@@ -79,5 +79,8 @@
       <td class="left">Edit Previous Message</td>
       <td class="left">Arrow Up</td>
     </tr>
+    <tr>
+      <td class="left">Reply Message</td>
+      <td class="left">Ctrl + Up or Down</td>
   </tbody>
 </table>
