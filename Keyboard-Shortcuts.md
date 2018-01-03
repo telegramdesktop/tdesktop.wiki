@@ -72,15 +72,22 @@
       <td class="left">Ctrl + M</td>
     </tr>
     <tr>
-      <td class="left">Iconify (Minimize) Telegram to System Tray</td>
+      <td class="left" rowspan="2">Iconify (Minimize) Telegram to System Tray</td>
       <td class="left">Ctrl + W</td>
+    <tr>
+      <td class="left">Alt + F4</td>
+    </tr>
     </tr>
     <tr>
       <td class="left">Edit Previous Message</td>
       <td class="left">Arrow Up</td>
     </tr>
     <tr>
-      <td class="left">Reply Message</td>
-      <td class="left">Ctrl + Up or Down</td>
+      <td class="left" rowspan="2">Reply Message</td>
+      <td class="left">Ctrl + Up</td>
+    <tr>
+      <td class="left">Ctrl + Down</td>
+    </tr>
+    </tr>
   </tbody>
 </table>
