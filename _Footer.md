@@ -1,1 +1,1 @@
-[link](akali.github.io)
+[link](http://akali.github.io)
