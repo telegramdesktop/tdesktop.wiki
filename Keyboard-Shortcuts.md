@@ -37,10 +37,13 @@
     </tr>
     <tr>
       <td class="left">Exit selected chat and search Telegram</td>
-      <td class="left" rowspan="2">Esc</td>
+      <td class="left" rowspan="3">Esc</td>
     </tr>
     <tr>
       <td class="left">Exit display of current chat/channel</td>
+    </tr>
+    <tr>
+      <td class="left">Cancel current reply</td>
     </tr>
     <tr>
       <td class="left" rowspan="4">Navigation in chat/channel list</td>
