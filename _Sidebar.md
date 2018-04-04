@@ -1,8 +1,8 @@
+
+<dl>
 <script>
 alert("Hello, world");
 </script>
-
-<dl>
   <dt>Definition list</dt>
   <dd>Is something people use sometimes.</dd>
 
