@@ -92,5 +92,24 @@
       <td class="left">Ctrl + Down</td>
     </tr>
     </tr>
+    <tr>
+      <td class="left" colspan="2"><b>Selected Text</b></td>
+    </tr>
+    <tr>
+      <td class="left">Bold</td>
+      <td class="left">Ctrl + B</td>
+    </tr>
+    <tr>
+      <td class="left">Italic</td>
+      <td class="left">Ctrl + I</td>
+    </tr>
+    <tr>
+      <td class="left">Monospace</td>
+      <td class="left">Ctrl + Shift + M</td>
+    </tr>
+    <tr>
+      <td class="left">Null / Plain Text</td>
+      <td class="left">Ctrl + Shift + N</td>
+    </tr>
   </tbody>
 </table>
