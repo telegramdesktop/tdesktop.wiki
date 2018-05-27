@@ -104,6 +104,10 @@
       <td class="left">Ctrl + I</td>
     </tr>
     <tr>
+      <td class="left">Create Link</td>
+      <td class="left">Ctrl + K</td>
+    </tr>
+    <tr>
       <td class="left">Monospace</td>
       <td class="left">Ctrl + Shift + M</td>
     </tr>
