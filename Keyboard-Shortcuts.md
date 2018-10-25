@@ -115,5 +115,16 @@
       <td class="left">Null / Plain Text</td>
       <td class="left">Ctrl + Shift + N</td>
     </tr>
+    <tr>
+      <td class="left" colspan="2"><b>Mouse Shortcuts</b></td>
+    </tr>
+    <tr>
+      <td class="left">To Reply</td>
+      <td class="left">Double click outside the message</td>
+    </tr>
+    <tr>
+      <td class="left">To Select messages</td>
+      <td class="left">Drag outside the messages</td>
+    </tr>
   </tbody>
 </table>
