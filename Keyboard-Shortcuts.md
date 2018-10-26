@@ -132,3 +132,4 @@
     </tr>
   </tbody>
 </table>
+[For More Shortcuts](https://smartmanoj.blogspot.com/2018/10/telegram-shortcuts.html)
