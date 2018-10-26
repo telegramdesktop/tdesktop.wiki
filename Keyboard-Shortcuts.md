@@ -126,5 +126,9 @@
       <td class="left">To Select messages</td>
       <td class="left">Drag outside the messages</td>
     </tr>
+    <tr>
+      <td class="left">Timestamp of Forwarded messages</td>
+      <td class="left">Hover the timestamp</td>
+    </tr>
   </tbody>
 </table>
