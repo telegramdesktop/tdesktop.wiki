@@ -132,5 +132,3 @@
     </tr>
   </tbody>
 </table>
-<br>
-<a href="https://smartmanoj.blogspot.com/2018/10/telegram-shortcuts.html">For More Shortcuts</a>
