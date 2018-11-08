@@ -93,6 +93,10 @@
     </tr>
     </tr>
     <tr>
+      <td class="left">Quick Share send message</td>
+      <td class="left">Ctrl + Enter</td>
+    </tr>
+    <tr>
       <td class="left" colspan="2"><b>Selected Text</b></td>
     </tr>
     <tr>
