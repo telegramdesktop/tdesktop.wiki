@@ -52,7 +52,7 @@
       <td> Alt + Arrow Up </td>
     </tr>
     <tr>
-      <td rowspan="2"> Reply Message </td>
+      <td rowspan="2"> Reply to a message </td>
       <td> Ctrl + Up </td>
     <tr>
       <td> Ctrl + Down </td>
