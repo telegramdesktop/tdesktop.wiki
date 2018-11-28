@@ -77,7 +77,7 @@
       <td> Delete </td>
     </tr>
     <tr>
-      <td> Edit Previous Message </td>
+      <td> Edit last message sent</td>
       <td> Arrow Up </td>
     </tr>
     <tr>
@@ -85,7 +85,7 @@
       <td> Ctrl + Enter </td>
     </tr>
     <tr>
-      <td> Jump to top of Chat list </td>
+      <td> Jump to top of chats list </td>
       <td> Alt + Enter </td>
     </tr>
     <tr>
