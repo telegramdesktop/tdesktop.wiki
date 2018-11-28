@@ -84,6 +84,10 @@
       <td class="left">Ctrl + Enter</td>
     </tr>
     <tr>
+      <td class="left">Jump to top of Chat list</td>
+      <td class="left">Alt + Enter</td>
+    </tr>
+    <tr>
       <td colspan="2"></td>
     </tr>
     <tr>
