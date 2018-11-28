@@ -12,41 +12,13 @@
   </thead>
   <tbody>
     <tr>
-      <td class="left" rowspan="3">Move to next chat</td>
-      <td class="left">Ctrl + Tab</td>
+      <td colspan="2"></td>
     </tr>
     <tr>
-      <td class="left">Ctrl + PageDown</td>
+      <td class="left" colspan="2"><b>Chat Related</b></td>
     </tr>
     <tr>
-      <td class="left">Alt + Arrow Down</td>
-    </tr>
-    <tr>
-      <td class="left" rowspan="3">Move to previous chat</td>
-      <td class="left">Ctrl + Shift + Tab</td>
-    </tr>
-    <tr>
-      <td class="left">Ctrl + PageUp</td>
-    </tr>
-    <tr>
-      <td class="left">Alt + Arrow Up</td>
-    </tr>
-    <tr>
-      <td class="left">Search selected chat</td>
-      <td class="left">Ctrl + F</td>
-    </tr>
-    <tr>
-      <td class="left">Exit selected chat and search Telegram</td>
-      <td class="left" rowspan="3">Esc</td>
-    </tr>
-    <tr>
-      <td class="left">Exit display of current chat/channel</td>
-    </tr>
-    <tr>
-      <td class="left">Cancel current reply</td>
-    </tr>
-    <tr>
-      <td class="left" rowspan="4">Navigation in chat/channel list</td>
+      <td class="left" rowspan="4">Navigation in chat</td>
       <td class="left">Arrow Up</td>
     </tr>
     <tr>
@@ -59,8 +31,70 @@
       <td class="left">PageDown</td>
     </tr>
     <tr>
+      <td class="left" rowspan="3">Move to the next chat</td>
+      <td class="left">Ctrl + Tab</td>
+    </tr>
+    <tr>
+      <td class="left">Ctrl + PageDown</td>
+    </tr>
+    <tr>
+      <td class="left">Alt + Arrow Down</td>
+    </tr>
+    <tr>
+      <td class="left" rowspan="3">Move to the previous chat</td>
+      <td class="left">Ctrl + Shift + Tab</td>
+    </tr>
+    <tr>
+      <td class="left">Ctrl + PageUp</td>
+    </tr>
+    <tr>
+      <td class="left">Alt + Arrow Up</td>
+    </tr>
+    <tr>
+      <td class="left" rowspan="2">Reply Message</td>
+      <td class="left">Ctrl + Up</td>
+    <tr>
+      <td class="left">Ctrl + Down</td>
+    </tr>
+    </tr>
+    <tr>
+      <td class="left">Exit selected chat and search Telegram</td>
+      <td class="left" rowspan="3">Esc</td>
+    </tr>
+    <tr>
+      <td class="left">Exit display of current chat</td>
+    </tr>
+    <tr>
+      <td class="left">Cancel current action</td>
+    </tr>
+    <tr>
+      <td class="left">Search selected chat</td>
+      <td class="left">Ctrl + F</td>
+    </tr>
+    <tr>
       <td class="left">Delete currently selected message</td>
       <td class="left">Delete</td>
+    </tr>
+    <tr>
+      <td class="left">Edit Previous Message</td>
+      <td class="left">Arrow Up</td>
+    </tr>
+    <tr>
+      <td class="left">Quick Share send message</td>
+      <td class="left">Ctrl + Enter</td>
+    </tr>
+    <tr>
+      <td colspan="2"></td>
+    </tr>
+    <tr>
+      <td class="left" colspan="2"><b>Window Related</b></td>
+    </tr>
+    <tr>
+      <td class="left" rowspan="2">Iconify (Minimize) Telegram to System Tray</td>
+      <td class="left">Ctrl + W</td>
+    <tr>
+      <td class="left">Alt + F4</td>
+    </tr>
     </tr>
     <tr>
       <td class="left">Quit Telegram</td>
@@ -75,26 +109,7 @@
       <td class="left">Ctrl + M</td>
     </tr>
     <tr>
-      <td class="left" rowspan="2">Iconify (Minimize) Telegram to System Tray</td>
-      <td class="left">Ctrl + W</td>
-    <tr>
-      <td class="left">Alt + F4</td>
-    </tr>
-    </tr>
-    <tr>
-      <td class="left">Edit Previous Message</td>
-      <td class="left">Arrow Up</td>
-    </tr>
-    <tr>
-      <td class="left" rowspan="2">Reply Message</td>
-      <td class="left">Ctrl + Up</td>
-    <tr>
-      <td class="left">Ctrl + Down</td>
-    </tr>
-    </tr>
-    <tr>
-      <td class="left">Quick Share send message</td>
-      <td class="left">Ctrl + Enter</td>
+      <td colspan="2"></td>
     </tr>
     <tr>
       <td class="left" colspan="2"><b>Selected Text</b></td>
@@ -120,11 +135,14 @@
       <td class="left">Ctrl + Shift + N</td>
     </tr>
     <tr>
+      <td colspan="2"></td>
+    </tr>
+    <tr>
       <td class="left" colspan="2"><b>Mouse Shortcuts</b></td>
     </tr>
     <tr>
       <td class="left">To Reply</td>
-      <td class="left">Double click outside the message</td>
+      <td class="left">Double click the message</td>
     </tr>
     <tr>
       <td class="left">To Select messages</td>
