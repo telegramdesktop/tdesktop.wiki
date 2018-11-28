@@ -1,160 +1,161 @@
 ## Navigation
 <table border="0" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
   <colgroup>
-    <col  class="left" />
-    <col  class="left" />
+    <col/>
+    <col/>
   </colgroup>
   <thead>
     <tr>
-      <th scope="col" class="left">Command</th>
-      <th scope="col" class="left">Shortcut</th>
+      <th scope="col" width=150> Category </th>
+      <th scope="col" width=300> Command </th>
+      <th scope="col" width=200> Shortcut </th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td colspan="2"></td>
+      <td colspan="3"></td>
     </tr>
     <tr>
-      <td class="left" colspan="2"><b>Chat Related</b></td>
+      <td rowspan="21"><b> Chat Related </b></td>
     </tr>
     <tr>
-      <td class="left" rowspan="4">Navigation in chat</td>
-      <td class="left">Arrow Up</td>
+      <td rowspan="4"> Navigation in chat </td>
+      <td> Arrow Up </td>
     </tr>
     <tr>
-      <td class="left">Arrow Down</td>
+      <td> Arrow Down </td>
     </tr>
     <tr>
-      <td class="left">PageUp</td>
+      <td> PageUp </td>
     </tr>
     <tr>
-      <td class="left">PageDown</td>
+      <td> PageDown </td>
     </tr>
     <tr>
-      <td class="left" rowspan="3">Move to the next chat</td>
-      <td class="left">Ctrl + Tab</td>
+      <td rowspan="3"> Move to the next chat </td>
+      <td> Ctrl + Tab </td>
     </tr>
     <tr>
-      <td class="left">Ctrl + PageDown</td>
+      <td> Ctrl + PageDown </td>
     </tr>
     <tr>
-      <td class="left">Alt + Arrow Down</td>
+      <td> Alt + Arrow Down </td>
     </tr>
     <tr>
-      <td class="left" rowspan="3">Move to the previous chat</td>
-      <td class="left">Ctrl + Shift + Tab</td>
+      <td rowspan="3"> Move to the previous chat </td>
+      <td> Ctrl + Shift + Tab </td>
     </tr>
     <tr>
-      <td class="left">Ctrl + PageUp</td>
+      <td> Ctrl + PageUp </td>
     </tr>
     <tr>
-      <td class="left">Alt + Arrow Up</td>
+      <td> Alt + Arrow Up </td>
     </tr>
     <tr>
-      <td class="left" rowspan="2">Reply Message</td>
-      <td class="left">Ctrl + Up</td>
+      <td rowspan="2"> Reply Message </td>
+      <td> Ctrl + Up </td>
     <tr>
-      <td class="left">Ctrl + Down</td>
-    </tr>
-    </tr>
-    <tr>
-      <td class="left">Exit selected chat and search Telegram</td>
-      <td class="left" rowspan="3">Esc</td>
-    </tr>
-    <tr>
-      <td class="left">Exit display of current chat</td>
-    </tr>
-    <tr>
-      <td class="left">Cancel current action</td>
-    </tr>
-    <tr>
-      <td class="left">Search selected chat</td>
-      <td class="left">Ctrl + F</td>
-    </tr>
-    <tr>
-      <td class="left">Delete currently selected message</td>
-      <td class="left">Delete</td>
-    </tr>
-    <tr>
-      <td class="left">Edit Previous Message</td>
-      <td class="left">Arrow Up</td>
-    </tr>
-    <tr>
-      <td class="left">Quick Share send message</td>
-      <td class="left">Ctrl + Enter</td>
-    </tr>
-    <tr>
-      <td class="left">Jump to top of Chat list</td>
-      <td class="left">Alt + Enter</td>
-    </tr>
-    <tr>
-      <td colspan="2"></td>
-    </tr>
-    <tr>
-      <td class="left" colspan="2"><b>Window Related</b></td>
-    </tr>
-    <tr>
-      <td class="left" rowspan="2">Iconify (Minimize) Telegram to System Tray</td>
-      <td class="left">Ctrl + W</td>
-    <tr>
-      <td class="left">Alt + F4</td>
+      <td> Ctrl + Down </td>
     </tr>
     </tr>
     <tr>
-      <td class="left">Quit Telegram</td>
-      <td class="left">Ctrl + Q</td>
+      <td> Exit selected chat and search Telegram </td>
+      <td rowspan="3">Esc</td>
     </tr>
     <tr>
-      <td class="left">Lock Telegram (if Local Password is set)</td>
-      <td class="left">Ctrl + L</td>
+      <td> Exit display of current chat </td>
     </tr>
     <tr>
-      <td class="left">Iconify (Minimize) Telegram</td>
-      <td class="left">Ctrl + M</td>
+      <td> Cancel current action </td>
     </tr>
     <tr>
-      <td colspan="2"></td>
+      <td> Search selected chat </td>
+      <td> Ctrl + F </td>
     </tr>
     <tr>
-      <td class="left" colspan="2"><b>Selected Text</b></td>
+      <td> Delete currently selected message </td>
+      <td> Delete </td>
     </tr>
     <tr>
-      <td class="left">Bold</td>
-      <td class="left">Ctrl + B</td>
+      <td> Edit Previous Message </td>
+      <td> Arrow Up </td>
     </tr>
     <tr>
-      <td class="left">Italic</td>
-      <td class="left">Ctrl + I</td>
+      <td> Quick Share send message </td>
+      <td> Ctrl + Enter </td>
     </tr>
     <tr>
-      <td class="left">Create Link</td>
-      <td class="left">Ctrl + K</td>
+      <td> Jump to top of Chat list </td>
+      <td> Alt + Enter </td>
     </tr>
     <tr>
-      <td class="left">Monospace</td>
-      <td class="left">Ctrl + Shift + M</td>
+      <td colspan="3"></td>
     </tr>
     <tr>
-      <td class="left">Null / Plain Text</td>
-      <td class="left">Ctrl + Shift + N</td>
+      <td rowspan="6"><b> Window Related </b></td>
     </tr>
     <tr>
-      <td colspan="2"></td>
+      <td rowspan="2"> Minimize Telegram to System Tray </td>
+      <td> Ctrl + W </td>
+    <tr>
+      <td> Alt + F4 </td>
+    </tr>
     </tr>
     <tr>
-      <td class="left" colspan="2"><b>Mouse Shortcuts</b></td>
+      <td> Quit Telegram </td>
+      <td> Ctrl + Q </td>
     </tr>
     <tr>
-      <td class="left">To Reply</td>
-      <td class="left">Double click the message</td>
+      <td> Lock Telegram </td>
+      <td> Ctrl + L </td>
     </tr>
     <tr>
-      <td class="left">To Select messages</td>
-      <td class="left">Drag outside the messages</td>
+      <td> Minimize Telegram </td>
+      <td> Ctrl + M </td>
     </tr>
     <tr>
-      <td class="left">Timestamp of Forwarded messages</td>
-      <td class="left">Hover the timestamp</td>
+      <td colspan="3"></td>
+    </tr>
+    <tr>
+      <td rowspan="6"><b> Selected Text </b></td>
+    </tr>
+    <tr>
+      <td> Bold </td>
+      <td> Ctrl + B </td>
+    </tr>
+    <tr>
+      <td> Italic </td>
+      <td> Ctrl + I </td>
+    </tr>
+    <tr>
+      <td> Create Link </td>
+      <td> Ctrl + K </td>
+    </tr>
+    <tr>
+      <td> Monospace </td>
+      <td> Ctrl + Shift + M </td>
+    </tr>
+    <tr>
+      <td> Null / Plain Text </td>
+      <td> Ctrl + Shift + N </td>
+    </tr>
+    <tr>
+      <td colspan="3"></td>
+    </tr>
+    <tr>
+      <td rowspan="5"><b> Mouse Shortcuts </b></td>
+    </tr>
+    <tr>
+      <td> To Reply </td>
+      <td> Double click the message </td>
+    </tr>
+    <tr>
+      <td> To Select messages </td>
+      <td> Drag outside the messages </td>
+    </tr>
+    <tr>
+      <td> Timestamp of Forwarded messages </td>
+      <td> Hover the timestamp </td>
     </tr>
   </tbody>
 </table>
