@@ -1,4 +1,5 @@
 To be edited...
+
 *Some switches are for internal use. 
 <table>
         <th>
@@ -56,7 +57,7 @@ To be edited...
 	<tr>
 		<td>-workdir</td>
 		<td>Working Directory</td>
-	</tr><tr><td>-workdir</td>
+	</tr>
 
 	<tr>
 		<td>--</td>
