@@ -73,11 +73,11 @@ To be edited...
 	</tr>
 <tr>
 		<td>-writeprotected</td>
-		<td>if writeprotected</td>
+		<td>If writeprotected</td>
 	</tr>
 <tr>
 		<td>-update</td>
-		<td>update</td>
+		<td>To Update</td>
 	</tr>
 
 </table>
