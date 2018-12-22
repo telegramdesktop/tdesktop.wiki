@@ -52,20 +52,16 @@ To be edited...
 		<td>Start on windows with minimized</td>
 	</tr>
 	<tr>
-		<td>-sendpath</td>
-		<td>Send files</td>
+		<td>-sendpath &lt;file&gt;</td>
+		<td>Instructs Telegram to send the given files</td>
 	</tr>
 	<tr>
-		<td>-workdir</td>
-		<td>Working Directory</td>
+		<td>-workdir &lt;directory&gt;</td>
+		<td>Working Directory. Use with -many.</td>
 	</tr>
 	<tr>
 		<td>--</td>
 		<td>Start Url</td>
-	</tr>
-<tr>
-		<td>-workdir</td>
-		<td>Working Directory</td>
 	</tr>
 	<tr>
 		<td>-exename</td>
