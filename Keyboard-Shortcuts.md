@@ -89,6 +89,10 @@
       <td> Alt + Enter </td>
     </tr>
     <tr>
+      <td> Jump to Saved Messages </td>
+      <td> Ctrl + 0 </td>
+    </tr>
+    <tr>
       <td colspan="3"></td>
     </tr>
     <tr>
