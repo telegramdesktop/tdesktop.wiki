@@ -16,7 +16,7 @@
       <td colspan="3"></td>
     </tr>
     <tr>
-      <td rowspan="21"><b> Chat Related </b></td>
+      <td rowspan="22"><b> Chat Related </b></td>
     </tr>
     <tr>
       <td rowspan="4"> Navigation in chat </td>
