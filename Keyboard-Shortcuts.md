@@ -16,7 +16,7 @@
       <td colspan="3"></td>
     </tr>
     <tr>
-      <td rowspan="22"><b> Chat Related </b></td>
+      <td rowspan="27"><b> Chat Related </b></td>
     </tr>
     <tr>
       <td rowspan="4"> Navigation in chat </td>
@@ -91,6 +91,22 @@
     <tr>
       <td> Jump to Saved Messages </td>
       <td> Ctrl + 0 </td>
+    </tr>
+    <tr>
+      <td rowspan="5"> Jump to Pinned Chats </td>
+      <td> Ctrl + 1 </td>
+    </tr>
+    <tr>
+      <td> Ctrl + 2 </td>
+    </tr>
+    <tr>
+      <td> Ctrl + 3 </td>
+    </tr>
+    <tr>
+      <td> Ctrl + 4 </td>
+    </tr>
+    <tr>
+      <td> Ctrl + 5 </td>
     </tr>
     <tr>
       <td colspan="3"></td>
