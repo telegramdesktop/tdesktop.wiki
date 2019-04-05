@@ -18,7 +18,7 @@
 <!-- Chat -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="13"><b> Chats </b></td>
+      <td rowspan="14"><b> Chats </b></td>
     </tr>
     <tr>
       <td rowspan="4"> Navigation in Chat </td>
@@ -60,11 +60,15 @@
     <tr>
       <td> Cancel Current Action </td>
     </tr>
+    <tr>
+      <td> Send File </td>
+      <td> Ctrl + O </td>
+    </tr>
 <!-- End Chat -->
 <!-- Messages -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="5"><b> Messages </b></td>
+      <td rowspan="6"><b> Messages </b></td>
     </tr>
     <tr>
       <td rowspan="2"> Reply to a Message </td>
@@ -80,6 +84,10 @@
     <tr>
       <td> Delete Currently Selected Message </td>
       <td> Delete </td>
+    </tr>
+    <tr>
+      <td> Edit Media </td>
+      <td> Ctrl + E </td>
     </tr>
 <!-- End Messages -->
 <!-- Search -->
