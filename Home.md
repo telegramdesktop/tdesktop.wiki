@@ -1,5 +1,9 @@
-Welcome to the official Telegram Desktop wiki!
+## Welcome to the official Telegram Desktop wiki ✈️
 
-Please see [[Keyboard Shortcuts]] page to learn about easy navigation using your keyboard.
+* With [[Keyboard Shortcuts]] you can learn how easy is navigate using your keyboard.
 
-If you're developing a new theme for Telegram Desktop, please see [[Theme Reference]] for a handy guide on the color constants.
+* In [[Theme Reference]] you have a handy guide on the color constants to you develop a new theme for TDesktop.
+
+* If you need to use TDesktop in a personalized way, [[Command Line Switches]] is your place.
+
+* Find out the deepest secrets in [[Hidden Modes]] page.
