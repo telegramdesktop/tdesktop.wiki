@@ -239,7 +239,7 @@
     </tr>
     <tr>
       <td> Forward a message to a chat </td>
-      <td> Drag the timestamp to a chat </td>
+      <td> Drag the timestamp to a chat in the list</td>
     </tr>
 <!-- End Mouse Shortcuts -->
 
