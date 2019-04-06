@@ -237,6 +237,10 @@
       <td> Amount of Votes in Poll </td>
       <td> Hover percentage </td>
     </tr>
+    <tr>
+      <td> Forward a message to a chat </td>
+      <td> Drag the timestamp to a chat </td>
+    </tr>
 <!-- End Mouse Shortcuts -->
 
   </tbody>
