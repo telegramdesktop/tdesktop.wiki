@@ -14,7 +14,6 @@ To enable or disable mode just open Settings and type command.
 | `crashplease` | Causes a crash                                                               |
 | `moderate`    | Toggle the moderate mode (?)                                                 |
 | `getdifference` | Force fetching updates                                                     |
-| `endpoints`   | Select an endpoints file (?)                                                 |
 | `registertg`  | Force custom scheme register (assign tg:// URIs to `tdesktop`)               |
 | `export`      | Export your data                                                             |
 | `sounds_reset`| Reset sounds                                                                 |
