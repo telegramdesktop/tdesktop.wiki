@@ -740,11 +740,11 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Box and main menu background layer fade</td>
     </tr>
     <tr>
-      <td class="left">lightButtonBg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57172451-33b3a000-6e5b-11e9-8a59-9506c8a32f0a.png">lightButtonBg</a></td>
       <td class="left">Default light button background (like buttons in boxes)</td>
     </tr>
     <tr>
-      <td class="left">lightButtonBgOver</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57172452-33b3a000-6e5b-11e9-98b7-71f3ca13bbdb.png">lightButtonBgOver</a></td>
       <td class="left">Default light button background with mouse over</td>
     </tr>
     <tr>
