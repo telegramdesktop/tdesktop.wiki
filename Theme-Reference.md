@@ -516,7 +516,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Red group member name</td>
     </tr>
     <tr>
-      <td class="left">historyPeer1UserpicBg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57178574-9170d800-6ead-11e9-8c36-416e3f2140eb.png">historyPeer1UserpicBg</a></td>
       <td class="left">Red userpic background</td>
     </tr>
     <tr>
@@ -524,7 +524,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Green group member name</td>
     </tr>
     <tr>
-      <td class="left">historyPeer2UserpicBg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57178574-9170d800-6ead-11e9-8c36-416e3f2140eb.png">historyPeer2UserpicBg</a></td>
       <td class="left">Green userpic background</td>
     </tr>
     <tr>
@@ -532,7 +532,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Yellow group member name</td>
     </tr>
     <tr>
-      <td class="left">historyPeer3UserpicBg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57178574-9170d800-6ead-11e9-8c36-416e3f2140eb.png">historyPeer3UserpicBg</a></td>
       <td class="left">Yellow userpic background</td>
     </tr>
     <tr>
@@ -540,7 +540,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Blue group member name</td>
     </tr>
     <tr>
-      <td class="left">historyPeer4UserpicBg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57178574-9170d800-6ead-11e9-8c36-416e3f2140eb.png">historyPeer4UserpicBg</a></td>
       <td class="left">Blue userpic background</td>
     </tr>
     <tr>
@@ -548,7 +548,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Purple group member name</td>
     </tr>
     <tr>
-      <td class="left">historyPeer5UserpicBg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57178574-9170d800-6ead-11e9-8c36-416e3f2140eb.png">historyPeer5UserpicBg</a></td>
       <td class="left">Purple userpic background</td>
     </tr>
     <tr>
@@ -556,7 +556,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Pink group member name</td>
     </tr>
     <tr>
-      <td class="left">historyPeer6UserpicBg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57178574-9170d800-6ead-11e9-8c36-416e3f2140eb.png">historyPeer6UserpicBg</a></td>
       <td class="left">Pink userpic background</td>
     </tr>
     <tr>
@@ -564,7 +564,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Sea group member name</td>
     </tr>
     <tr>
-      <td class="left">historyPeer7UserpicBg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57178574-9170d800-6ead-11e9-8c36-416e3f2140eb.png">historyPeer7UserpicBg</a></td>
       <td class="left">Sea userpic background</td>
     </tr>
     <tr>
@@ -572,7 +572,7 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Orange group member name</td>
     </tr>
     <tr>
-      <td class="left">historyPeer8UserpicBg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57178574-9170d800-6ead-11e9-8c36-416e3f2140eb.png">historyPeer8UserpicBg</a></td>
       <td class="left">Orange userpic background</td>
     </tr>
     <tr>
