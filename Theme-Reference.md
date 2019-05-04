@@ -764,11 +764,11 @@ Beyond the standard list, custom constants can also be defined for easy referenc
       <td class="left">Main menu background</td>
     </tr>
     <tr>
-      <td class="left">mainMenuCoverBg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57173105-24395480-6e65-11e9-97f6-98263b23de7b.png">mainMenuCoverBg</a></td>
       <td class="left">Main menu top cover background</td>
     </tr>
     <tr>
-      <td class="left">mainMenuCoverFg</td>
+      <td class="left"><a href="https://user-images.githubusercontent.com/455901/57173106-24d1eb00-6e65-11e9-9258-63bc174e6327.png">mainMenuCoverFg</a></td>
       <td class="left">Main menu top cover text</td>
     </tr>
     <tr>
