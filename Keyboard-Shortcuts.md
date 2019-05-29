@@ -1,4 +1,4 @@
-<table border="0" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
+<table border="1" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
   <colgroup>
     <col/>
     <col/>
