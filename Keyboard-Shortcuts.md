@@ -7,9 +7,9 @@
 <!-- Head -->
   <thead>
     <tr>
-      <th scope="col" width=150> Category </th>
-      <th scope="col" width=300> Command </th>
-      <th scope="col" width=200> Shortcut </th>
+      <th scope="col" width=20%> Category </th>
+      <th scope="col" width=40%> Command </th>
+      <th scope="col" width=40%> Shortcut </th>
     </tr>
   </thead>
 <!-- End Head -->
@@ -18,230 +18,201 @@
 <!-- Chat -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="14"><b> Chats </b></td>
+      <td rowspan="8" align="center"><b> Chats </b></td>
     </tr>
     <tr>
-      <td rowspan="4"> Navigation in Chat </td>
-      <td> Arrow Up </td>
+      <td> In-Chat Navigation </td>
+      <td align="center"> ↑ <br> ↓ <br> PageUp <br> PageDown </td>
     </tr>
     <tr>
-      <td> Arrow Down </td>
+      <td> Suggested Stickers Navigation </td>
+      <td align="center"> ↑ <br> ← <br> → <br> ↓ </td>
     </tr>
     <tr>
-      <td> PageUp </td>
+      <td> Suggested Emojis Navigation </td>
+      <td align="center"> ← <br> → </td>
     </tr>
     <tr>
-      <td> PageDown </td>
+      <td> Move to the Chat Below </td>
+      <td align="center"> Ctrl + Tab <br> Ctrl + PageDown <br> Alt + ↓ </td>
     </tr>
     <tr>
-      <td rowspan="3"> Move to the Next Chat </td>
-      <td> Ctrl + Tab </td>
+      <td> Move to the Chat Above </td>
+      <td align="center"> Ctrl + Shift + Tab <br> Ctrl + PageUp <br> Alt + ↑ </td>
     </tr>
     <tr>
-      <td> Ctrl + PageDown </td>
-    </tr>
-    <tr>
-      <td> Alt + Arrow Down </td>
-    </tr>
-    <tr>
-      <td rowspan="3"> Move to the previous chat </td>
-      <td> Ctrl + Shift + Tab </td>
-    </tr>
-    <tr>
-      <td> Ctrl + PageUp </td>
-    </tr>
-    <tr>
-      <td> Alt + Arrow Up </td>
-    </tr>
-    <tr>
-      <td> Exit or Go Back </td>
-      <td rowspan="2">Esc</td>
-    </tr>
-    <tr>
-      <td> Cancel Current Action </td>
+      <td> Exit <br> Go Back <br> Cancel Current Action </td>
+      <td align="center"> Esc </td>
     </tr>
     <tr>
       <td> Send File </td>
-      <td> Ctrl + O </td>
+      <td align="center"> Ctrl + O </td>
     </tr>
 <!-- End Chat -->
+<!-------------->
 <!-- Messages -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="6"><b> Messages </b></td>
+      <td rowspan="6" align="center"><b> Messages </b></td>
     </tr>
     <tr>
-      <td rowspan="2"> Reply to a Message </td>
-      <td> Ctrl + Up </td>
-    <tr>
-      <td> Ctrl + Down </td>
-    </tr>
+      <td> Reply to a Message </td>
+      <td align="center"> Ctrl + ↑ <br> Ctrl + ↓ </td>
     </tr>
     <tr>
-      <td> Edit Last Message Sent</td>
-      <td> Arrow Up </td>
+      <td> Edit Last Message Sent </td>
+      <td align="center"> ↑ </td>
     </tr>
     <tr>
       <td> Delete Currently Selected Message </td>
-      <td> Delete </td>
+      <td align="center"> Delete </td>
     </tr>
     <tr>
       <td> Edit Media </td>
-      <td> Ctrl + E </td>
+      <td align="center"> Ctrl + E </td>
+    </tr>
+    <tr>
+      <td> Send GIF Directly </td>
+      <td align="center"> Ctrl + Mouse Click </td>
     </tr>
 <!-- End Messages -->
-<!-- Search -->
+<!------------------>
+<!---- Search ------>
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="3"><b> Search </b></td>
+      <td rowspan="3" align="center"><b> Search </b></td>
     </tr>
     <tr>
       <td> Search Selected Chat </td>
-      <td> Ctrl + F </td>
+      <td align="center"> Ctrl + F </td>
     </tr>
     <tr>
       <td> Exit Search </td>
-      <td> Esc </td>
+      <td align="center"> Esc </td>
     </tr>
-<!-- End Search -->
+<!---- End Search ------>
+<!---------------------->
 <!-- QuickShare Panel -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="7"><b> QuickShare Panel </b></td>
+      <td rowspan="5" align="center"><b> QuickShare Panel </b></td>
     </tr>
     <tr>
-      <td rowspan="2"> Navigate </td>
-      <td> Arrow Up </td>
-    </tr>
-    <tr>
-      <td> Arrow Down </td>
+      <td> Navigate </td>
+      <td align="center"> ↑ <br> ↓ </td>
     </tr>
     <tr>
       <td> Select Chat </td>
-      <td> Enter </td>
+      <td align="center"> Enter </td>
     </tr>
     <tr>
-      <td rowspan="2"> Remove Chat </td>
-      <td> Backspace </td>
-    </tr>
-    <tr>
-      <td> Delete </td>
+      <td> Remove Chat </td>
+      <td align="center"> Backspace <br> Delete </td>
     </tr>
     <tr>
       <td> Send message </td>
-      <td> Ctrl + Enter </td>
+      <td align="center"> Ctrl + Enter </td>
     </tr>
 <!-- End QuickShare Panel -->
-<!-- Jump to -->
+<!-------------------------->
+<!-------- Jump to --------->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="9"><b> Jump to </b></td>
+      <td rowspan="4" align="center"><b> Jump to </b></td>
     </tr>
     <tr>
-      <td> Bottom of Chat </td>
-      <td rowspan="2"> Alt + Enter </td>
-    </tr>
-    <tr>
-      <td> Scroll Chat List to Top </td>
+      <td> Bottom of Chat <br> Scroll Chat List to Top </td>
+      <td align="center"> Alt + Enter </td>
     </tr>
     <tr>
       <td> Saved Messages </td>
-      <td> Ctrl + 0 </td>
+      <td align="center"> Ctrl + 0 </td>
     </tr>
     <tr>
-      <td rowspan="5"> Pinned Chats </td>
-      <td> Ctrl + 1 </td>
-    </tr>
-    <tr>
-      <td> Ctrl + 2 </td>
-    </tr>
-    <tr>
-      <td> Ctrl + 3 </td>
-    </tr>
-    <tr>
-      <td> Ctrl + 4 </td>
-    </tr>
-    <tr>
-      <td> Ctrl + 5 </td>
+      <td> Pinned Chats </td>
+      <td align="center"> Ctrl + 1 <br> Ctrl + 2 <br> Ctrl + 3 <br> Ctrl + 4 <br> Ctrl + 5 </td>
     </tr>
 <!-- End Jump to -->
-<!-- Windows -->
+<!----------------->
+<!--- Windows ----->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="6"><b> Window Related </b></td>
+      <td rowspan="5" align="center"><b> Window Related </b></td>
     </tr>
     <tr>
-      <td rowspan="2"> Minimize to System Tray </td>
-      <td> Ctrl + W </td>
-    <tr>
-      <td> Alt + F4 </td>
-    </tr>
+      <td> Minimize to System Tray </td>
+      <td align="center"> Ctrl + W <br> Alt + F4 </td>
     </tr>
     <tr>
       <td> Quit Telegram </td>
-      <td> Ctrl + Q </td>
+      <td align="center"> Ctrl + Q </td>
     </tr>
     <tr>
       <td> Lock Telegram </td>
-      <td> Ctrl + L </td>
+      <td align="center"> Ctrl + L </td>
     </tr>
     <tr>
       <td> Minimize Telegram </td>
-      <td> Ctrl + M </td>
+      <td align="center"> Ctrl + M </td>
     </tr>
-<!-- End Window -->
+<!--- End Window ---->
+<!------------------->
 <!-- Selected Text -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="6"><b> Selected Text </b></td>
+      <td rowspan="6" align="center"><b> Selected Text </b></td>
     </tr>
     <tr>
       <td> Bold </td>
-      <td> Ctrl + B </td>
+      <td align="center"> Ctrl + B </td>
     </tr>
     <tr>
       <td> Italic </td>
-      <td> Ctrl + I </td>
+      <td align="center"> Ctrl + I </td>
     </tr>
     <tr>
       <td> Create Link </td>
-      <td> Ctrl + K </td>
+      <td align="center"> Ctrl + K </td>
     </tr>
     <tr>
       <td> Monospace </td>
-      <td> Ctrl + Shift + M </td>
+      <td align="center"> Ctrl + Shift + M </td>
     </tr>
     <tr>
       <td> Null / Plain Text </td>
-      <td> Ctrl + Shift + N </td>
+      <td align="center"> Ctrl + Shift + N </td>
     </tr>
 <!-- End Selected Text -->
-<!-- Mouse Shortcuts -->
+<!----------------------->
+<!-- Mouse Shortcuts ---->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="6"><b> Mouse Shortcuts </b></td>
+      <td rowspan="7" align="center"><b> Mouse Shortcuts </b></td>
     </tr>
     <tr>
       <td> Reply </td>
-      <td> Double click the message </td>
+      <td align="center"> Double click the message </td>
     </tr>
     <tr>
       <td> Select Messages </td>
-      <td> Drag outside the messages </td>
+      <td align="center"> Drag outside the messages </td>
     </tr>
     <tr>
-      <td> Info about Forwarded Messages </td>
-      <td> Hover the timestamp </td>
+      <td> Info about Messages </td>
+      <td align="center"> Hover the timestamp </td>
     </tr>
     <tr>
       <td> Amount of Votes in Poll </td>
-      <td> Hover percentage </td>
+      <td align="center"> Hover percentage </td>
     </tr>
     <tr>
       <td> Forward a message to a chat </td>
-      <td> Drag the timestamp to a chat in the list</td>
+      <td align="center"> Drag the message to a chat in the list</td>
+    </tr>
+    <tr>
+      <td> Exit Archived Chats </td>
+      <td align="center"> Back </td>
     </tr>
 <!-- End Mouse Shortcuts -->
-
   </tbody>
 </table>
