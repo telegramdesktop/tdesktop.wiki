@@ -53,11 +53,15 @@
 <!-- Messages -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="6" align="center"><b> Messages </b></td>
+      <td rowspan="7" align="center"><b> Messages </b></td>
     </tr>
     <tr>
       <td> Reply to a Message </td>
       <td align="center"> Ctrl + ↑ <br> Ctrl + ↓ </td>
+    </tr>
+    <tr>
+      <td> Cancel Reply </td>
+      <td align="center"> Ctrl + ↓ </td>
     </tr>
     <tr>
       <td> Edit Last Message Sent </td>
@@ -160,7 +164,7 @@
 <!-- Selected Text -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="6" align="center"><b> Selected Text </b></td>
+      <td rowspan="8" align="center"><b> Selected Text </b></td>
     </tr>
     <tr>
       <td> Bold </td>
@@ -175,12 +179,20 @@
       <td align="center"> Ctrl + K </td>
     </tr>
     <tr>
+      <td> Underline </td>
+      <td align="center"> Ctrl + U </td>
+    </tr>
+    <tr>
       <td> Monospace </td>
       <td align="center"> Ctrl + Shift + M </td>
     </tr>
     <tr>
       <td> Null / Plain Text </td>
       <td align="center"> Ctrl + Shift + N </td>
+    </tr>
+    <tr>
+      <td> Strikethrough </td>
+      <td align="center"> Ctrl + Shift + X </td>
     </tr>
 <!-- End Selected Text -->
 <!----------------------->
