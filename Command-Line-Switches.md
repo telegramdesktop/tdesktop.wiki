@@ -4,7 +4,7 @@
         <th> Use</th>
     </tr>
 <tr>
-        <td>-- <url></td>
+        <td>-- &lt;url&gt;</td>
         <td>Process t.me Url</td>
     </tr>
     <tr>
