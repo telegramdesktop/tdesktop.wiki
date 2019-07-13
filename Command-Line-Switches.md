@@ -3,6 +3,10 @@
         <th>Switches</th>
         <th> Use</th>
     </tr>
+<tr>
+        <td>--</td>
+        <td>Start t.me Url</td>
+    </tr>
     <tr>
         <td>-autostart</td>
         <td>Start at windows</td>
@@ -51,10 +55,6 @@ Need Editing
     <tr>
         <th>Switches</th>
         <th> Use</th>
-    </tr>
-    <tr>
-        <td>--</td>
-        <td>Start Url</td>
     </tr>
     <tr>
         <td>-exename</td>
