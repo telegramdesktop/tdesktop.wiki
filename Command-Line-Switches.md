@@ -4,8 +4,8 @@
         <th> Use</th>
     </tr>
 <tr>
-        <td>--</td>
-        <td>Start t.me Url</td>
+        <td>-- <url></td>
+        <td>Process t.me Url</td>
     </tr>
     <tr>
         <td>-autostart</td>
