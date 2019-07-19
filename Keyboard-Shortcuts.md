@@ -77,11 +77,11 @@
     </tr>
     <tr>
       <td> Send GIF Directly </td>
-      <td align="center"> Ctrl + Click </td>
+      <td align="center"> Ctrl + Click GIF </td>
     </tr>
     <tr>
       <td> Open Bot Profile via Inline Message </td>
-      <td align="center"> Ctrl + Click </td>
+      <td align="center"> Ctrl + Click Name </td>
     </tr>
 <!-- End Messages -->
 <!------------------>
