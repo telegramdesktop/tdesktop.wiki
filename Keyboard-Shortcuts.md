@@ -53,7 +53,7 @@
 <!-- Messages -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="7" align="center"><b> Messages </b></td>
+      <td rowspan="8" align="center"><b> Messages </b></td>
     </tr>
     <tr>
       <td> Reply to a Message </td>
@@ -77,7 +77,11 @@
     </tr>
     <tr>
       <td> Send GIF Directly </td>
-      <td align="center"> Ctrl + Mouse Click </td>
+      <td align="center"> Ctrl + Click </td>
+    </tr>
+    <tr>
+      <td> Open Bot Profile via Inline Message </td>
+      <td align="center"> Ctrl + Click </td>
     </tr>
 <!-- End Messages -->
 <!------------------>
