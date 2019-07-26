@@ -78,15 +78,15 @@ For Devs
     </tr>
     <tr>
         <td>-cleanup</td>
-        <td>*Cleanup before complete uninstall </td>
+        <td>Cleanup before complete uninstall </td>
     </tr>
     <tr>
         <td>-key</td>
-        <td>*Config </td>
+        <td>Config </td>
     </tr>
     <tr>
         <td>-testmode</td>
-        <td>*Test mode</td>
+        <td>Test mode</td>
     </tr>
     
 </table>
