@@ -203,7 +203,7 @@
 <!-- Mouse Shortcuts ---->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="7" align="center"><b> Mouse Shortcuts </b></td>
+      <td rowspan="8" align="center"><b> Mouse Shortcuts </b></td>
     </tr>
     <tr>
       <td> Reply </td>
@@ -228,6 +228,10 @@
     <tr>
       <td> Exit Archived Chats </td>
       <td align="center"> Back </td>
+    </tr>
+    <tr>
+      <td> Send Message Silently </td>
+      <td align="center"> Right Click on Send Button </td>
     </tr>
 <!-- End Mouse Shortcuts -->
   </tbody>
