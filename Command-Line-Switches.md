@@ -45,7 +45,7 @@
     </tr>
     <tr>
         <td>-workdir &lt;directory&gt;</td>
-        <td>Working Directory. Use with -many.</td>
+        <td>Working Directory.</td>
     </tr>
     
 </table>
