@@ -7,6 +7,17 @@
 ***
 ### For all groups
 
+`// adding a table here.`
+<table>
+  <th>Search term</th>
+  <th>Description</th>
+<tr> 
+  <td> **@** </td>
+  <td>Find replies and mentions</td>
+</tr>
+</table>
+`// ignore the table for now`
+
 - **@** -- Find mentions;
 _searches for messages that reply to you and messages that contain your username_
 
