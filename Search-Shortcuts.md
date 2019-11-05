@@ -1,5 +1,9 @@
 
 ## Searching withing a chat:
+
+
+**Tip:** Send your messages with a hashtag like `#homework`. When you click on the hashtag, it will start searching directly for all messages with the same hashtag `#homework`. 
+
 ***
 ### For groups
 
@@ -9,7 +13,6 @@ _searches for messages that reply to you and messages that contain your username
 - **from:** -- Filter by person;
 _search messages from a person_
 
-**Tip:** Send your messages with a hashtag like `#homework`. When you click on the hashtag, it will start searching directly for all messages with the same hashtag `#homework`. 
 
 
 
