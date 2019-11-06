@@ -1,13 +1,10 @@
 _This wiki is a `community work in progress`. Feel free to contribute ;)_
 
-## Searching withing a chat:
-
+## Searching within chats:
 
 **Tip:** Send your messages with a hashtag like `#homework`. When you click on the hashtag, it will start searching directly for all messages with the same hashtag `#homework`. 
 
 ***
-### For all groups
-
 `// inserting a table here.`
 
 <table border="1" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
@@ -41,6 +38,10 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
 </table>
 
 
+***
+
+## Raw Reference:
+### For all groups
 
 - **@** -- Find mentions;
 _searches for messages that reply to you and messages that contain your username_
