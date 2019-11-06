@@ -13,34 +13,44 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
     <col/>
   </colgroup>
 
-<!-- Table Head -->
+<!-- Head -->
   <thead>
     <tr>
-      <th>Chat Category</th>  
-      <th>Search term</th>
-      <th>Description</th>
+      <th scope="col" width=20%> Chat Category </th>  
+      <th scope="col" width=40%> Search term </th>
+      <th scope="col" width=40%> Description </th>
     </tr>
   </thead>
-<!-- End Head-->
+<!-- End Head -->
 
-<!-- Table Body-->
+
 <tbody>
-
-<tr>
- <td rowspan=4>All Groups</td>
-</tr>
-<tr> 
-  <td> <b>@</b> </td>
-  <td rowspan=2>Find replies and mentions</td>
-</tr>
-<tr>
-  <td> <b>#m</b> </td>
-</tr>
+<!-- All Groups -->
+  <tr colspan="3"><td></td></tr> 
+  <tr>
+    <td rowspan=4 align="center">All Groups</td>
+  </tr>
+  <tr> 
+    <td align="center"> <b>@</b> <br> <b>#m</b> </td>
+    <td align="center">Find replies and mentions</td>
+  </tr>
+  <tr>
+    <td> </td>
+  </tr>
+<!-- End All Groups -->
+<!-------------->
 
 </tbody>
-<!-- End Body-->
-</table>
+<!-- End Body -->
 
+<!-- Foot -->
+  <tfoot>
+    <tr align="center">
+      <td align="center"> made this part for the sake of it :3 </td>
+    </tr>
+  </tfoot>
+<!-- End Foot -->
+</table>
 
 ***
 
