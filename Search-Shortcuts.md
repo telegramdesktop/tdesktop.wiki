@@ -52,7 +52,8 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
 <!-- End Foot -->
 </table>
 
-`Table is still under construction :) read the [raw reference](https://github.com/telegramdesktop/tdesktop/wiki/Search-Shortcuts#raw-reference) for now.`
+`Table is still under construction :)` 
+Read the [raw reference](https://github.com/telegramdesktop/tdesktop/wiki/Search-Shortcuts#raw-reference) for now.
 ***
 
 ## Raw Reference:
