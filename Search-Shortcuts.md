@@ -9,14 +9,17 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
 ### For all groups
 
 `// inserting a table here.`
-<table>
+
+<table border="1" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
 
 <!-- Table Head -->
-<thead>
-  <th>Chat Category</th>  
-  <th>Search term</th>
-  <th>Description</th>
-</thead>
+  <thead>
+    <tr>
+      <th>Chat Category</th>  
+      <th>Search term</th>
+      <th>Description</th>
+    </tr>
+  </thead>
 <!-- End Head-->
 
 <!-- Table Body-->
