@@ -45,7 +45,7 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
 
 <!-- Foot -->
   <tfoot>
-    <tr align="center">
+    <tr colspan=3 align="center">
       <td align="center"> made this part for the sake of it :3 </td>
     </tr>
   </tfoot>
