@@ -1,4 +1,4 @@
-_This wiki is a `community work in progress`. Feel free to contribute 😉_
+_This wiki is a `community work in progress`. Feel free to contribute_ 😉
 
 ## Searching within chats:
 
