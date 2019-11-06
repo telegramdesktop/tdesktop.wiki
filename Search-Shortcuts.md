@@ -33,12 +33,12 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
     </tr>
     <tr> 
       <td align="center"> <b>@</b> <br> <b>#m</b> </td>
-      <td align="center">Find replies and mentions <br> messages with your username are included </td>
+      <td align="center">Find replies and mentions <br> (messages with your username are included) </td>
     </tr>
     <tr>
       <td> </td>
     </tr>
-<!-- End 'All Groups' -->
+<!-- End All Groups -->
 <!-------------->
 
   </tbody>
