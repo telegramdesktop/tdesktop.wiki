@@ -39,8 +39,8 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
 <!-- End 'All Groups' -->
 <!---------------------->
 <!-- Basic groups and Private chats -->
+
   </tbody>
- 
 <!-- End Body -->
 <!-- Foot -->
     <tfoot>
@@ -52,7 +52,8 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
 
 </table>
 
-`Table is still under construction :)` 
+_This table is under construction_ 😉
+
 Read the [raw reference](https://github.com/telegramdesktop/tdesktop/wiki/Search-Shortcuts#raw-reference) for now.
 ***
 
