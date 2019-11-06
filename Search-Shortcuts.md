@@ -10,8 +10,21 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
 
 `// inserting a table here.`
 <table>
+
+<!-- Table Head -->
+<thead>
+  <th>Chat Category</th>  
   <th>Search term</th>
   <th>Description</th>
+</thead>
+<!-- End Head-->
+
+<!-- Table Body-->
+<tbody>
+
+<tr>
+ <td rowspan=4>All Groups</td>
+</tr>
 <tr> 
   <td> <b>@</b> </td>
   <td rowspan=2>Find replies and mentions</td>
@@ -20,6 +33,8 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
   <td> <b>#m</b> </td>
 </tr>
 
+</tbody>
+<!-- End Body-->
 </table>
 
 
