@@ -38,7 +38,7 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
     <tr>
       <td> </td>
     </tr>
-<!-- End 'All Groups' -->
+<!-- End All Groups -->
 <!-------------->
 
   </tbody>
