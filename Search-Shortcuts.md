@@ -1,4 +1,5 @@
-`Please note that this page is a work in progress and is not yet official.`
+_This wiki is `community work in progress` and is not yet official. Feel free to contribute ;)_
+
 ## Searching withing a chat:
 
 
