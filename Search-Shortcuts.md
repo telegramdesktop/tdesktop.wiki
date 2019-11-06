@@ -8,6 +8,10 @@ _This wiki is a `community work in progress`. Feel free to contribute ;)_
 `// inserting a table here.`
 
 <table border="1" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
+  <colgroup>
+    <col/>
+    <col/>
+  </colgroup>
 
 <!-- Table Head -->
   <thead>
