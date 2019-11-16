@@ -6,6 +6,16 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
 
 ***
 `// inserting a table here.`
+<style>
+.terms {
+  color: red;
+}
+
+mark {
+  background-color: lightblue;
+  color: black;
+}
+</style>
 
 <table border="1" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
   <colgroup>
@@ -30,14 +40,14 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
       <td rowspan=4 align="center">All Groups</td>
     </tr>
     <tr> 
-      <td align="center"> @ </td>
+      <td align="center"> <span class="terms"> @ </span> </td>
       <td rowspan=2 align="center">Find replies and mentions <br> (messages with your username are included) </td>
     </tr>
     <tr>
-      <td align="center"> #m </td>
+      <td align="center"> <span class="terms"> #m </span> </td>
     </tr>
     <tr>
-      <td align="center"> from: <br> (case-sensitive)  </td>
+      <td align="center"> <span class="terms"> from: </span> <br> <mark><em>(case-sensitive)</em></mark>  </td>
       <td align="center"> Search messages from a person </td>
     </tr>
 <!-- End 'All Groups' -->
@@ -48,11 +58,11 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
     <td rowspan=3 align="center">Basic groups and Private chats</td>
   </tr>  
     <tr>
-      <td align="center"> - <br> (minus) </td>
+      <td align="center"> <span class="terms"> - </span><br> <mark>(minus)</mark> </td>
       <td rowspan=2 align="center"> Can be used to see the number of messages you have in a chat </td>
     </tr>
     <tr>
-      <td align="center"> + <br> (plus) </td>
+      <td align="center"> <span class="terms"> + </span> <br> <mark>(plus)</mark> </td>
     </tr>
   </tbody>
 <!-- End Body -->
