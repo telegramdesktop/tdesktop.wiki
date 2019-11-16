@@ -3,6 +3,20 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
 ***
 ## Searching within chats:
 
+### With Hashtags:
+
+1. Send your messages with a `#hashtag`. 
+-- _When you and the boys click it, all messages with that `#hashtag` will shown._
+
+2. Send a special #_word_search_tag
+-- _When you click on `#_snow_ball`, you will be shown "snow ball", and NOT "ball snow"._
+
+
+### With $CASHTAGS?
+-- They only work with `CAPITAL LETTERS`. But, I really don't know how to use them. meh. 😌 
+
+
+
 **Tip:** Send your messages with a hashtag like `#homework`. When you click on the hashtag, it will start searching directly for all messages with the same hashtag `#homework`. 
 
 ***
