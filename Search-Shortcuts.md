@@ -1,25 +1,7 @@
-***
 _This wiki is a `community work in progress`. Feel free to contribute_ 😉
 ***
+
 ## Searching within chats:
-
-### With Hashtags:
-
-1. Send your messages with a `#hashtag`. 
--- _When you and the boys click it, all messages with that `#hashtag` will shown._
-
-2. Send a special #_word_search_tag
--- _When you click on `#_snow_ball`, you will be shown "snow ball", and NOT "ball snow"._
-
-
-### With $CASHTAGS?
--- They only work with `CAPITAL LETTERS`. But, I really don't know how to use them. meh. 😌 
-
-
-
-**Tip:** Send your messages with a hashtag like `#homework`. When you click on the hashtag, it will start searching directly for all messages with the same hashtag `#homework`. 
-
-***
 
 <table border="1" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
   <colgroup>
@@ -84,21 +66,27 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
 
 ***
 
-## Raw Information:
-### For all groups
+## Better ways to search and stay organized<br><br>
 
-- **@** -- Find mentions;
-_searches for messages that reply to you and messages that contain your username_
+### 1. With #hashtags:<br>
 
-- **#m** -- Find replies;
-_searches for messages that reply to you and those that contain your username_
+* Send your messages with a `#hashtag`
 
-- **from:** -- Filter by person;
-_search messages from a person_
+![#hashtag #bug](https://user-images.githubusercontent.com/51771172/68998565-0485ed00-08da-11ea-8952-20c5073beb5c.jpg)
+<br>_When you and the boys click it, all messages with that `#hashtag` will shown._<br><br>
 
-### For basic groups and private chats
-- **-** or **+** -- Finds all messages;
-_could be used to see how many messages you have in chat_
+* Send a special `#_word_search_tag` - for messages with specific words (not hashtags)
+
+![#snow_ball](https://user-images.githubusercontent.com/51771172/68998526-419daf80-08d9-11ea-933f-98384a89dd71.jpg)<br>
+_When you click on `#_snow_ball`, you won't be shown "ball snow". You will be shown "snow ball". Exactly!_
+
+### 2. With $CASHTAGS?
+-- They only work with `CAPITAL LETTERS`. But, I really don't know how to use them. meh. 😌 
+e.g: $UMBRELLA
+
+***
+
+**Tip:** Send your messages with a hashtag like `#homework`. When you click on the hashtag, it will start searching directly for all messages with the same hashtag `#homework`. 
 
 ***
 **Hoping to have more shortcuts added here** 😌 
