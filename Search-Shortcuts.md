@@ -1,23 +1,13 @@
+***
 _This wiki is a `community work in progress`. Feel free to contribute_ 😉
-
+***
 ## Searching within chats:
 
 **Tip:** Send your messages with a hashtag like `#homework`. When you click on the hashtag, it will start searching directly for all messages with the same hashtag `#homework`. 
 
 ***
-`// inserting a table here.`
 
 <table border="1" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
-<style>
-.terms {
-  color: red;
-}
-
-mark {
-  background-color: lightblue;
-  color: black;
-}
-</style>
   <colgroup>
     <col/>
     <col/>
@@ -26,9 +16,9 @@ mark {
 <!-- Head -->
   <thead>
     <tr>
-      <th scope="col" width=20%> Chat Category </th>  
-      <th scope="col" width=40%> Search term </th>
-      <th scope="col" width=40%> Description </th>
+      <th scope="col" width=20%> <h3> Chat Category </h3> </th>  
+      <th scope="col" width=40%> <h3> Search term </h3> </th>
+      <th scope="col" width=40%> <h3> Description </h3> </th>
     </tr>
   </thead>
 <!-- End Head -->
@@ -37,17 +27,18 @@ mark {
 <!-- All Groups -->
     <tr colspan="3"><td></td></tr> 
     <tr>
-      <td rowspan=4 align="center">All Groups</td>
+      <td rowspan=5 align="center"> <h4> All Groups </h4> </td>
     </tr>
-    <tr> 
-      <td align="center"> <span class="terms"> @ </span> </td>
+    <tr>
+      <td align="center"> <b> @ </b> </td>
       <td rowspan=2 align="center"> Find replies and mentions of your username </td>
     </tr>
     <tr>
-      <td align="center"> <span class="terms"> #m </span> </td>
+      <td align="center"> <b> #m </b> </td>
     </tr>
+    <tr colspan="2"><td></td></tr>
     <tr>
-      <td align="center"> <span class="terms"> from: </span> <br> <mark> <em> (case-sensitive) </em> </mark>  </td>
+      <td align="center"> <b> from: </b> <br> <sup> (small-case) </sup> </td>
       <td align="center"> Search messages from a person </td>
     </tr>
 <!-- End 'All Groups' -->
@@ -55,34 +46,31 @@ mark {
 <!-- Basic groups and Private chats -->
   <tr colspan="3"><td></td></tr> 
   <tr>
-    <td rowspan=3 align="center">Basic groups and Private chats</td>
+    <td rowspan=3 align="center"> <h4> Basic groups <br> and <br> Private chats </h4> </td>
   </tr>  
     <tr>
-      <td align="center"> <span class="terms"> - </span><br> <mark>(minus)</mark> </td>
+      <td align="center"> <b> + </b> <br> <sup> (plus) </sup> </td>
       <td rowspan=2 align="center"> Can be used to see the number of messages you have in a chat </td>
     </tr>
     <tr>
-      <td align="center"> <span class="terms"> + </span> <br> <mark>(plus)</mark> </td>
+      <td align="center"> <b> - </b> <br> <sup> (minus) </sup> </td>
     </tr>
+  <tr colspan="3"><td></td></tr> 
   </tbody>
 <!-- End Body -->
 <!-- Foot -->
     <tfoot>
       <tr align="center">
-        <td colspan=3 align="center"> (table footer) </td>
+        <td colspan=3 align="center"> 🥇 <em> Ayy, Get them searches done quicker!! </em>    </td>
       </tr>
     </tfoot>
 <!-- End Foot -->
 
 </table>
 
-
-_This table is under construction_ 😉
-
-Read the [raw reference](https://github.com/telegramdesktop/tdesktop/wiki/Search-Shortcuts#raw-reference) for now.
 ***
 
-## Raw Reference:
+## Raw Information:
 ### For all groups
 
 - **@** -- Find mentions;
@@ -99,4 +87,6 @@ _search messages from a person_
 _could be used to see how many messages you have in chat_
 
 ***
-*Hoping to have more shortcuts added here.
+**Hoping to have more shortcuts added here** 😌 
+
+You will bring more to that API now, won't you? @telegram 👅  
