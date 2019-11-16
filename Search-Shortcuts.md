@@ -27,19 +27,33 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
 <!-- All Groups -->
     <tr colspan="3"><td></td></tr> 
     <tr>
-      <td rowspan=2 align="center">All Groups</td>
+      <td rowspan=4 align="center">All Groups</td>
     </tr>
     <tr> 
-      <td align="center"> @ <br> <b>#m</b> </td>
-      <td align="center">Find replies and mentions <br> (messages with your username are included) </td>
+      <td align="center"> @ </td>
+      <td rowspan=2 align="center">Find replies and mentions <br> (messages with your username are included) </td>
     </tr>
     <tr>
-      <td> </td>
+      <td align="center"> #m </td>
+    </tr>
+    <tr>
+      <td align="center"> from: <br> (case-sensitive)  </td>
+      <td align="center"> Search messages from a person </td>
     </tr>
 <!-- End 'All Groups' -->
 <!---------------------->
 <!-- Basic groups and Private chats -->
-
+  <tr colspan="3"><td></td></tr> 
+  <tr>
+    <td rowspan=3 align="center">Basic groups and Private chats</td>
+  </tr>  
+    <tr>
+      <td align="center"> - <br> (minus) </td>
+      <td rowspan=2 align="center"> Can be used to see the number of messages you have in a chat </td>
+    </tr>
+    <tr>
+      <td align="center"> + <br> (plus) </td>
+    </tr>
   </tbody>
 <!-- End Body -->
 <!-- Foot -->
@@ -51,6 +65,7 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
 <!-- End Foot -->
 
 </table>
+
 
 _This table is under construction_ 😉
 
