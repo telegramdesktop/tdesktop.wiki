@@ -30,7 +30,7 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
       <td rowspan=2 align="center">All Groups</td>
     </tr>
     <tr> 
-      <td align="center"> <b>@</b> <br> <b>#m</b> </td>
+      <td align="center"> @ <br> <b>#m</b> </td>
       <td align="center">Find replies and mentions <br> (messages with your username are included) </td>
     </tr>
     <tr>
