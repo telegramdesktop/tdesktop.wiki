@@ -75,13 +75,13 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
 ![#hashtag #bug](https://user-images.githubusercontent.com/51771172/68998565-0485ed00-08da-11ea-8952-20c5073beb5c.jpg)
 <br>_When you and the boys click it, all messages with that `#hashtag` will shown._<br><br>
 
-* Send a special `#_word_search_tag` - for messages with specific words (not hashtags)
+* Send a #_search_this_phrase_tag and search for messages (even without #hashtags)
 
 ![#snow_ball](https://user-images.githubusercontent.com/51771172/68998526-419daf80-08d9-11ea-933f-98384a89dd71.jpg)<br>
-_When you click on `#_snow_ball`, you won't be shown "ball snow". You will be shown "snow ball". Exactly!_
+_When you click on `#_snow_ball`, you won't be shown "ball snow". You will be shown "snow ball". Exactly!_<br><br>
 
-### 2. With $CASHTAGS?
--- They only work with `CAPITAL LETTERS`. But, I really don't know how to use them. meh. 😌 
+### 2. With $CASHTAGS?<br>
+-- They only work with `CAPITAL LETTERS`. But, I don't know how to use them. meh. 😌<br>
 e.g: $UMBRELLA
 
 ***
