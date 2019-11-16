@@ -6,6 +6,8 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
 
 ***
 `// inserting a table here.`
+
+<table border="1" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
 <style>
 .terms {
   color: red;
@@ -16,8 +18,6 @@ mark {
   color: black;
 }
 </style>
-
-<table border="1" cellspacing="0" cellpadding="6" rules="groups" frame="voide">
   <colgroup>
     <col/>
     <col/>
@@ -41,13 +41,13 @@ mark {
     </tr>
     <tr> 
       <td align="center"> <span class="terms"> @ </span> </td>
-      <td rowspan=2 align="center">Find replies and mentions <br> (messages with your username are included) </td>
+      <td rowspan=2 align="center"> Find replies and mentions of your username </td>
     </tr>
     <tr>
       <td align="center"> <span class="terms"> #m </span> </td>
     </tr>
     <tr>
-      <td align="center"> <span class="terms"> from: </span> <br> <mark><em>(case-sensitive)</em></mark>  </td>
+      <td align="center"> <span class="terms"> from: </span> <br> <mark> <em> (case-sensitive) </em> </mark>  </td>
       <td align="center"> Search messages from a person </td>
     </tr>
 <!-- End 'All Groups' -->
