@@ -1,4 +1,4 @@
-_This wiki is a `community work in progress`. Feel free to contribute_ 😉
+_This wiki is a `community work in progress`. Feel free to contribute_ 😊
 ***
 
 ## Searching within chats:
@@ -13,8 +13,8 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
   <thead>
     <tr>
       <th scope="col" width=20%> <h3> Chat Category </h3> </th>  
-      <th scope="col" width=40%> <h3> Search term </h3> </th>
-      <th scope="col" width=40%> <h3> Description </h3> </th>
+      <th scope="col" width=40%> <h3> Type this </h3> </th>
+      <th scope="col" width=40%> <h3> to get THIS: </h3> </th>
     </tr>
   </thead>
 <!-- End Head -->
@@ -63,32 +63,31 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😉
 <!-- End Foot -->
 
 </table>
+<br><br>
 
-***
-
-## Better ways to search and stay organized<br><br>
+## Stay Organized with Quick Search Links<br>
+_I've got them noobs are in my sight!_<br><br>
 
 ### 1. With #hashtags:<br>
 
 * Send your messages with a `#hashtag`
 
 ![#hashtag #bug](https://user-images.githubusercontent.com/51771172/68998565-0485ed00-08da-11ea-8952-20c5073beb5c.jpg)
-<br>_When you and the boys click it, all messages with that `#hashtag` will shown._<br><br>
+<br>_When you and the boys click it, all messages with that `#hashtag` will be shown._<br><br>
+
+### 2. With #_Phrase_Tags:<br>
 
 * Send a #_search_this_phrase_tag and search for messages (even without #hashtags)
 
 ![#snow_ball](https://user-images.githubusercontent.com/51771172/68998526-419daf80-08d9-11ea-933f-98384a89dd71.jpg)<br>
-_When you click on `#_snow_ball`, you won't be shown "ball snow". You will be shown "snow ball". Exactly!_<br><br>
+_When you click on `#_snow_ball`, you won't be shown "ball snow". <br>You will be shown "snow ball". The ball comes after the snow :3_<br><br>
 
-### 2. With $CASHTAGS?<br>
+### 3. With $CASHTAGS?<br>
 -- They only work with `CAPITAL LETTERS`. But, I don't know how to use them. meh. 😌<br>
 e.g: $UMBRELLA
 
 ***
 
-**Tip:** Send your messages with a hashtag like `#homework`. When you click on the hashtag, it will start searching directly for all messages with the same hashtag `#homework`. 
-
-***
 **Hoping to have more shortcuts added here** 😌 
 
 You will bring more to that API now, won't you? @telegram 👅  
