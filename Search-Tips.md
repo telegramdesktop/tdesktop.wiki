@@ -14,7 +14,7 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😊
     <tr>
       <th scope="col" width=20%> <h3> Chat Category </h3> </th>  
       <th scope="col" width=40%> <h3> Type this </h3> </th>
-      <th scope="col" width=40%> <h3> to get THIS: </h3> </th>
+      <th scope="col" width=40%> <h3> To get this: </h3> </th>
     </tr>
   </thead>
 <!-- End Head -->
@@ -65,8 +65,8 @@ _This wiki is a `community work in progress`. Feel free to contribute_ 😊
 </table>
 <br><br>
 
-## Stay Organized with Quick Search Links<br>
-_I've got them noobs are in my sight!_<br><br>
+## Stay Organized with Quick Search Tags<br>
+_I've got my puppies covered!_<br><br>
 
 ### 1. With #hashtags:<br>
 
@@ -83,7 +83,7 @@ _I've got them noobs are in my sight!_<br><br>
 _When you click on `#_snow_ball`, you won't be shown "ball snow". <br>You will be shown "snow ball". The ball comes after the snow :3_<br><br>
 
 ### 3. With $CASHTAGS?<br>
--- They only work with `CAPITAL LETTERS`. But, I don't know how to use them. meh. 😌<br>
+-- They only work with `CAPITAL LETTERS`. Not sure how they are functionally different from #hashtags 😌<br>
 e.g: $UMBRELLA
 
 ***
