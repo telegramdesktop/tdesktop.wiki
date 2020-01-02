@@ -77,7 +77,7 @@ _I've got my puppies covered!_<br><br>
 
 ### 2. With #_Phrase_Tags:<br>
 
-* Send a #_search_this_phrase_tag and search for messages (even without #hashtags)
+* A quick way for everyone to use the same search keywords in the chat/channel
 
 ![#snow_ball](https://user-images.githubusercontent.com/51771172/68998526-419daf80-08d9-11ea-933f-98384a89dd71.jpg)<br>
 _When you click on `#_snow_ball`, you won't be shown "ball snow". <br>You will be shown "snow ball". The ball comes after the snow :3_<br><br>
