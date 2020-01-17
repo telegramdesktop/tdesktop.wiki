@@ -126,7 +126,7 @@
 <!-------- Jump to --------->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="4" align="center"><b> Jump to </b></td>
+      <td rowspan="5" align="center"><b> Jump to </b></td>
     </tr>
     <tr>
       <td> Bottom of Chat <br> Scroll Chat List to Top </td>
@@ -139,6 +139,10 @@
     <tr>
       <td> Pinned Chats </td>
       <td align="center"> Ctrl + 1 <br> Ctrl + 2 <br> Ctrl + 3 <br> Ctrl + 4 <br> Ctrl + 5 </td>
+    </tr>
+    <tr>
+      <td> Archived Chat </td>
+      <td align="center"> Ctrl + 9 </td>
     </tr>
 <!-- End Jump to -->
 <!----------------->
