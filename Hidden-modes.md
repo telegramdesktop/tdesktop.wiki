@@ -8,21 +8,22 @@ To enable or disable mode just open Settings and type the command.
 | `loadlang`      | Load custom language file (`*.strings`)                                      |
 | `loadcolors`    | Load custom palette file (`*.tdesktop-palette`)                              |
 | `debugmode`     | Enable/disable debug logs. All network events will be logged if mode enabled |
+| `debugfiles`    | Enable/disable file downloads logging. Works only in `debugmode`             |
 | `viewlogs`      | Open the folder where debug logs are saved to                                |
 | `testmode`      | You will be switched to test cloud<sup>1</sup>                               |
 | `crashplease`   | Causes a crash                                                               |
 | `moderate`      | Binds keys 1-9 to buttons on bot keyboard. Key `q` sends command `/translate`|
-| `getdifference` | Force fetching updates                                                       |
+| `getdifference` | Issue `getDifference` MTProto command to fetch chat updates (e.g. messages)  |
+| `testupdate`    | Check for app updates                                                        |
 | `registertg`    | Force custom scheme register (assign tg:// URIs to `tdesktop`)               |
 | `export`        | Export your data                                                             |
-| `sounds_reset`  | Reset sounds                                                                 |
 | `msg_incoming`  | Change the sound when a new message arrives                                  |
 | `call_incoming` | Change the sound of incoming call                                            |
 | `call_connect`  | Change the sound of connection call                                          |
 | `call_outgoing` | Change the sound of outgoing call                                            |
 | `call_busy`     | Change the sound of busy call                                                |
 | `call_end`      | Change the sound of end call                                                 |
-
+| `sounds_reset`  | Reset sounds                                                                 |
 
 These can be found in [`Telegram/SourceFiles/settings/settings_codes.cpp`](https://github.com/telegramdesktop/tdesktop/blob/dev/Telegram/SourceFiles/settings/settings_codes.cpp).
 
