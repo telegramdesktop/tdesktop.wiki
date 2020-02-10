@@ -7,7 +7,6 @@ To enable or disable mode just open Settings and type the command.
 | `endpoints`     | Load custom DC Endpoints file (`*.tdesktop-endpoints`)                       |
 | `loadlang`      | Load custom language file (`*.strings`)                                      |
 | `loadcolors`    | Load custom palette file (`*.tdesktop-palette`)                              |
-| `edittheme`     | Show theme editor sidebar                                                    |
 | `debugmode`     | Enable/disable debug logs. All network events will be logged if mode enabled |
 | `viewlogs`      | Open the folder where debug logs are saved to                                |
 | `testmode`      | You will be switched to test cloud<sup>1</sup>                               |
