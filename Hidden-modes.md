@@ -12,7 +12,7 @@ To enable or disable mode just open Settings and type the command.
 | `viewlogs`      | Open the folder where debug logs are saved to                                |
 | `testmode`      | You will be switched to test cloud<sup>1</sup>                               |
 | `crashplease`   | Causes a crash                                                               |
-| `moderate`      | Toggle the moderate mode (?)                                                 |
+| `moderate`      | Binds keys 1-9 to buttons on bot keyboard. Key `q` sends command `/translate`|
 | `getdifference` | Force fetching updates                                                       |
 | `registertg`    | Force custom scheme register (assign tg:// URIs to `tdesktop`)               |
 | `export`        | Export your data                                                             |
