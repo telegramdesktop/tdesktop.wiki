@@ -4,8 +4,8 @@
         <th>Use</th>
     </tr>
 <tr>
-        <td>-scale</td>
-        <td>Change interface scale</td>
+        <td>-scale 75</td>
+        <td>Change interface scale to 75%</td>
     </tr>
     <tr>
         <td>-- &lt;url&gt;</td>
