@@ -1,9 +1,13 @@
 <table>
     <tr>
         <th>Switches</th>
-        <th> Use</th>
+        <th>Use</th>
     </tr>
 <tr>
+        <td>-scale</td>
+        <td>Change interface scale</td>
+    </tr>
+    <tr>
         <td>-- &lt;url&gt;</td>
         <td>Process t.me Url</td>
     </tr>
