@@ -8,4 +8,4 @@
 
 * Find out the deepest secrets in [[Hidden Modes]] page.
 
-* Integrate TDesktop to your system with [[Environment variables]].
+* Integrate TDesktop into your system with [[Environment variables]].
