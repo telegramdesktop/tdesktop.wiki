@@ -88,11 +88,15 @@
 <!---- Search ------>
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="3" align="center"><b> Search </b></td>
+      <td rowspan="4" align="center"><b> Search </b></td>
     </tr>
     <tr>
       <td> Search Selected Chat </td>
       <td align="center"> Ctrl + F </td>
+    </tr>
+    <tr>
+      <td> Search Across Chats </td>
+      <td align="center"> Ctrl + Shift + F </td>
     </tr>
     <tr>
       <td> Exit Search </td>
