@@ -2,7 +2,6 @@ To enable or disable mode just open Settings and type the command.
 
 | Command         | Description                                                                  |
 |:---------------:|------------------------------------------------------------------------------|
-| `workmode`      | Add a switch to hide/show all muted chats                                    |
 | `videoplayer`   | Use internal or external video player                                        |
 | `endpoints`     | Load custom DC Endpoints file (`*.tdesktop-endpoints`)                       |
 | `loadlang`      | Load custom language file (`*.strings`)                                      |
