@@ -8,7 +8,7 @@
   <thead>
     <tr>
       <th scope="col" width=20%> Category </th>
-      <th scope="col" width=40%> Command </th>
+      <th scope="col" width=40%> Action </th>
       <th scope="col" width=40%> Shortcut </th>
     </tr>
   </thead>
@@ -107,15 +107,11 @@
 <!---- Search ------>
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="4" align="center"><b> Search </b></td>
+      <td rowspan="3" align="center"><b> Search </b></td>
     </tr>
     <tr>
       <td> Search Selected Chat </td>
       <td align="center"> Ctrl + F </td>
-    </tr>
-    <tr>
-      <td> Search Across Chats </td>
-      <td align="center"> Ctrl + Shift + F </td>
     </tr>
     <tr>
       <td> Exit Search </td>
