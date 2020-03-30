@@ -50,6 +50,25 @@
     </tr>
 <!-- End Chat -->
 <!-------------->
+<!-- Folders -->
+    <tr colspan="3"><td></td></tr>
+    <tr>
+      <td rowspan="4" align="center"><b> Folders </b></td>
+    </tr>
+    <tr>
+      <td> Move to the folder below </td>
+      <td align="center"> Ctrl + Shift + ↓ </td>
+    </tr>
+    <tr>
+      <td> Move to the folder above </td>
+      <td align="center"> Ctrl + Shift + ↑ </td>
+    </tr>
+    <tr>
+      <td> Jump directly to the folder </td>
+      <td align="center"> Ctrl + Shift + 1 <br> Ctrl + Shift + 2 <br> Ctrl + Shift + 3 <br> Ctrl + Shift + 4 <br> Ctrl + Shift + 5 <br> Ctrl + Shift + 6 <br> Ctrl + Shift + 7 <br> Ctrl + Shift + 8 <br> Ctrl + Shift + 9 </td>
+    </tr>
+<!-- End Folders -->
+<!-------------->
 <!-- Messages -->
     <tr colspan="3"><td></td></tr>
     <tr>
@@ -61,7 +80,7 @@
     </tr>
     <tr>
       <td> Cancel Reply </td>
-      <td align="center"> Ctrl + ↓ </td>
+      <td align="center"> Ctrl + ↓ <br> Esc </td>
     </tr>
     <tr>
       <td> Edit Last Message Sent </td>
