@@ -65,7 +65,7 @@
     </tr>
     <tr>
       <td> Jump directly to the folder </td>
-      <td align="center"> Ctrl + Shift + 1 <br> Ctrl + Shift + 2 <br> Ctrl + Shift + 3 <br> Ctrl + Shift + 4 <br> Ctrl + Shift + 5 <br> Ctrl + Shift + 6 <br> Ctrl + Shift + 7 <br> Ctrl + Shift + 8 <br> Ctrl + Shift + 9 </td>
+      <td align="center"> Ctrl + 1 <br> Ctrl + 2 <br> Ctrl + 3 <br> Ctrl + 4 <br> Ctrl + 5 <br> Ctrl + 6 <br> Ctrl + 7 <br> Ctrl + 8 <br> Ctrl + 9 </td>
     </tr>
 <!-- End Folders -->
 <!-------------->
