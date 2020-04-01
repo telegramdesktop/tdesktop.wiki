@@ -1,1 +1,1 @@
-Main
+<Main|https://github.com/telegramdesktop/tdesktop/wiki>
