@@ -53,7 +53,7 @@
 <!-- Folders -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="4" align="center"><b> Folders </b></td>
+      <td rowspan="5" align="center"><b> Folders </b></td>
     </tr>
     <tr>
       <td> Move to the folder below </td>
@@ -65,7 +65,11 @@
     </tr>
     <tr>
       <td> Jump directly to the folder </td>
-      <td align="center"> Ctrl + 1 <br> Ctrl + 2 <br> Ctrl + 3 <br> Ctrl + 4 <br> Ctrl + 5 <br> Ctrl + 6 <br> Ctrl + 7 <br> Ctrl + 8 <br> Ctrl + 9 </td>
+      <td align="center"> Ctrl + 1 <br> Ctrl + 2 <br> Ctrl + 3 <br> Ctrl + 4 <br> Ctrl + 5 <br> Ctrl + 6 <br> Ctrl + 7 </td>
+    </tr>
+    <tr>
+      <td> Jump to the last folder </td>
+      <td align="center"> Ctrl + 8 </td>
     </tr>
 <!-- End Folders -->
 <!-------------->
