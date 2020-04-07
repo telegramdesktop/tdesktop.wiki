@@ -257,7 +257,7 @@
       <td align="center"> Back </td>
     </tr>
     <tr>
-      <td> Send Message Silently </td>
+      <td> Send Message Silently <br> Send Schedule Message </td>
       <td align="center"> Right Click on Send Button </td>
     </tr>
 <!-- End Mouse Shortcuts -->
