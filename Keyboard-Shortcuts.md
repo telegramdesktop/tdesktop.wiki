@@ -160,10 +160,6 @@
       <td align="center"> Ctrl + 0 </td>
     </tr>
     <tr>
-      <td> Pinned Chats </td>
-      <td align="center"> Ctrl + 1 <br> Ctrl + 2 <br> Ctrl + 3 <br> Ctrl + 4 <br> Ctrl + 5 </td>
-    </tr>
-    <tr>
       <td> Archived Chat </td>
       <td align="center"> Ctrl + 9 </td>
     </tr>
