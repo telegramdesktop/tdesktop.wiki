@@ -160,6 +160,11 @@
       <td align="center"> Ctrl + 0 </td>
     </tr>
     <tr>
+      <td> Jump directly to pinned chat (if there is no folder) </td>
+      <td align="center"> Ctrl + 1 <br> Ctrl + 2 <br> Ctrl + 3 <br> Ctrl + 4 <br> Ctrl + 5 <br> Ctrl + 6 <br> 
+</td>
+    </tr>
+    <tr>
       <td> Archived Chat </td>
       <td align="center"> Ctrl + 9 </td>
     </tr>
