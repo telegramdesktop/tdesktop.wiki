@@ -25,6 +25,10 @@
       <td align="center"> ↑ <br> ↓ <br> PageUp <br> PageDown </td>
     </tr>
     <tr>
+      <td> Speed up in-Chat Navigation </td>
+      <td align="center"> Shift + Scroll </td>
+    </tr>
+    <tr>
       <td> Suggested Stickers Navigation </td>
       <td align="center"> ↑ <br> ← <br> → <br> ↓ </td>
     </tr>
