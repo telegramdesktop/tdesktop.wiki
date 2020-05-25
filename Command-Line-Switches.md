@@ -55,27 +55,11 @@
         <td>-workdir &lt;directory&gt;</td>
         <td>Working Directory.</td>
     </tr>
-    
-</table>
-Need Editing
-
-<table>
-    <tr>
-        <th>Switches</th>
-        <th> Use</th>
-    </tr>
-    <tr>
-        <td>-exename</td>
-        <td>Executable name</td>
-    </tr>
     <tr>
         <td>-fixprevious</td>
-        <td>Fixing previous instance</td>
+        <td>Fix previous installation</td>
     </tr>
-    <tr>
-        <td>-writeprotected</td>
-        <td>If writeprotected</td>
-    </tr>
+    
 </table>
 For Devs
 
@@ -94,7 +78,7 @@ For Devs
     </tr>
     <tr>
         <td>-testmode</td>
-        <td>Test mode</td>
+        <td>Use test servers</td>
     </tr>
     
 </table>
