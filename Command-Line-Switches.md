@@ -70,11 +70,11 @@ For Devs
     </tr>
     <tr>
         <td>-cleanup</td>
-        <td>Cleanup before complete uninstall </td>
+        <td>Cleanup before complete uninstall</td>
     </tr>
     <tr>
         <td>-key</td>
-        <td>Config </td>
+        <td>Encrypted storage file name</td>
     </tr>
     <tr>
         <td>-testmode</td>
