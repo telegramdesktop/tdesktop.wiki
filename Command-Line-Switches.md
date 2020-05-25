@@ -20,6 +20,10 @@
         <td>Enable logs</td>
     </tr>
     <tr>
+        <td>-freetype</td>
+        <td>Use freetype font engine on Windows and macOS</td>
+    </tr>
+    <tr>
         <td>-externalupdater</td>
         <td>Set Updater Disabled At Startup</td>
     </tr>
