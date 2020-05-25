@@ -16,6 +16,7 @@ To enable or disable mode just open Settings and type the command.
 | `testupdate`    | Check for app updates                                                        |
 | `registertg`    | Force custom scheme register (assign tg:// URIs to `tdesktop`)               |
 | `export`        | Export your data                                                             |
+| `freetype`      | Change font engine on Windows and macOS                                      |
 | `msg_incoming`  | Change the sound when a new message arrives                                  |
 | `call_incoming` | Change the sound of incoming call                                            |
 | `call_connect`  | Change the sound of connection call                                          |
