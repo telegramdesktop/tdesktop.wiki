@@ -77,16 +77,6 @@
     </tr>
 <!-- End Folders -->
 <!-------------->
-<!-- Accounts -->
-    <tr colspan="3"><td></td></tr>
-    <tr>
-      <td rowspan="2" align="center"><b> Accounts </b></td>
-    </tr>
-      <td> Jump directly to the account </td>
-      <td align="center"> Alt + 1 <br> Alt + 2 <br> Alt + 3
-    </tr>
-<!-- End Accounts -->
-<!-------------->
 <!-- Messages -->
     <tr colspan="3"><td></td></tr>
     <tr>
