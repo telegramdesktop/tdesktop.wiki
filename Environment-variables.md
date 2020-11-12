@@ -1,5 +1,4 @@
 Currently, there are multiple Linux-only environment variables:
-* `TDESKTOP_DISABLE_TRAY_COUNTER` - disables badge counter on tray icon and transfers icon rendering completely to the panel side (if you're using [SNI](https://www.freedesktop.org/wiki/Specifications/StatusNotifierItem/StatusNotifierItem/)-based tray)
 * `TDESKTOP_USE_PORTAL` - enables usage of XDG Desktop Portal on official binary, gives possibility to use KDE dialogs. Similar to `GTK_USE_PORTAL` on Firefox. There is no sense in this option on distribution packages, since they can use your system dialogs out-of-the-box.
 * `QT_QPA_PLATFORMTHEME`: Specify which dialogs (including file chooser) to use. Set to `gtk3`to use GTK dialogs.
 * `TDESKTOP_DISABLE_GTK_INTEGRATION` - disable GTK integration (GTK clipboard, GTK file dialog, GTK icon theme), use the system platformtheme plugin.
@@ -10,7 +9,7 @@ You can add these variables into `~/.pam_environment` or `/etc/environment`. Kee
 
 Example:
 ```
-TDESKTOP_DISABLE_TRAY_COUNTER=1
 TDESKTOP_USE_PORTAL=1
+TDESKTOP_I_KNOW_ABOUT_GTK_INCOMPATIBILITY=1
 SOME_VARIABLE_FOR_OTHER_SOFTWARE=foobar
 ```
