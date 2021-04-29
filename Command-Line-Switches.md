@@ -25,7 +25,7 @@
     </tr>
     <tr>
         <td>-externalupdater</td>
-        <td>Set Updater Disabled At Startup</td>
+        <td>Indicate updates are managed by external manager.<br>Having path to the binary in `/etc/tdesktop/externalupdater` will do the same.</td>
     </tr>
     <tr>
         <td>-many</td>
