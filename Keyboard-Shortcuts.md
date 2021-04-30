@@ -104,7 +104,7 @@
     </tr>
     <tr>
       <td> Zoom Image/Video In<br> Zoom Image/Video Out </td>
-      <td align="center"> Ctrl + Num+ <br> Ctrl + Num- </td>
+      <td align="center"> Ctrl + PadNum+ <br> Ctrl + PadNum- </td>
     </tr>
     <tr>
       <td> Send GIF Directly </td>
