@@ -14,7 +14,7 @@ To enable or disable mode just open Settings and type the command.
 | `getdifference`  | Issue `getDifference` MTProto command to fetch chat updates (e.g. messages)     |
 | `testupdate`     | Get a test update (i.e. one that is not even tested to apply correctly) one-time|
 | `folders`        | Open folders settings                                                           |
-| `registertg`     | Force custom scheme register (assign tg:// URIs to `tdesktop`)                  |
+| `registertg`     | Force custom scheme register (assign tg:// URIs to the app)                     |
 | `installlauncher`| Force .desktop file installation on Linux                                       |
 | `freetype`       | Change font engine on Windows and macOS                                         |
 | `msg_incoming`   | Change the sound when a new message arrives                                     |
