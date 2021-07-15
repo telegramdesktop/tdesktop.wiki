@@ -73,10 +73,10 @@ Service flags:
     </tr>
     <tr>
         <td>-fixprevious</td>
-        <td>Service flag to run migration code for the installer</td>
+        <td>Service flag for the installer to run migration code</td>
     </tr>
     <tr>
         <td>-cleanup</td>
-        <td>Service flag for installer to remove shortcuts created by options from the app settings</td>
+        <td>Service flag for the installer to remove shortcuts created by options from the app settings</td>
     </tr>
 </table>
