@@ -7,7 +7,7 @@ To enable or disable mode just open Settings and type the command.
 | `loadlang`       | Load custom language file (`*.strings`)                                                              |
 | `loadcolors`     | Load custom palette file (`*.tdesktop-palette`)                                                      |
 | `debugmode`      | Enable/disable debug logs. All network events will be logged if the mode is enabled                  |
-| `viewlogs`       | Open the folder where debug logs are saved to                                                        |
+| `viewlogs`       | Open the folder where non-debug log is saved to                                                      |
 | `testmode`       | You will be switched to test cloud<sup>1</sup> (works only before any account is added, `Shift+Alt+Right Click` on `Add Account` button after that)|
 | `crashplease`    | Causes a crash (useful for testing crash reporter)                                                   |
 | `moderate`       | Binds keys 1-9 to buttons on bot keyboard. Key `q` sends command `/translate`                        |
