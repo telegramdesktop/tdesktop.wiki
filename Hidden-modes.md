@@ -8,7 +8,7 @@ To enable or disable mode just open Settings and type the command.
 | `loadcolors`     | Load custom palette file (`*.tdesktop-palette`)                                 |
 | `debugmode`      | Enable/disable debug logs. All network events will be logged if mode enabled    |
 | `viewlogs`       | Open the folder where debug logs are saved to                                   |
-| `testmode`       | You will be switched to test cloud<sup>1</sup> (works only before any account is added, Shift+Alt+Right Click after that)|
+| `testmode`       | You will be switched to test cloud<sup>1</sup> (works only before any account is added, Shift+Alt+Right Click on Add Account button after that)|
 | `crashplease`    | Causes a crash                                                                  |
 | `moderate`       | Binds keys 1-9 to buttons on bot keyboard. Key `q` sends command `/translate`   |
 | `getdifference`  | Issue `getDifference` MTProto command to fetch chat updates (e.g. messages)     |
