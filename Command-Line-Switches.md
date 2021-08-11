@@ -8,10 +8,6 @@
         <td>Change interface scale to 75%</td>
     </tr>
     <tr>
-        <td>-externalupdater</td>
-        <td>Indicate updates are managed by external manager.<br>Having path to the binary in <code>/etc/tdesktop/externalupdater</code> will do the same.</td>
-    </tr>
-    <tr>
         <td>-startintray</td>
         <td>Start the app minimized to tray</td>
     </tr>
