@@ -1,4 +1,4 @@
-To enable or disable mode just open Settings and type the command.
+To enable or disable a mode, open settings and type its command.
 
 | Command          | Description                                                                                          |
 |:----------------:|------------------------------------------------------------------------------------------------------|
