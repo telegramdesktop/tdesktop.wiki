@@ -75,4 +75,8 @@ Service flags:
         <td>-cleanup</td>
         <td>Service flag for the installer to remove shortcuts created by options from the app settings</td>
     </tr>
+    <tr>
+        <td>-quit</td>
+        <td>Service flag for quit item in launcher shortcut</td>
+    </tr>
 </table>
