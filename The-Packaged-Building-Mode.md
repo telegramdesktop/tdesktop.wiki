@@ -7,7 +7,7 @@ As of October 11, 2021, this mode is proven to work on Linux and macOS (you can 
 To build in the packaged building mode, as of October 11, 2021, you need:
 * [Python](https://www.python.org/) (2 or 3, required for codegens)
 * [extra-cmake-modules](https://invent.kde.org/frameworks/extra-cmake-modules) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
-* [Qt5](https://www.qt.io) (required, qtbase, qtimageformats, qtsvg, qtdbus if **DESKTOP_APP_DISABLE_DBUS_INTEGRATION** is not set; make sure qtimageformats is a hard runtime dependency, tdesktop requires the webp plugin to be present)
+* [Qt5](https://www.qt.io) (required: qtbase, qtimageformats, qtsvg; qtdbus if **DESKTOP_APP_DISABLE_DBUS_INTEGRATION** is not set; make sure qtimageformats is a hard runtime dependency, tdesktop requires the webp plugin to be present)
 * [libtgvoip](https://github.com/telegramdesktop/libtgvoip) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since it's a legacy library and its upstream build scripts aren't adapted to build with tg_owt, so the calls will crash due to two webrtc libraries being in one address space, on Linux it depends on ALSA/pulseaudio that can be turned off with **LIBTGVOIP_DISABLE_ALSA**/**LIBTGVOIP_DISABLE_PULSEAUDIO** respectively when building the bundled copy)
 * [tg_owt](https://github.com/desktop-app/tg_owt) (required)
 * [libdbusmenu-qt](https://github.com/unity8-team/libdbusmenu-qt) (Linux-only, fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
