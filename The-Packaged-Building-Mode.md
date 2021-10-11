@@ -22,6 +22,7 @@ To build in the packaged building mode, as of October 11, 2021, you need:
 * [OpenAL](https://github.com/kcat/openal-soft) (required, you can try to use the system version on macOS)
 * [OpenSSL](https://github.com/openssl/openssl) (required)
 * [Opus](https://github.com/xiph/opus) (required)
+* [QR Code Generator](https://github.com/nayuki/QR-Code-generator) (required, fallbacks to the bundled copy if not found)
 * [range-v3](https://github.com/ericniebler/range-v3) (required, fallbacks to the bundled copy if not found)
 * [rlottie](https://github.com/Samsung/rlottie) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
 * [rnnoise](https://github.com/xiph/rnnoise) (required)
