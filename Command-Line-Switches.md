@@ -20,7 +20,7 @@
 Flags for debug purposes:
 <table>
     <tr>
-        <th>Internal Switches</th>
+        <th>Switches</th>
         <th>Use</th>
     </tr>
     <tr>
