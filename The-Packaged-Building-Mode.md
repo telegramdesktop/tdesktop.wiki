@@ -41,7 +41,7 @@ As of October 11, 2021, there's **DESKTOP_APP_USE_PACKAGED_FONTS** that defaults
 
 I won't describe how to build all the dependencies since the point of the manual is how to build tdesktop using pre-built packages, but I'll describe how to build tg_owt, Telegram's fork of [Intel's fork](https://github.com/open-webrtc-toolkit/owt-deps-webrtc) of [Google WebRTC library](https://webrtc.googlesource.com/src). Sounds like a matroska, yeah? The reason for that is they use H265 for calls that is present only in Intel's fork. The reason for their own fork is Telegram uses libraries such as ffmpeg that are used by webrtc as well, but it uses its own bundled copy and then multiple copies of the same libraries mess up in one binary. There's also an annoying thing you must use gclient to clone webrtc and its minimal supported version of macOS is greater than minimal supported version of macOS in webrtc itself, so you can't build on older macOS just due to gclient. If these two problems aren't problems for you, you can try your luck with the Intel's fork. I think, it should work, but you would need some changes to tdesktop's cmake files since it finds tg_owt with find_package in the packaged mode.
 
-tg_owt dependencies:
+tg_owt dependencies, as of October 11, 2021:
 * [abseil](https://github.com/abseil/abseil-cpp) (required, fallbacks to the bundled copy if not found)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
 * [glib](https://gitlab.gnome.org/GNOME/glib) (can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
