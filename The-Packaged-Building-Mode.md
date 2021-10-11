@@ -53,7 +53,7 @@ tg_owt dependencies:
 * [PipeWire](https://gitlab.freedesktop.org/pipewire/pipewire) (can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
 * [usrsctp](https://github.com/sctplab/usrsctp) (required, fallbacks to the bundled copy if not found)
 * [VPX](https://chromium.googlesource.com/webm/libvpx) (required, fallbacks to the bundled copy if not found)
-* X11: Xcomposite Xdamage Xext Xfixes Xrender Xrandr Xtst
+* X11: Xcomposite Xdamage Xext Xfixes Xrender Xrandr Xtst (required)
 
 ```
 cmake -B build . -DBUILD_SHARED_LIBS=OFF -DTG_OWT_BUILD_AUDIO_BACKENDS=OFF
