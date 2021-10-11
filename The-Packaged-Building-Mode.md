@@ -1,5 +1,7 @@
 **The Packaging Building Mode** is an unofficial building mode made by the community that uses cmake features like find_package, find_library and pkg-config's pkg_search_modules. The official building instructions uses self-built static libraries of pre-defined versions installed to hard-coded paths. That mode is official since it's made by the hired developer who is mostly a Windows developer and this is convenient on Windows, so these practices are used in official building instructions of other platforms, as well.
 
+**Disclaimer:** This instruction is not for newbies, it doesn't describe all the things in detail, it's more a documentation on a mode for experienced enough users, mostly package maintainers wiling to build tdesktop with system packages. If you want to just build tdesktop, use official instructions.
+
 As of October 11, 2021, this mode is proven to work on Linux and macOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
 To build in the packaged building mode, as of October 11, 2021, you need:
