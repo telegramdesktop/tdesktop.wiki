@@ -22,7 +22,7 @@ To build in the packaged building mode, as of October 11, 2021, you need:
 * minizip (part of [zlib](https://github.com/madler/zlib), required, fallbacks to the bundled copy if not found)
 * [OpenAL](https://github.com/kcat/openal-soft) (required, you can try to use the system version on macOS)
 * [OpenSSL](https://github.com/openssl/openssl) (required)
-* [opus](https://github.com/xiph/opus) (required)
+* [Opus](https://github.com/xiph/opus) (required)
 * [range-v3](https://github.com/ericniebler/range-v3) (required, fallbacks to the bundled copy if not found)
 * [rlottie](https://github.com/Samsung/rlottie) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
 * [rnnoise](https://github.com/xiph/rnnoise) (required)
@@ -35,11 +35,25 @@ As of October 11, 2021, packaged mode is the default, it's controlled by **DESKT
 
 As of October 11, 2021, there's **DESKTOP_APP_USE_PACKAGED_LAZY**, it silences the warnings when some library is not found + activates bundling of third-party (i.e. not included in Qt) CJK input methods for Linux (as of October 11, 2021: fcitx, fcitx5, hime, nimf). It's invented for self-contained distribution formats like AppImage, Flatpak, Snap. The official non-packaged mode bundles them as well.
 
-As of October 11, 2021, there's **DESKTOP_APP_USE_PACKAGED_FFMPEG_STATIC** invented for convenient building of macOS app bundle. That is, macdeployqt rewrites rpaths of direct dependencies only and doesn't process libraries recursively. Since brew's ffmpeg contains a lot of dependencies, you may want to build ffmpeg manually and link it statically, to avoid the headache of manual libraries processing.
+As of October 11, 2021, there's **DESKTOP_APP_USE_PACKAGED_FFMPEG_STATIC** and **TG_OWT_PACKAGED_BUILD_FFMPEG_STATIC** (for tg_owt respectively) invented for convenient building of macOS app bundle. That is, macdeployqt rewrites rpaths of direct dependencies only and doesn't process libraries recursively. Since brew's ffmpeg contains a lot of dependencies, you may want to build ffmpeg manually and link it statically, to avoid the headache of manual libraries processing.
 
 As of October 11, 2021, there's **DESKTOP_APP_USE_PACKAGED_FONTS** that defaults to ON. If you leave it to default value, make sure your package hardly depends on Open Sans font in your packaging system. tdesktop's widgets won't work properly without Open Sans. If you can't package Open Sans or make tdesktop depend on it, set **DESKTOP_APP_USE_PACKAGED_FONTS** to OFF. That way, you can provide non-broken UI for users of your package.
 
 I won't describe how to build all the dependencies since the point of the manual is how to build tdesktop using pre-built packages, but I'll describe how to build tg_owt, Telegram's fork of [Intel's fork](https://github.com/open-webrtc-toolkit/owt-deps-webrtc) of [Google WebRTC library](https://webrtc.googlesource.com/src). Sounds like a matroska, yeah? The reason for that is they use H265 for calls that is present only in Intel's fork. The reason for their own fork is Telegram uses libraries such as ffmpeg that are used by webrtc as well, but it uses its own bundled copy and then multiple copies of the same libraries mess up in one binary. There's also an annoying thing you must use gclient to clone webrtc and its minimal supported version of macOS is greater than minimal supported version of macOS in webrtc itself, so you can't build on older macOS just due to gclient. If these two problems aren't problems for you, you can try your luck with the Intel's fork. I think, it should work, but you would need some changes to tdesktop's cmake files since it finds tg_owt with find_package in the packaged mode.
+
+tg_owt dependencies:
+* [abseil](https://github.com/abseil/abseil-cpp) (required, fallbacks to the bundled copy if not found)
+* [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
+* [glib](https://gitlab.gnome.org/GNOME/glib) (can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
+* [JPEG](https://github.com/mozilla/mozjpeg) (required)
+* [libevent](https://github.com/libevent/libevent) (required, fallbacks to the bundled copy if not found)
+* [OpenH264](https://github.com/cisco/openh264) (required, fallbacks to the bundled copy if not found)
+* [OpenSSL](https://github.com/openssl/openssl) (required)
+* [Opus](https://github.com/xiph/opus) (required)
+* [PipeWire](https://gitlab.freedesktop.org/pipewire/pipewire) (can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
+* [usrsctp](https://github.com/sctplab/usrsctp) (required, fallbacks to the bundled copy if not found)
+* [VPX](https://chromium.googlesource.com/webm/libvpx) (required, fallbacks to the bundled copy if not found)
+* X11: Xcomposite Xdamage Xext Xfixes Xrender Xrandr Xtst
 
 ```
 cmake -B build . -DBUILD_SHARED_LIBS=OFF -DTG_OWT_BUILD_AUDIO_BACKENDS=OFF
