@@ -1,8 +1,8 @@
 **The Packaging Building Mode** is an unofficial building mode made by the community that uses cmake features like find_package, find_library and pkg-config's pkg_search_modules. The official building instructions uses self-built static libraries of pre-defined versions installed to hard-coded paths. That mode is official since it's made by the hired developer who is mostly a Windows developer and this is convenient on Windows, so these practices are used in official building instructions of other platforms, as well.
 
-**Disclaimer:** This instruction is not for newbies, it doesn't describe all the things in detail, it's more a documentation on a mode for experienced enough users, mostly package maintainers wiling to build tdesktop with system packages. If you want to just build tdesktop, use official instructions.
+**Disclaimer:** This instruction is not for newbies, it doesn't describe all the things in detail, it's more a documentation on a mode for experienced enough users, mostly package maintainers willing to build tdesktop with system packages. If you want to just build tdesktop, use official instructions.
 
-As of October 11, 2021, this mode is proven to work on Linux and macOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
+As of October 11, 2021, this mode is proven to work on Linux, FreeBSD and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
 To build in the packaged building mode, as of October 11, 2021, you need:
 * [Python](https://www.python.org/) (2 or 3, required for codegens)
@@ -10,10 +10,10 @@ To build in the packaged building mode, as of October 11, 2021, you need:
 * [Qt5](https://www.qt.io) (required: qtbase, qtimageformats, qtsvg; make sure qtimageformats is a hard runtime dependency, tdesktop requires the webp plugin to be present)
 * [libtgvoip](https://github.com/telegramdesktop/libtgvoip) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since it's a legacy library and its upstream build scripts aren't adapted to build with tg_owt, so the calls will crash due to two webrtc libraries being in one address space, on Linux it depends on ALSA/pulseaudio that can be turned off with **LIBTGVOIP_DISABLE_ALSA**/**LIBTGVOIP_DISABLE_PULSEAUDIO** respectively when building the bundled copy)
 * [tg_owt](https://github.com/desktop-app/tg_owt) (required)
-* [libdbusmenu-qt](https://github.com/unity8-team/libdbusmenu-qt) (Linux-only, fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
+* [libdbusmenu-qt](https://github.com/unity8-team/libdbusmenu-qt) (Linux/FreeBSD, fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
 * [tl-expected](https://github.com/TartanLlama/expected) (required, fallbacks to the bundled copy if not found)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
-* [glibmm](https://gitlab.gnome.org/GNOME/glibmm) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
+* [glibmm](https://gitlab.gnome.org/GNOME/glibmm) (Linux/FreeBSD, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
 * [Microsoft's GSL](https://github.com/Microsoft/GSL) (required, fallbacks to the bundled copy if not found)
 * [Hunspell](https://github.com/hunspell/hunspell) (fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_SPELLCHECK**, can be replaced with enchant on Linux with **DESKTOP_APP_USE_ENCHANT**, but you should know that enchant backend is proven to crash continuously and drain your RAM if you have too much dictionaries installed)
 * [jemalloc](https://github.com/jemalloc/jemalloc) (required, Linux-only, fallbacks to the bundled copy if not found, it's recommended to build it with clang to avoid random crashes)
@@ -28,7 +28,7 @@ To build in the packaged building mode, as of October 11, 2021, you need:
 * [rnnoise](https://github.com/xiph/rnnoise) (required)
 * [wayland-client](https://gitlab.freedesktop.org/wayland/wayland) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
 * [WebKitGTK](https://github.com/WebKit/WebKit) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_WEBKITGTK**)
-* [xcb, xcb-record, xcb-screensaver](https://gitlab.freedesktop.org/xorg/lib/libxcb), [xcb-keysyms](https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
+* [xcb, xcb-record, xcb-screensaver](https://gitlab.freedesktop.org/xorg/lib/libxcb), [xcb-keysyms](https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms) (Linux/FreeBSD, can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
 * [zlib](https://github.com/madler/zlib) (required)
 
 As of October 11, 2021, packaged mode is the default, it's controlled by **DESKTOP_APP_USE_PACKAGED**. Its default value depends on **DESKTOP_APP_SPECIAL_TARGET** that indicates official building mode. That is, you should never override **DESKTOP_APP_SPECIAL_TARGET** default value or you can end up with hardcoded paths, autoupdater and the requesting of private keys you don't have.
