@@ -11,7 +11,6 @@ To build in the packaged building mode, as of October 11, 2021, you need:
 * [libtgvoip](https://github.com/telegramdesktop/libtgvoip) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since it's a legacy library and its upstream build scripts aren't adapted to build with tg_owt, so the calls will crash due to two webrtc libraries being in one address space, on Linux it depends on ALSA/pulseaudio that can be turned off with **LIBTGVOIP_DISABLE_ALSA**/**LIBTGVOIP_DISABLE_PULSEAUDIO** respectively when building the bundled copy)
 * [tg_owt](https://github.com/desktop-app/tg_owt) (required)
 * [libdbusmenu-qt](https://github.com/unity8-team/libdbusmenu-qt) (Linux/FreeBSD, fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
-* [tl-expected](https://github.com/TartanLlama/expected) (required, fallbacks to the bundled copy if not found)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
 * [glibmm](https://gitlab.gnome.org/GNOME/glibmm) (Linux/FreeBSD, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
 * [Microsoft's GSL](https://github.com/Microsoft/GSL) (required, fallbacks to the bundled copy if not found)
@@ -26,9 +25,11 @@ To build in the packaged building mode, as of October 11, 2021, you need:
 * [range-v3](https://github.com/ericniebler/range-v3) (required, fallbacks to the bundled copy if not found)
 * [rlottie](https://github.com/Samsung/rlottie) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
 * [rnnoise](https://github.com/xiph/rnnoise) (required)
+* [tl-expected](https://github.com/TartanLlama/expected) (required, fallbacks to the bundled copy if not found)
 * [wayland-client](https://gitlab.freedesktop.org/wayland/wayland) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
 * [WebKitGTK](https://github.com/WebKit/WebKit) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_WEBKITGTK**)
 * [xcb, xcb-record, xcb-screensaver](https://gitlab.freedesktop.org/xorg/lib/libxcb), [xcb-keysyms](https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms) (Linux/FreeBSD, can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
+* [xxHash](https://github.com/Cyan4973/xxHash) (required, fallbacks to the bundled copy if not found)
 * [zlib](https://github.com/madler/zlib) (required)
 
 As of October 11, 2021, packaged mode is the default, it's controlled by **DESKTOP_APP_USE_PACKAGED**. Its default value depends on **DESKTOP_APP_SPECIAL_TARGET** that indicates official building mode. That is, you should never override **DESKTOP_APP_SPECIAL_TARGET** default value or you can end up with hardcoded paths, autoupdater and the requesting of private keys you don't have.
