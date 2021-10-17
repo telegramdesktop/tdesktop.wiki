@@ -25,7 +25,7 @@ To build in the packaged building mode, as of October 11, 2021, you need:
     * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
     * [glib](https://gitlab.gnome.org/GNOME/glib) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [JPEG](https://github.com/mozilla/mozjpeg) (required)
-    * [libevent](https://github.com/libevent/libevent) (required, fallbacks to the bundled copy if not found)
+    * [libevent](https://github.com/libevent/libevent) (Linux-only,required, fallbacks to the bundled copy if not found)
     * [OpenH264](https://github.com/cisco/openh264) (required, fallbacks to the bundled copy if not found)
     * [OpenSSL](https://github.com/openssl/openssl) (required)
     * [Opus](https://github.com/xiph/opus) (required)
