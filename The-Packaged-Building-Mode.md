@@ -35,6 +35,8 @@ To build in the packaged building mode, as of October 11, 2021, you need:
     * [usrsctp](https://github.com/sctplab/usrsctp) (required, fallbacks to the bundled copy if not found)
     * [VPX](https://chromium.googlesource.com/webm/libvpx) (required, fallbacks to the bundled copy if not found)
     * X11: Xcomposite Xdamage Xext Xfixes Xrender Xrandr Xtst (Linux/FreeBSD, required)
+    * ALSA (Linux-only)
+    * PulseAudio (Linux-only)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
 * [glibmm](https://gitlab.gnome.org/GNOME/glibmm) (Linux/FreeBSD, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
 * [Microsoft's GSL](https://github.com/Microsoft/GSL) (required, fallbacks to the bundled copy if not found)
