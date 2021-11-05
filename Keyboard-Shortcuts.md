@@ -131,7 +131,7 @@
     </tr>
     <tr>
       <td> Search Contact </td>
-      <td align="center"> Ctrl+J </td>
+      <td align="center"> Ctrl + J </td>
     </tr>
 <!---- End Search ------>
 <!---------------------->
