@@ -119,7 +119,7 @@
 <!---- Search ------>
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="3" align="center"><b> Search </b></td>
+      <td rowspan="4" align="center"><b> Search </b></td>
     </tr>
     <tr>
       <td> Search Selected Chat </td>
@@ -128,6 +128,10 @@
     <tr>
       <td> Exit Search </td>
       <td align="center"> Esc </td>
+    </tr>
+    <tr>
+      <td> Search Contact </td>
+      <td align="center"> Ctrl+J </td>
     </tr>
 <!---- End Search ------>
 <!---------------------->
