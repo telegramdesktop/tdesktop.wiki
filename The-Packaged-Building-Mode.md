@@ -37,10 +37,11 @@ To build in the packaged building mode, as of October 11, 2021, you need:
     * X11: Xcomposite Xdamage Xext Xfixes Xrender Xrandr Xtst (Linux/FreeBSD, required)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
 * [glibmm](https://gitlab.gnome.org/GNOME/glibmm) (Linux/FreeBSD, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
-* [Microsoft's GSL](https://github.com/Microsoft/GSL) (required, fallbacks to the bundled copy if not found)
+* [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, fallbacks to poor QThreadPool)
+* [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, fallbacks to the bundled copy if not found)
 * [Hunspell](https://github.com/hunspell/hunspell) (fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_SPELLCHECK**, can be replaced with enchant on Linux with **DESKTOP_APP_USE_ENCHANT**, but you should know that enchant backend is proven to crash continuously and drain your RAM if you have too much dictionaries installed)
 * [jemalloc](https://github.com/jemalloc/jemalloc) (required, Linux-only, fallbacks to the bundled copy if not found, it's recommended to build it with clang to avoid random crashes)
-* [kwayland](https://invent.kde.org/frameworks/kwayland) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
+* [kwayland](https://invent.kde.org/frameworks/kwayland) (Linux-only, fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
 * [libdbusmenu-qt](https://launchpad.net/libdbusmenu-qt) (Linux/FreeBSD, fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
 * [LZ4](https://github.com/lz4/lz4) (fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_LOTTIE_USE_CACHE**=OFF)
 * minizip (part of [zlib](https://github.com/madler/zlib), required, fallbacks to the bundled copy if not found)
@@ -67,7 +68,7 @@ As of October 11, 2021, there's **DESKTOP_APP_USE_PACKAGED_FONTS** that defaults
 I won't describe how to build all the dependencies since the point of the manual is how to build tdesktop using pre-built packages, but I'll describe how to build tg_owt, Telegram's fork of [Intel's fork](https://github.com/open-webrtc-toolkit/owt-deps-webrtc) of [Google WebRTC library](https://webrtc.googlesource.com/src). Sounds like a matroska, yeah? The reason for that is they use H265 for calls that is present only in Intel's fork. The reason for their own fork is Telegram uses libraries such as ffmpeg that are used by WebRTC as well, but WebRTC uses its own bundled copies that results in multiple copies of the same libraries mess up in one binary. There's also an annoying thing you must use gclient to clone webrtc and its minimal supported version of macOS is greater than minimal supported version of macOS in webrtc itself, so you can't build on older macOS just due to gclient. If these two problems aren't problems for you, you can try your luck with the Intel's fork. I think, it should work, but you would need some changes to tdesktop's cmake files since it finds tg_owt with find_package in the packaged mode.
 
 ```
-cmake -B build . -DBUILD_SHARED_LIBS=OFF -DTG_OWT_BUILD_AUDIO_BACKENDS=OFF
+cmake -B build .
 cmake --build build
 cmake --install build
 ```
