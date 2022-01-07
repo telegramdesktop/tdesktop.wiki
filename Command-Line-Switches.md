@@ -32,10 +32,6 @@ Flags for debug purposes:
         <td>Use freetype font engine on Windows and macOS</td>
     </tr>
     <tr>
-        <td>-many</td>
-        <td>To run many instances with the same profile directory (this will lead to profile files corruption)</td>
-    </tr>
-    <tr>
         <td>-key</td>
         <td>Encrypted storage file name</td>
     </tr>
