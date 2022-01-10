@@ -207,7 +207,7 @@
 <!-- Selected Text -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="8" align="center"><b> Selected Text </b></td>
+      <td rowspan="9" align="center"><b> Selected Text </b></td>
     </tr>
     <tr>
       <td> Bold </td>
@@ -232,6 +232,10 @@
     <tr>
       <td> Null / Plain Text </td>
       <td align="center"> Ctrl + Shift + N </td>
+    </tr>
+    <tr>
+      <td> Spoiler </td>
+      <td align="center"> Ctrl + Shift + P </td>
     </tr>
     <tr>
       <td> Strikethrough </td>
