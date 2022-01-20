@@ -238,7 +238,7 @@
 <!-- Mouse Shortcuts ---->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="8" align="center"><b> Mouse Shortcuts </b></td>
+      <td rowspan="9" align="center"><b> Mouse Shortcuts </b></td>
     </tr>
     <tr>
       <td> Reply </td>
