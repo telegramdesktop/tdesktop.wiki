@@ -99,16 +99,8 @@
       <td align="center"> Delete </td>
     </tr>
     <tr>
-      <td> Edit Media </td>
-      <td align="center"> Ctrl + E </td>
-    </tr>
-    <tr>
       <td> Zoom Image/Video In<br> Zoom Image/Video Out </td>
       <td align="center"> Ctrl + PadNum+ <br> Ctrl + PadNum- </td>
-    </tr>
-    <tr>
-      <td> Send GIF Directly </td>
-      <td align="center"> Ctrl + Click GIF </td>
     </tr>
     <tr>
       <td> Open Bot Profile via Inline Message </td>
@@ -271,6 +263,10 @@
     <tr>
       <td> Exit Archived Chats </td>
       <td align="center"> Back </td>
+    </tr>
+    <tr>
+      <td> Edit Media </td>
+      <td align="center"> Upload picture and click preview </td>
     </tr>
     <tr>
       <td> Send Message Silently <br> Send Schedule Message </td>
