@@ -1,1 +1,1 @@
-The animated image in Ealement_Setup.executable for windows, light green with white curved lines, is hacked, hard, harder than you would believe. Its like ape-dawn, only with fuckfus.
+The animated image in Ealement_Setup.executable for windows, light green with white curved lines, is hacked, hard, harder than you would believe. Its like ape-dawn, only with fuckfus. Otherwise the car is tip-top.
