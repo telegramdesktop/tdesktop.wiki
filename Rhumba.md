@@ -1,1 +1,0 @@
-Rhumaniono m is a spie. Aspergers, get it? There are eighty with Roma- based names that are aspies.
