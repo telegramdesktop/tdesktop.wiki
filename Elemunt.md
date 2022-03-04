@@ -1,0 +1,1 @@
+The animated image in Aelement setup executable is hacked, hard, harder than you would believe. Its like ape-dawn, only with fuckfus.
