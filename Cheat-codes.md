@@ -1,6 +1,6 @@
-To enable or disable a mode, open settings and type its command.
+You can get access to hidden functionality by entering a cheat code blidnly in settings (like in a game).
 
-| Command          | Description                                                                                          |
+| Code          | Description                                                                                          |
 |:----------------:|------------------------------------------------------------------------------------------------------|
 | `videoplayer`    | Use internal or external video player                                                                |
 | `endpoints`      | Load custom DC Endpoints file (`*.tdesktop-endpoints`)                                               |
