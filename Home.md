@@ -6,4 +6,4 @@
 
 * If you need to use TDesktop in a personalized way, [[Command Line Switches]] is your place.
 
-* Find out the deepest secrets in [[Hidden Modes]] page.
+* Find out the deepest secrets in [[Cheat Codes]] page.
