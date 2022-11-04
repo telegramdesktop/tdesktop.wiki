@@ -2,9 +2,9 @@
 
 **Disclaimer:** This instruction is not for newbies, it doesn't describe all the things in detail, it's more a documentation on a mode for experienced enough users, mostly package maintainers willing to build tdesktop with system packages. If you want to just build tdesktop, use official instructions.
 
-As of October 11, 2021, this mode is proven to work on Linux, FreeBSD and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
+As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of June 21, 2022, you need:
+To build in the packaged building mode, as of November 4, 2022, you need:
 * [Python](https://www.python.org/) (2 or 3, required for codegens, on Linux Python 3 is also required for the appdata changelog generator)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Core5Compat](https://www.qt.io) (required)
@@ -14,8 +14,12 @@ To build in the packaged building mode, as of June 21, 2022, you need:
 * [Qt6OpenGLWidgets](https://www.qt.io) (required)
 * [Qt6Network](https://www.qt.io) (required)
 * [Qt6Svg](https://www.qt.io) (required)
-* [Qt6DBus](https://www.qt.io) (Linux/FreeBSD, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
+* [Qt6Qml](https://www.qt.io) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION** or **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
+* [Qt6Quick](https://www.qt.io) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION** or **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
+* [Qt6QuickWidgets](https://www.qt.io) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION** or **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
+* [Qt6DBus](https://www.qt.io) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
 * [Qt6WaylandClient](https://www.qt.io) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
+* [Qt6WaylandCompositor](https://www.qt.io) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION** or **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
 * [Qt6 Image Formats](https://www.qt.io) (webp plugin is required, make sure it's a hard runtime dependency, or else tdesktop will coredump at startup without it)
 * [libtgvoip](https://github.com/telegramdesktop/libtgvoip) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since it's a legacy library and its upstream build scripts aren't adapted to build with tg_owt, so the calls will crash due to two webrtc libraries being in one address spacey)
     * [tg_owt](https://github.com/desktop-app/tg_owt) (required)
@@ -35,9 +39,9 @@ To build in the packaged building mode, as of June 21, 2022, you need:
     * [Opus](https://github.com/xiph/opus) (required)
     * [PipeWire](https://gitlab.freedesktop.org/pipewire/pipewire) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [VPX](https://chromium.googlesource.com/webm/libvpx) (required, fallbacks to the bundled copy if not found)
-    * X11: Xcomposite Xdamage Xext Xfixes Xrender Xrandr Xtst (Linux/FreeBSD, required)
+    * X11: Xcomposite Xdamage Xext Xfixes Xrender Xrandr Xtst (Linux-only, required)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
-* [glibmm](https://gitlab.gnome.org/GNOME/glibmm) (Linux/FreeBSD, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
+* [glibmm](https://gitlab.gnome.org/GNOME/glibmm) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_DBUS_INTEGRATION**)
 * [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, fallbacks to poor QThreadPool if not found and can't build bundled copy)
 * [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, fallbacks to the bundled copy if not found)
 * [Hunspell](https://github.com/hunspell/hunspell) (fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_SPELLCHECK**, can be replaced with enchant on Linux with **DESKTOP_APP_USE_ENCHANT**, but you should know that enchant backend is proven to crash continuously and drain your RAM if you have too much dictionaries installed)
@@ -54,7 +58,7 @@ To build in the packaged building mode, as of June 21, 2022, you need:
 * [tl-expected](https://github.com/TartanLlama/expected) (required, fallbacks to the bundled copy if not found)
 * [wayland-client](https://gitlab.freedesktop.org/wayland/wayland) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
 * [WebKitGTK](https://github.com/WebKit/WebKit) (Linux-only, runtime-only optional dependency)
-* [xcb, xcb-record, xcb-screensaver](https://gitlab.freedesktop.org/xorg/lib/libxcb), [xcb-keysyms](https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms) (Linux/FreeBSD, can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
+* [xcb, xcb-record, xcb-screensaver](https://gitlab.freedesktop.org/xorg/lib/libxcb), [xcb-keysyms](https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
 * [xxHash](https://github.com/Cyan4973/xxHash) (required, fallbacks to the bundled copy if not found)
 * [zlib](https://github.com/madler/zlib) (required)
 
