@@ -51,6 +51,7 @@ To build in the packaged building mode, as of November 4, 2022, you need:
 * [OpenAL](https://github.com/kcat/openal-soft) (required, you can try to use the system version on macOS)
 * [Open Sans](https://github.com/googlefonts/opensans) (required in runtime, UI artifacts are likely without it)
 * [OpenSSL](https://github.com/openssl/openssl) (required)
+* [Protobuf](https://github.com/protocolbuffers/protobuf) (required by the bundled [cld3](https://github.com/google/cld3) third-party library on Linux, can be disabled with **DESKTOP_APP_USE_CLD3=OFF** on Windows, not used on macOS)
 * [QR Code Generator](https://github.com/nayuki/QR-Code-generator) (required, fallbacks to the bundled copy if not found)
 * [range-v3](https://github.com/ericniebler/range-v3) (required, fallbacks to the bundled copy if not found)
 * [rlottie](https://github.com/Samsung/rlottie) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
