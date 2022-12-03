@@ -5,7 +5,7 @@
     </tr>
     <tr>
         <td>-scale 75</td>
-        <td>Change interface scale to 75%</td>
+        <td>Change interface scale to 75% (use one-time and it will be remembered)</td>
     </tr>
     <tr>
         <td>-startintray</td>
