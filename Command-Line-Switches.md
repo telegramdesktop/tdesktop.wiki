@@ -28,10 +28,6 @@ Flags for debug purposes:
         <td>Enable debug logs</td>
     </tr>
     <tr>
-        <td>-freetype</td>
-        <td>Use freetype font engine on Windows and macOS</td>
-    </tr>
-    <tr>
         <td>-key</td>
         <td>Encrypted storage file name</td>
     </tr>
