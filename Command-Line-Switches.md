@@ -11,10 +11,6 @@
         <td>-startintray</td>
         <td>Start the app minimized to tray</td>
     </tr>
-    <tr>
-        <td>-workdir &lt;directory&gt;</td>
-        <td>The directory with profile files</td>
-    </tr>
 </table>
 <br>
 Flags for debug purposes:
@@ -70,5 +66,13 @@ Service flags:
     <tr>
         <td>-quit</td>
         <td>Service flag for quit item in launcher shortcut</td>
+    </tr>
+</table>
+<br>
+Legacy flags (were used for service purposes previously, may be removed at any time)
+<table>
+    <tr>
+        <td>-workdir &lt;directory&gt;</td>
+        <td>The directory with profile files</td>
     </tr>
 </table>
