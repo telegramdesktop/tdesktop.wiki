@@ -13,7 +13,7 @@
     </tr>
     <tr>
         <td>-workdir &lt;directory&gt;</td>
-        <td>The directory with profile files. Won't work if the directory doesn't exist yet.</td>
+        <td>The directory with profile files</td>
     </tr>
 </table>
 <br>
