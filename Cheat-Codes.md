@@ -2,7 +2,6 @@ You can get access to hidden functionality by entering a cheat code blindly in s
 
 | Code          | Description                                                                                          |
 |:----------------:|------------------------------------------------------------------------------------------------------|
-| `videoplayer`    | Use internal or external video player                                                                |
 | `endpoints`      | Load custom DC Endpoints file (`*.tdesktop-endpoints`)                                               |
 | `loadlang`       | Load custom language file (`*.strings`)                                                              |
 | `loadcolors`     | Load custom palette file (`*.tdesktop-palette`)                                                      |
@@ -16,7 +15,6 @@ You can get access to hidden functionality by entering a cheat code blindly in s
 | `folders`        | Open folders settings                                                                                |
 | `registertg`     | Force custom scheme register (assign tg:// URIs to the app)                                          |
 | `installlauncher`| Force .desktop file installation on Linux                                                            |
-| `freetype`       | Change font engine to the Linux one on Windows and macOS (useful for testing font rendering problems)|
 | `msg_incoming`   | Change the sound when a new message arrives                                                          |
 | `call_incoming`  | Change the sound of incoming call                                                                    |
 | `call_connect`   | Change the sound of connection call                                                                  |
