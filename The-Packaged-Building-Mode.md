@@ -48,7 +48,7 @@ To build in the packaged building mode, as of May 16, 2023, you need:
 * [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, fallbacks to poor QThreadPool if not found and can't build bundled copy)
 * [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, fallbacks to the bundled copy if not found)
 * [Hunspell](https://github.com/hunspell/hunspell) (Linux + Windows 7 only, required, fallbacks to the bundled copy if not found, can be replaced with enchant on Linux with **DESKTOP_APP_USE_ENCHANT**, but you should know that enchant backend is proven to crash continuously and drain your RAM if you have too much dictionaries installed)
-* [jemalloc](https://github.com/jemalloc/jemalloc) (required, Linux-only, fallbacks to the bundled copy if not found, it's recommended to build it with clang to avoid random crashes)
+* [jemalloc](https://github.com/jemalloc/jemalloc) (Linux-only, fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_JEMALLOC** which is likely to make media leak, it's recommended to use clang-built jemalloc to avoid random crashes)
 * [kcoreaddons](https://invent.kde.org/frameworks/kcoreaddons) (required, always bundled)
     * [Qt6DBus](https://www.qt.io) (Linux-only, automagic)
 * [LZ4](https://github.com/lz4/lz4) (fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_LOTTIE_USE_CACHE**=OFF)
