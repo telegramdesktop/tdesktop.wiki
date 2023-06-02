@@ -1,1 +1,0 @@
-registertg :  Force custom scheme register (assign tg:// URIs to tdesktop)
