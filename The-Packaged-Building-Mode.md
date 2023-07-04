@@ -38,7 +38,7 @@ To build in the packaged building mode, as of May 16, 2023, you need:
     * [PipeWire](https://gitlab.freedesktop.org/pipewire/pipewire) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [VPX](https://chromium.googlesource.com/webm/libvpx) (required, fallbacks to the bundled copy if not found)
     * X11: Xcomposite Xdamage Xext Xfixes Xrender Xrandr Xtst (Linux-only, required)
-* [cld3](https://github.com/google/cld3) (required on Linux, always bundled, can be disabled with **DESKTOP_APP_USE_CLD3=OFF** on Windows, not used on macOS)
+* [cld3](https://github.com/google/cld3) (required on Linux, always bundled, can be disabled with **DESKTOP_APP_USE_CLD3**=OFF on Windows, not used on macOS)
     * [Protobuf](https://github.com/protocolbuffers/protobuf) (required)
 * [cppgir](https://gitlab.com/mnauw/cppgir) (Linux-only, required, always bundled, build-time only codegen)
     * [Boost::program_options](https://github.com/boostorg/program_options) (required)
