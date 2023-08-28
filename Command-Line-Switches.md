@@ -52,7 +52,9 @@ Service flags:
         <td>Service flag for "Send To" menu</td>
     </tr>
     <tr>
-        <td>-tosettings</td>
+        <td>-tosettings</td>### 
+***
+
         <td>Go to settings at launch</td>
     </tr>
     <tr>
@@ -69,10 +71,11 @@ Service flags:
     </tr>
 </table>
 <br>
-Legacy flags (were used for service purposes previously, may be removed at any time)
+Legacy flags (were used for service purposes previously, may ****be removed at any time)
 <table>
     <tr>
         <td>-workdir &lt;directory&gt;</td>
         <td>The directory with profile files</td>
     </tr>
 </table>
+***
