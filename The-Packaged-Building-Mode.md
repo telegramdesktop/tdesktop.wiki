@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of September 6, 2023, you need:
+To build in the packaged building mode, as of September 9, 2023, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -47,7 +47,7 @@ To build in the packaged building mode, as of September 6, 2023, you need:
 * [GObject Introspection](https://gitlab.gnome.org/GNOME/gobject-introspection) (Linux-only, required, build-time only codegen)
     * [Libtool](https://www.gnu.org/software/libtool/) (g-ir-scanner doesn't use `-Wl,--export-dynamic` without it for whatever reason what leads to build error)
 * [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, fallbacks to poor QThreadPool if not found and can't build bundled copy)
-* [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, fallbacks to the bundled copy if not found)
+* [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, always bundled)
 * [Hunspell](https://github.com/hunspell/hunspell) (Linux + Windows 7 only, required, fallbacks to the bundled copy if not found, can be replaced with enchant on Linux with **DESKTOP_APP_USE_ENCHANT**, but you should know that enchant backend is proven to crash continuously and drain your RAM if you have too much dictionaries installed)
 * [jemalloc](https://github.com/jemalloc/jemalloc) (Linux-only, fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_JEMALLOC** which is likely to make media leak, it's recommended to use clang-built jemalloc to avoid random crashes)
 * [kcoreaddons](https://invent.kde.org/frameworks/kcoreaddons) (required, always bundled)
