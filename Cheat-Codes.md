@@ -1,4 +1,4 @@
-You can get access to hidden functionality by entering a cheat code blindly in settings (like in a game).
+You can get access to hidden functionality by entering a cheat code blidnly in settings (like in a game).
 
 | Code          | Description                                                                                          |
 |:----------------:|------------------------------------------------------------------------------------------------------|
