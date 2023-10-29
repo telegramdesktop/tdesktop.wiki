@@ -199,7 +199,7 @@
 <!-- Selected Text -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="9" align="center"><b> Selected Text </b></td>
+      <td rowspan="10" align="center"><b> Selected Text </b></td>
     </tr>
     <tr>
       <td> Bold </td>
