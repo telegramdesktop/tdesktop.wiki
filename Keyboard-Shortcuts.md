@@ -233,6 +233,10 @@
       <td> Strikethrough </td>
       <td align="center"> Ctrl + Shift + X </td>
     </tr>
+    <tr>
+      <td> Quote </td>
+      <td align="center"> Ctrl + Shift + . </td>
+    </tr>
 <!-- End Selected Text -->
 <!----------------------->
 <!-- Mouse Shortcuts ---->
