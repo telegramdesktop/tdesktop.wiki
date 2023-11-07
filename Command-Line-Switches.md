@@ -1,0 +1,81 @@
+<table>
+    <tr>
+        <th>Switches</th>
+        <th>Use</th>
+    </tr>
+    <tr>
+        <td>-scale 75</td>
+        <td>Change interface scale to 75% (use one-time and it will be remembered)</td>
+    </tr>
+    <tr>
+        <td>-startintray</td>
+        <td>Start the app minimized to tray</td>
+    </tr>
+</table>
+<br>
+Flags for debug purposes:
+<table>
+    <tr>
+        <th>Switches</th>
+        <th>Use</th>
+    </tr>
+    <tr>
+        <td>-debug</td>
+        <td>Enable debug logs</td>
+    </tr>
+    <tr>
+        <td>-key</td>
+        <td>Encrypted storage file name</td>
+    </tr>
+</table>
+<br>
+Service flags:
+<table>
+    <tr>
+        <th>Internal Switches</th>
+        <th>Use</th>
+    </tr>
+    <tr>
+        <td>-- &lt;url&gt;</td>
+        <td>Service flag for scheme (tg://) handler</td>
+    </tr>
+    <tr>
+        <td>-autostart</td>
+        <td>Service flag for autostart shortcut</td>
+    </tr>
+    <tr>
+        <td>-noupdate</td>
+        <td>Don't apply update at launch</td>
+    </tr>
+    <tr>
+        <td>-sendpath &lt;file&gt;</td>
+        <td>Service flag for "Send To" menu</td>
+    </tr>
+    <tr>
+        <td>-tosettings</td>### 
+***
+
+        <td>Go to settings at launch</td>
+    </tr>
+    <tr>
+        <td>-fixprevious</td>
+        <td>Service flag for the installer to run migration code</td>
+    </tr>
+    <tr>
+        <td>-cleanup</td>
+        <td>Service flag for the installer to remove shortcuts created by options from the app settings</td>
+    </tr>
+    <tr>
+        <td>-quit</td>
+        <td>Service flag for quit item in launcher shortcut</td>
+    </tr>
+</table>
+<br>
+Legacy flags (were used for service purposes previously, may ****be removed at any time)
+<table>
+    <tr>
+        <td>-workdir &lt;directory&gt;</td>
+        <td>The directory with profile files</td>
+    </tr>
+</table>
+***
