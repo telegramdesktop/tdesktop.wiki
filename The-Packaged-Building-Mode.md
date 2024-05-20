@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of September 9, 2023, you need:
+To build in the packaged building mode, as of May 20, 2024, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -15,7 +15,6 @@ To build in the packaged building mode, as of September 9, 2023, you need:
 * [Qt6Svg](https://www.qt.io) (required)
 * [Qt6Quick](https://www.qt.io) (Linux-only, optional)
 * [Qt6QuickWidgets](https://www.qt.io) (Linux-only, optional)
-* [Qt6WaylandClient](https://www.qt.io) (Linux-only, build-time only codegen, can be disabled with **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
 * [Qt6WaylandCompositor](https://www.qt.io) (Linux-only, optional)
 * [Qt6 Image Formats](https://www.qt.io) (webp plugin is required, make sure it's a hard runtime dependency, or else tdesktop will coredump at startup without it)
 * [libtgvoip](https://github.com/telegramdesktop/libtgvoip) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since it's a legacy library and its upstream build scripts aren't adapted to build with tg_owt, so the calls will crash due to two webrtc libraries being in one address space)
@@ -62,7 +61,6 @@ To build in the packaged building mode, as of September 9, 2023, you need:
 * [rlottie](https://github.com/Samsung/rlottie) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
 * [rnnoise](https://github.com/xiph/rnnoise) (required)
 * [tl-expected](https://github.com/TartanLlama/expected) (required, fallbacks to the bundled copy if not found)
-* [wayland-client](https://gitlab.freedesktop.org/wayland/wayland) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_WAYLAND_INTEGRATION**)
 * [WebKitGTK](https://github.com/WebKit/WebKit) (Linux-only, runtime-only optional dependency)
 * [xcb, xcb-record, xcb-screensaver](https://gitlab.freedesktop.org/xorg/lib/libxcb), [xcb-keysyms](https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
 * [xxHash](https://github.com/Cyan4973/xxHash) (required, fallbacks to the bundled copy if not found)
