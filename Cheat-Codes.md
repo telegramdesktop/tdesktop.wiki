@@ -6,13 +6,15 @@ You can get access to hidden functionality by entering a cheat code blindly in s
 | `viewlogs`       | Open the folder where non-debug log is saved to                                                      |
 | `testupdate`     | Get a test update (i.e. one that is not even tested to apply correctly) one-time                     |
 | `loadlang`       | Load custom language file (`*.strings`)                                                              |
-| `crashplease`    | Causes a crash (useful for testing crash reporter)                                                   |
-| `moderate`       | Binds keys 1-9 to buttons on bot keyboard. Key `q` sends command `/translate`                        |
+| `crashplease`    | Cause a crash (useful for testing crash reporter)                                                    |
+| `moderate`       | Bind keys 1-9 to buttons on bot keyboard. Key `q` sends command `/translate`                         |
 | `getdifference`  | Issue `getDifference` MTProto command to fetch chat updates (e.g. messages)                          |
 | `loadcolors`     | Load custom palette file (`*.tdesktop-palette`)                                                      |
 | `endpoints`      | Load custom DC Endpoints file (`*.tdesktop-endpoints`)                                               |
 | `testmode`       | You will be switched to test cloud<sup>1</sup> (works only before any account is added, `Shift+Alt+Right Click` on `Add Account` button after that)|
-| `registertg`     | Force custom scheme register (assign tg:// URIs to the app)                                          |
+| `folders`        | Open folders settings                                                                                |
+| `registertg`     | Force custom scheme register (assign tg:// and tonsite:// URIs to the app)                           |
+| `numberbuttons`  | Bind keys 1-9 to buttons on bot keyboard according to fast_button_mode_ids.json                      |
 | `msg_incoming`   | Change the sound when a new message arrives                                                          |
 | `call_incoming`  | Change the sound of incoming call                                                                    |
 | `call_outgoing`  | Change the sound of outgoing call                                                                    |
