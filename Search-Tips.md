@@ -87,7 +87,7 @@ _When you click on `#_snow_ball`, you won't be shown "ball snow". <br>You will b
 Send the message with a hashtag, followed by username of your public group/channel: `#hashtag@username`.
 
 ![#hashtag@username](https://github.com/user-attachments/assets/45a756de-028b-4e77-957d-f13f9bed946e)
-<br>_When user clicks such hashtag, then messages with this hashtag **from this chat/channel** will be shown.<br><br>
+<br>_When user clicks such hashtag, then messages with this hashtag **from this chat/channel** will be shown._<br><br>
 
 ### 4. With $CASHTAGS?<br>
 Cashtags only work with `CAPITAL LETTERS`. Not sure how they are functionally different from #hashtags 😌<br>
