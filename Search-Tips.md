@@ -70,20 +70,27 @@ _I've got my puppies covered!_<br><br>
 
 ### 1. With #hashtags:<br>
 
-* Send your messages with a `#hashtag`
+Send your messages with a `#hashtag`
 
 ![#hashtag #bug](https://user-images.githubusercontent.com/51771172/68998565-0485ed00-08da-11ea-8952-20c5073beb5c.jpg)
 <br>_When you and the boys click it, all messages with that `#hashtag` will be shown._<br><br>
 
 ### 2. With #_Phrase_Tags:<br>
 
-* A quick way for everyone to use the same search keywords in the chat/channel
+A quick way for everyone to use the same search keywords in the chat/channel
 
 ![#snow_ball](https://user-images.githubusercontent.com/51771172/68998526-419daf80-08d9-11ea-933f-98384a89dd71.jpg)<br>
 _When you click on `#_snow_ball`, you won't be shown "ball snow". <br>You will be shown "snow ball". The ball comes after the snow :3_<br><br>
 
-### 3. With $CASHTAGS?<br>
--- They only work with `CAPITAL LETTERS`. Not sure how they are functionally different from #hashtags 😌<br>
+### 3. With Chat-Specific Hashtags<br>
+
+Send the message with a hashtag, followed by username of your public group/channel: `#hashtag@username`.
+
+![#hashtag@username](https://github.com/user-attachments/assets/45a756de-028b-4e77-957d-f13f9bed946e)
+<br>_When user clicks such hashtag, then messages with this hashtag **from this chat/channel** will be shown.<br><br>
+
+### 4. With $CASHTAGS?<br>
+Cashtags only work with `CAPITAL LETTERS`. Not sure how they are functionally different from #hashtags 😌<br>
 e.g: $UMBRELLA
 
 ***
