@@ -49,6 +49,7 @@ To build in the packaged building mode, as of April 3, 2025, you need:
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
 * [GeoClue](https://gitlab.freedesktop.org/geoclue/geoclue) (Linux-only, runtime-only optional dependency)
 * [geocode-glib](https://gitlab.gnome.org/GNOME/geocode-glib) (Linux-only, runtime-only optional dependency)
+* [GLib](https://gitlab.gnome.org/GNOME/glib) (Linux-only, required)
 * [GObject Introspection](https://gitlab.gnome.org/GNOME/gobject-introspection) (Linux-only, required, build-time only codegen)
     * [Libtool](https://www.gnu.org/software/libtool/) (g-ir-scanner doesn't use `-Wl,--export-dynamic` without it for whatever reason what leads to build error)
 * [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, fallbacks to poor QThreadPool if not found and can't build bundled copy)
