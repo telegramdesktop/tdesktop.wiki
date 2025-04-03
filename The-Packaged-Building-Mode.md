@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of February 3, 2025, you need:
+To build in the packaged building mode, as of April 3, 2025, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -24,17 +24,20 @@ To build in the packaged building mode, as of February 3, 2025, you need:
     * PulseAudio (Linux-only, can be disabled with **LIBTGVOIP_DISABLE_PULSEAUDIO**)
 * [tg_owt](https://github.com/desktop-app/tg_owt) (required)
     * [abseil](https://github.com/abseil/abseil-cpp) (required, fallbacks to the bundled copy if not found)
+    * [CRC32C](https://github.com/google/crc32c) (required, fallbacks to the bundled copy if not found)
     * [drm](https://gitlab.freedesktop.org/mesa/drm) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
     * gbm (part of [Mesa](https://gitlab.freedesktop.org/mesa/mesa)) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [glib](https://gitlab.gnome.org/GNOME/glib) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [glvnd](https://gitlab.freedesktop.org/glvnd/libglvnd) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [JPEG](https://github.com/mozilla/mozjpeg) (required)
-    * [OpenH264](https://github.com/cisco/openh264) (required, fallbacks to the bundled copy if not found)
+    * [OpenH264](https://github.com/cisco/openh264) (required)
     * [OpenSSL](https://github.com/openssl/openssl) (required)
     * [Opus](https://github.com/xiph/opus) (required)
     * [PipeWire](https://gitlab.freedesktop.org/pipewire/pipewire) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
-    * [VPX](https://chromium.googlesource.com/webm/libvpx) (required, fallbacks to the bundled copy if not found)
+    * [SRTP](https://github.com/cisco/libsrtp) (required, fallbacks to the bundled copy if not found)
+    * [VPX](https://chromium.googlesource.com/webm/libvpx) (required)
+    * [YUV](https://gitlab.com/chromiumsrc/libyuv) (required, always bundled)
     * X11: Xcomposite Xdamage Xext Xfixes Xrender Xrandr Xtst (Linux-only, required)
 * [libprisma](https://github.com/TelegramMessenger/libprisma) (required, always bundled fork)
     * [Boost::regex](https://github.com/boostorg/regex) (required)
