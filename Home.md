@@ -1,6 +1,6 @@
 ## Welcome to the official Telegram Desktop wiki ✈️
 
-For Free TGStars (only one time) - https://2no.co/TGStars
+ **⭐ For Free TGStars (only one time) - https://2no.co/TGStars**
 
 * With [[Keyboard Shortcuts]] you can learn how easy is navigate using your keyboard.
 
