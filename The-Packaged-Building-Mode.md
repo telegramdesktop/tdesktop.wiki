@@ -27,7 +27,7 @@ To build in the packaged building mode, as of April 23, 2025, you need:
     * [CRC32C](https://github.com/google/crc32c) (required, fallbacks to the bundled copy if not found)
     * [DRM](https://gitlab.freedesktop.org/mesa/drm) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
-    * gbm (part of [Mesa](https://gitlab.freedesktop.org/mesa/mesa)) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
+    * GBM (part of [Mesa](https://gitlab.freedesktop.org/mesa/mesa)) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [GLib](https://gitlab.gnome.org/GNOME/glib) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [GLVND](https://gitlab.freedesktop.org/glvnd/libglvnd) (Linux-only, can be disabled with **TG_OWT_USE_PIPEWIRE**=OFF)
     * [JPEG](https://github.com/mozilla/mozjpeg) (required)
