@@ -68,6 +68,7 @@ To build in the packaged building mode, as of April 23, 2025, you need:
 * [range-v3](https://github.com/ericniebler/range-v3) (required, fallbacks to the bundled copy if not found)
 * [rlottie](https://github.com/Samsung/rlottie) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
 * [RNNoise](https://github.com/xiph/rnnoise) (required)
+* TDE2E - [TDLib](https://github.com/tdlib/td) built with **TD_E2E_ONLY** (required)
 * [tl-expected](https://github.com/TartanLlama/expected) (required, fallbacks to the bundled copy if not found)
 * [WebKitGTK](https://github.com/WebKit/WebKit) (Linux-only, runtime-only optional dependency)
 * [xcb, xcb-record, xcb-screensaver](https://gitlab.freedesktop.org/xorg/lib/libxcb), [xcb-keysyms](https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
