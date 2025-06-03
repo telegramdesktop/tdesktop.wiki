@@ -72,7 +72,7 @@ To build in the packaged building mode, as of June 3, 2025, you need:
 * [OpenSSL](https://github.com/openssl/openssl) (required)
 * [QR Code Generator](https://github.com/nayuki/QR-Code-generator) (required, fallbacks to the bundled copy if not found)
 * [range-v3](https://github.com/ericniebler/range-v3) (required, fallbacks to the bundled copy if not found)
-* [rlottie](https://github.com/Samsung/rlottie) (required, uses bundled copy unless **DESKTOP_APP_USE_PACKAGED_RLOTTIE** is set, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
+* [rlottie](https://github.com/Samsung/rlottie) (required, fallbacks to the bundled copy if **DESKTOP_APP_USE_PACKAGED_RLOTTIE** is set or always uses bundled copy otherwise, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
 * [RNNoise](https://github.com/xiph/rnnoise) (required)
 * TDE2E - [TDLib](https://github.com/tdlib/td) built with **TD_E2E_ONLY** (required)
 * [tl-expected](https://github.com/TartanLlama/expected) (required, fallbacks to the bundled copy if not found)
