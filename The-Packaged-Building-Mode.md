@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of May 13, 2025, you need:
+To build in the packaged building mode, as of June 3, 2025, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -41,6 +41,10 @@ To build in the packaged building mode, as of May 13, 2025, you need:
     * [Protobuf](https://github.com/protocolbuffers/protobuf) (required)
 * [cppgir](https://gitlab.com/mnauw/cppgir) (Linux-only, required, always bundled, build-time only codegen)
     * [Boost](https://github.com/boostorg/boost) (required)
+* [Fcitx](https://github.com/fcitx/fcitx5-qt) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
+    * [Qt6DBus](https://www.qt.io) (required)
+    * [xkbcommon](https://github.com/xkbcommon/libxkbcommon) (required)
+    * [xcb](https://gitlab.freedesktop.org/xorg/lib/libxcb) (can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
 * [GeoClue](https://gitlab.freedesktop.org/geoclue/geoclue) (Linux-only, runtime-only optional dependency)
 * [geocode-glib](https://gitlab.gnome.org/GNOME/geocode-glib) (Linux-only, runtime-only optional dependency)
@@ -50,18 +54,25 @@ To build in the packaged building mode, as of May 13, 2025, you need:
 * [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, fallbacks to poor QThreadPool if not found and can't build bundled copy)
 * [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, always bundled fork)
 * [Hunspell](https://github.com/hunspell/hunspell) (Linux + Windows 7 only, required, fallbacks to the bundled copy if not found, can be replaced with enchant on Linux with **DESKTOP_APP_USE_ENCHANT**, but you should know that enchant backend is proven to crash continuously and drain your RAM if you have too much dictionaries installed)
+* [HIME](https://github.com/hime-ime/hime) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS** or **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
+    * X11 (required)
 * [jemalloc](https://github.com/jemalloc/jemalloc) (Linux-only, fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_DISABLE_JEMALLOC** which is likely to make media leak, it's recommended to use clang-built jemalloc to avoid random crashes)
 * [JPEG](https://github.com/mozilla/mozjpeg) (required)
 * [KCoreAddons](https://invent.kde.org/frameworks/kcoreaddons) (required, fallbacks to the bundled copy if not found)
     * [Qt6DBus](https://www.qt.io) (Linux-only, optional)
+* [KImageFormats](https://invent.kde.org/frameworks/kimageformats) (always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
+    * [AVIF](https://github.com/AOMediaCodec/libavif) (required)
+    * [HEIF](https://github.com/strukturag/libheif) (required)
+    * [JPEG XL](https://github.com/libjxl/libjxl) (required)
 * [LZ4](https://github.com/lz4/lz4) (fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_LOTTIE_USE_CACHE**=OFF)
 * minizip (part of [zlib](https://github.com/madler/zlib), required, fallbacks to the bundled copy if not found)
+* [Nimf](https://github.com/hamonikr/nimf) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
 * [OpenAL](https://github.com/kcat/openal-soft) (required, you can try to use the system version on macOS)
 * [Open Sans](https://github.com/googlefonts/opensans) (required in runtime, bundled if **DESKTOP_APP_USE_PACKAGED_FONTS** is not set, UI artifacts are likely without it)
 * [OpenSSL](https://github.com/openssl/openssl) (required)
 * [QR Code Generator](https://github.com/nayuki/QR-Code-generator) (required, fallbacks to the bundled copy if not found)
 * [range-v3](https://github.com/ericniebler/range-v3) (required, fallbacks to the bundled copy if not found)
-* [rlottie](https://github.com/Samsung/rlottie) (required, fallbacks to the bundled copy if not found, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
+* [rlottie](https://github.com/Samsung/rlottie) (required, uses bundled copy unless **DESKTOP_APP_USE_PACKAGED_RLOTTIE** is set, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
 * [RNNoise](https://github.com/xiph/rnnoise) (required)
 * TDE2E - [TDLib](https://github.com/tdlib/td) built with **TD_E2E_ONLY** (required)
 * [tl-expected](https://github.com/TartanLlama/expected) (required, fallbacks to the bundled copy if not found)
@@ -71,8 +82,6 @@ To build in the packaged building mode, as of May 13, 2025, you need:
 * [zlib](https://github.com/madler/zlib) (required)
 
 As of October 11, 2021, packaged mode is the default, it's controlled by **DESKTOP_APP_USE_PACKAGED**. Its default value depends on **DESKTOP_APP_SPECIAL_TARGET** that indicates official building mode. That is, you should never override **DESKTOP_APP_SPECIAL_TARGET** default value or you can end up with hardcoded paths, autoupdater and the requesting of private keys you don't have.
-
-As of October 11, 2021, there's **DESKTOP_APP_USE_PACKAGED_LAZY**, it silences the warnings when some library is not found + activates bundling of third-party (i.e. not included in Qt) CJK input methods for Linux (as of October 11, 2021: fcitx, fcitx5, hime, nimf). It's invented for self-contained distribution formats like AppImage, Flatpak, Snap. The official non-packaged mode bundles them as well.
 
 **Tip:** you can also silence the warnings per-dependency with **[CMAKE_DISABLE_FIND_PACKAGE_\<PackageName\>](https://cmake.org/cmake/help/latest/variable/CMAKE_DISABLE_FIND_PACKAGE_PackageName.html)** or make packaged variants of bundled dependencies required with **[CMAKE_REQUIRE_FIND_PACKAGE_\<PackageName\>](https://cmake.org/cmake/help/latest/variable/CMAKE_REQUIRE_FIND_PACKAGE_PackageName.html)**.
 
