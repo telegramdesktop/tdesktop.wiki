@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of June 3, 2025, you need:
+To build in the packaged building mode, as of June 6, 2025, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -41,7 +41,7 @@ To build in the packaged building mode, as of June 3, 2025, you need:
     * [Protobuf](https://github.com/protocolbuffers/protobuf) (required)
 * [cppgir](https://gitlab.com/mnauw/cppgir) (Linux-only, required, always bundled, build-time only codegen)
     * [Boost](https://github.com/boostorg/boost) (required)
-* [Fcitx](https://github.com/fcitx/fcitx5-qt) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
+* [Fcitx](https://github.com/fcitx/fcitx5-qt) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS** or by not providing Qt6DBus)
     * [Qt6DBus](https://www.qt.io) (required)
     * [xkbcommon](https://github.com/xkbcommon/libxkbcommon) (required)
     * [xcb](https://gitlab.freedesktop.org/xorg/lib/libxcb) (can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
@@ -61,9 +61,9 @@ To build in the packaged building mode, as of June 3, 2025, you need:
 * [KCoreAddons](https://invent.kde.org/frameworks/kcoreaddons) (required, fallbacks to the bundled copy if not found)
     * [Qt6DBus](https://www.qt.io) (Linux-only, optional)
 * [KImageFormats](https://invent.kde.org/frameworks/kimageformats) (always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
-    * [AVIF](https://github.com/AOMediaCodec/libavif) (required)
-    * [HEIF](https://github.com/strukturag/libheif) (required)
-    * [JPEG XL](https://github.com/libjxl/libjxl) (required)
+    * [AVIF](https://github.com/AOMediaCodec/libavif) (optional)
+    * [HEIF](https://github.com/strukturag/libheif) (optional)
+    * [JPEG XL](https://github.com/libjxl/libjxl) (optional)
 * [LZ4](https://github.com/lz4/lz4) (fallbacks to the bundled copy if not found, can be disabled with **DESKTOP_APP_LOTTIE_USE_CACHE**=OFF)
 * minizip (part of [zlib](https://github.com/madler/zlib), required, fallbacks to the bundled copy if not found)
 * [Nimf](https://github.com/hamonikr/nimf) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
