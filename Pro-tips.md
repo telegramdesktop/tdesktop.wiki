@@ -1,5 +1,5 @@
 ## 🕧 Bulk delete and reschedule scheduled messages
-### Users can delete or reschedule multiple scheduled messages at once (up to 20 selected messages).
+Users can delete or reschedule multiple scheduled messages at once (up to 20 selected messages).
 
 <details>
 <summary>Video</summary>
@@ -8,7 +8,7 @@ https://github.com/user-attachments/assets/70352324-70df-4f3a-a928-3671c1d4150c
 </details>
 
 ## ✍️ Use spellchecker like a pro
-### Keep your flow state intact.
+Keep your flow state intact.
 Use Ctrl+Space to instantly correct misspelled words without ever leaving your keyboard.
 
 <details>
