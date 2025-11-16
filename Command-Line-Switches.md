@@ -36,8 +36,8 @@ Service flags:
         <th>Use</th>
     </tr>
     <tr>
-        <td>-- &lt;url&gt;</td>
-        <td>Service flag for scheme (tg://) handler</td>
+        <td>-- &lt;url/file&gt;</td>
+        <td>Service flag for scheme (tg://) handler and  "Send To" menu</td>
     </tr>
     <tr>
         <td>-autostart</td>
@@ -46,10 +46,6 @@ Service flags:
     <tr>
         <td>-noupdate</td>
         <td>Don't apply update at launch</td>
-    </tr>
-    <tr>
-        <td>-sendpath &lt;file&gt;</td>
-        <td>Service flag for "Send To" menu</td>
     </tr>
     <tr>
         <td>-tosettings</td>
