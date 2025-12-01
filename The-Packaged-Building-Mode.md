@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of July 9, 2025, you need:
+To build in the packaged building mode, as of December 1, 2025, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -47,7 +47,6 @@ To build in the packaged building mode, as of July 9, 2025, you need:
     * [xcb](https://gitlab.freedesktop.org/xorg/lib/libxcb) (can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
 * [GeoClue](https://gitlab.freedesktop.org/geoclue/geoclue) (Linux-only, runtime-only optional dependency)
-* [geocode-glib](https://gitlab.gnome.org/GNOME/geocode-glib) (Linux-only, runtime-only optional dependency)
 * [GLib](https://gitlab.gnome.org/GNOME/glib) (Linux-only, required)
 * [GObject Introspection](https://gitlab.gnome.org/GNOME/gobject-introspection) (Linux-only, required, build-time only codegen)
     * [Libtool](https://www.gnu.org/software/libtool/) (g-ir-scanner doesn't use `-Wl,--export-dynamic` without it for whatever reason what leads to build error)
