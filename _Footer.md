@@ -1,2 +1,1 @@
-
- +(country code)(city or carrier code)(your number)
+ +(55)(1707)(61[text](url)0762)
