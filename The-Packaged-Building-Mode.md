@@ -51,7 +51,7 @@ To build in the packaged building mode, as of July 5, 2026, you need:
 * [GLib](https://gitlab.gnome.org/GNOME/glib) (Linux-only, required)
 * [GObject Introspection](https://gitlab.gnome.org/GNOME/gobject-introspection) (Linux-only, required, build-time only codegen)
     * [Libtool](https://www.gnu.org/software/libtool/) (g-ir-scanner doesn't use `-Wl,--export-dynamic` without it for whatever reason what leads to build error)
-* [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, falls back to TMC and then poor QThreadPool if not found)
+* [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, optional, falls back to TooManyCooks if not found)
 * [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, falls back to the bundled copy if not found)
 * [Hunspell](https://github.com/hunspell/hunspell) (Linux + Windows 7 only, required, falls back to the bundled copy if not found, can be replaced with enchant on Linux with **DESKTOP_APP_USE_ENCHANT**, but you should know that enchant backend is proven to crash continuously and drain your RAM if you have too much dictionaries installed)
 * [HIME](https://github.com/hime-ime/hime) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
