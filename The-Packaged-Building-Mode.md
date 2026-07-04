@@ -63,7 +63,7 @@ To build in the packaged building mode, as of July 5, 2026, you need:
     * [HEIF](https://github.com/strukturag/libheif) (optional)
     * [JPEG XL](https://github.com/libjxl/libjxl) (optional)
 * [LZ4](https://github.com/lz4/lz4) (falls back to the bundled copy if not found, can be disabled with **DESKTOP_APP_LOTTIE_USE_CACHE**=OFF)
-* minizip (part of [zlib](https://github.com/madler/zlib), required, falls back to the bundled copy if not found)
+* minizip (part of [zlib](https://github.com/madler/zlib), required)
 * [Nimf](https://github.com/hamonikr/nimf) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
 * [OpenAL](https://github.com/kcat/openal-soft) (required, you can try to use the system version on macOS)
 * [Open Sans](https://github.com/googlefonts/opensans) (required in runtime, bundled if **DESKTOP_APP_USE_PACKAGED_FONTS** is not set, UI artifacts are likely without it)
