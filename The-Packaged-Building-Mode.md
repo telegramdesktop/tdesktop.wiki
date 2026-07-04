@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of December 1, 2025, you need:
+To build in the packaged building mode, as of July 5, 2026, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -44,16 +44,16 @@ To build in the packaged building mode, as of December 1, 2025, you need:
 * [Fcitx](https://github.com/fcitx/fcitx5-qt) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS** or by not providing Qt6DBus)
     * [Qt6DBus](https://www.qt.io) (required)
     * [xkbcommon](https://github.com/xkbcommon/libxkbcommon) (required)
-    * [xcb](https://gitlab.freedesktop.org/xorg/lib/libxcb) (can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
+    * [xcb](https://gitlab.freedesktop.org/xorg/lib/libxcb) (optional)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
 * [GeoClue](https://gitlab.freedesktop.org/geoclue/geoclue) (Linux-only, runtime-only optional dependency)
 * [GLib](https://gitlab.gnome.org/GNOME/glib) (Linux-only, required)
 * [GObject Introspection](https://gitlab.gnome.org/GNOME/gobject-introspection) (Linux-only, required, build-time only codegen)
     * [Libtool](https://www.gnu.org/software/libtool/) (g-ir-scanner doesn't use `-Wl,--export-dynamic` without it for whatever reason what leads to build error)
-* [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, fallbacks to poor QThreadPool if not found and can't build bundled copy)
-* [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, always bundled fork)
+* [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, fallbacks to TMC and then poor QThreadPool if not found)
+* [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, fallbacks to the bundled copy if not found)
 * [Hunspell](https://github.com/hunspell/hunspell) (Linux + Windows 7 only, required, fallbacks to the bundled copy if not found, can be replaced with enchant on Linux with **DESKTOP_APP_USE_ENCHANT**, but you should know that enchant backend is proven to crash continuously and drain your RAM if you have too much dictionaries installed)
-* [HIME](https://github.com/hime-ime/hime) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS** or **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
+* [HIME](https://github.com/hime-ime/hime) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
     * X11 (required)
 * [JPEG](https://github.com/mozilla/mozjpeg) (required)
 * [KCoreAddons](https://invent.kde.org/frameworks/kcoreaddons) (required, fallbacks to the bundled copy if not found)
@@ -74,8 +74,9 @@ To build in the packaged building mode, as of December 1, 2025, you need:
 * [RNNoise](https://github.com/xiph/rnnoise) (required)
 * TDE2E - [TDLib](https://github.com/tdlib/td) built with **TD_E2E_ONLY** (required)
 * [tl-expected](https://github.com/TartanLlama/expected) (required, fallbacks to the bundled copy if not found)
+* [TooManyCooks](https://github.com/tzcnt/TooManyCooks) (Linux-only, fallbacks to the bundled copy if not found)
 * [WebKitGTK](https://github.com/WebKit/WebKit) (Linux-only, runtime-only optional dependency)
-* [xcb, xcb-record, xcb-screensaver](https://gitlab.freedesktop.org/xorg/lib/libxcb), [xcb-keysyms](https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms) (Linux-only, can be disabled with **DESKTOP_APP_DISABLE_X11_INTEGRATION**)
+* [xcb, xcb-record, xcb-screensaver](https://gitlab.freedesktop.org/xorg/lib/libxcb), [xcb-keysyms](https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms) (Linux-only, runtime-only optional dependency)
 * [xxHash](https://github.com/Cyan4973/xxHash) (required, fallbacks to the bundled copy if not found)
 * [zlib](https://github.com/madler/zlib) (required)
 
