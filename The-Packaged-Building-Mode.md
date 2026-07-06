@@ -55,7 +55,6 @@ To build in the packaged building mode, as of July 5, 2026, you need:
 * [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, falls back to the bundled copy if not found)
 * [Hunspell](https://github.com/hunspell/hunspell) (Linux + Windows 7 only, required, falls back to the bundled copy if not found, can be replaced with enchant on Linux with **DESKTOP_APP_USE_ENCHANT**, but you should know that enchant backend is proven to crash continuously and drain your RAM if you have too much dictionaries installed)
 * [HIME](https://github.com/hime-ime/hime) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
-    * X11 (required)
 * [JPEG](https://github.com/mozilla/mozjpeg) (required)
 * [KCoreAddons](https://invent.kde.org/frameworks/kcoreaddons) (required, falls back to the bundled copy if not found)
     * [Qt6DBus](https://www.qt.io) (Linux-only, optional)
