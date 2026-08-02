@@ -47,6 +47,7 @@ To build in the packaged building mode, as of July 5, 2026, you need:
     * [xkbcommon](https://github.com/xkbcommon/libxkbcommon) (required)
     * [xcb](https://gitlab.freedesktop.org/xorg/lib/libxcb) (optional)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
+* [FIDO2](https://github.com/Yubico/libfido2) (required, falls back to the bundled copy if not found)
 * [GeoClue](https://gitlab.freedesktop.org/geoclue/geoclue) (Linux-only, runtime-only optional dependency)
 * [GLib](https://gitlab.gnome.org/GNOME/glib) (Linux-only, required)
 * [GObject Introspection](https://gitlab.gnome.org/GNOME/gobject-introspection) (Linux-only, required, build-time only codegen)
