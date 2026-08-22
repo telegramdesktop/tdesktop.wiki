@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of July 5, 2026, you need:
+To build in the packaged building mode, as of August 23, 2026, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -38,7 +38,6 @@ To build in the packaged building mode, as of July 5, 2026, you need:
     * [Boost::regex](https://github.com/boostorg/regex) (required)
 * [Ada](https://github.com/ada-url/ada) (required)
 * [CLD3](https://github.com/google/cld3) (required on Linux, always bundled, can be disabled with **DESKTOP_APP_USE_CLD3**=OFF on Windows, not used on macOS)
-    * [Protobuf](https://github.com/protocolbuffers/protobuf) (required)
 * [cmark-gfm](https://github.com/github/cmark-gfm) (required, falls back to the bundled copy if not found)
 * [cppgir](https://gitlab.com/mnauw/cppgir) (Linux-only, required, always bundled, build-time only codegen)
     * [Boost](https://github.com/boostorg/boost) (required)
