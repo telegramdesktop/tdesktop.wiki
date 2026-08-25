@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of August 23, 2026, you need:
+To build in the packaged building mode, as of August 25, 2026, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -37,8 +37,8 @@ To build in the packaged building mode, as of August 23, 2026, you need:
 * [Prisma](https://github.com/TelegramMessenger/libprisma) (required, always bundled fork)
     * [Boost::regex](https://github.com/boostorg/regex) (required)
 * [Ada](https://github.com/ada-url/ada) (required)
-* [CLD3](https://github.com/google/cld3) (required on Linux, always bundled, can be disabled with **DESKTOP_APP_USE_CLD3**=OFF on Windows, not used on macOS)
-* [cmark-gfm](https://github.com/github/cmark-gfm) (required, falls back to the bundled copy if not found)
+* [CLD3](https://github.com/google/cld3) (required on Linux, falls back to the bundled copy if not found, can be disabled with **DESKTOP_APP_USE_CLD3**=OFF on Windows, not used on macOS)
+* [cmark-gfm](https://github.com/github/cmark-gfm) (required, always bundled fork)
 * [cppgir](https://gitlab.com/mnauw/cppgir) (Linux-only, required, always bundled, build-time only codegen)
     * [Boost](https://github.com/boostorg/boost) (required)
 * [Fcitx](https://github.com/fcitx/fcitx5-qt) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS** or by not providing Qt6DBus)
@@ -71,7 +71,7 @@ To build in the packaged building mode, as of August 23, 2026, you need:
 * [OpenSSL](https://github.com/openssl/openssl) (required)
 * [QR Code Generator](https://github.com/nayuki/QR-Code-generator) (required, falls back to the bundled copy if not found)
 * [range-v3](https://github.com/ericniebler/range-v3) (required, falls back to the bundled copy if not found)
-* [rlottie](https://github.com/Samsung/rlottie) (required, falls back to the bundled copy if **DESKTOP_APP_USE_PACKAGED_RLOTTIE** is set or always uses bundled copy otherwise, it's recommended to use the bundled copy since tdesktop needs APIs that exist only in its fork)
+* [rlottie](https://github.com/Samsung/rlottie) (required, always bundled fork)
 * [RNNoise](https://github.com/xiph/rnnoise) (required)
 * TDE2E - [TDLib](https://github.com/tdlib/td) built with **TD_E2E_ONLY** (required)
 * [tl-expected](https://github.com/TartanLlama/expected) (required, falls back to the bundled copy if not found)
