@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of August 25, 2026, you need:
+To build in the packaged building mode, as of September 7, 2026, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
