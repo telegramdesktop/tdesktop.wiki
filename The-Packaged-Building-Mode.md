@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of September 7, 2026, you need:
+To build in the packaged building mode, as of October 10, 2026, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -73,8 +73,10 @@ To build in the packaged building mode, as of September 7, 2026, you need:
 * [range-v3](https://github.com/ericniebler/range-v3) (required, falls back to the bundled copy if not found)
 * [RNNoise](https://github.com/xiph/rnnoise) (required)
 * TDE2E - [TDLib](https://github.com/tdlib/td) built with **TD_E2E_ONLY** (required)
+* tdesktop_rust (required, a single Rust archive of all the Rust code, there's no option to build without it, build-time only [Rust](https://www.rust-lang.org/) toolchain needed to build it, see the **tdesktop_rust** stage of [Telegram/build/prepare/prepare.py](https://github.com/telegramdesktop/tdesktop/blob/dev/Telegram/build/prepare/prepare.py))
+    * [wallet-engine](https://github.com/i582/wallet-engine) (the **wallet_engine/wallet_engine.hpp** header and the **wallet_engine.cpp** binding next to it must be in the include path)
+    * [tlottie](https://github.com/dkaraush/tlottie) (the **tlottie/tlottie.h** header must be in the include path)
 * [tl-expected](https://github.com/TartanLlama/expected) (required, falls back to the bundled copy if not found)
-* [tlottie](https://github.com/dkaraush/tlottie) (required)
 * [TooManyCooks](https://github.com/tzcnt/TooManyCooks) (Linux-only, falls back to the bundled copy if not found)
 * [wayland-client](https://gitlab.freedesktop.org/wayland/wayland) (Linux-only, runtime-only optional dependency)
 * [WebKitGTK](https://github.com/WebKit/WebKit) (Linux-only, runtime-only optional dependency)
