@@ -4,7 +4,7 @@
 
 As of October 11, 2021, this mode is proven to work on Linux and MacOS (you can use packages from brew). Since it's a community-maintained building method, it can break at any time and no one guarantees it will be ever fixed.
 
-To build in the packaged building mode, as of October 10, 2026, you need:
+To build in the packaged building mode, as of November 20, 2026, you need:
 * [Python 3](https://www.python.org/) (required for codegens)
 * [Qt6Core](https://www.qt.io) (required)
 * [Qt6Gui](https://www.qt.io) (required)
@@ -36,7 +36,6 @@ To build in the packaged building mode, as of October 10, 2026, you need:
     * X11: Xcomposite Xdamage Xext Xfixes Xrender Xrandr Xtst (Linux-only, required)
 * [Prisma](https://github.com/TelegramMessenger/libprisma) (required, always bundled fork)
     * [Boost::regex](https://github.com/boostorg/regex) (required)
-* [Ada](https://github.com/ada-url/ada) (required)
 * [CLD3](https://github.com/google/cld3) (required on Linux, falls back to the bundled copy if not found, can be disabled with **DESKTOP_APP_USE_CLD3**=OFF on Windows, not used on macOS)
 * [cmark-gfm](https://github.com/github/cmark-gfm) (required, always bundled fork)
 * [cppgir](https://gitlab.com/mnauw/cppgir) (Linux-only, required, always bundled, build-time only codegen)
@@ -45,6 +44,7 @@ To build in the packaged building mode, as of October 10, 2026, you need:
     * [Qt6DBus](https://www.qt.io) (required)
     * [xkbcommon](https://github.com/xkbcommon/libxkbcommon) (required)
     * [xcb](https://gitlab.freedesktop.org/xorg/lib/libxcb) (optional)
+* [Enchant](https://github.com/rrthomas/enchant) (Linux-only, runtime-only optional dependency, can be disabled with **DESKTOP_APP_USE_HUNSPELL_ONLY**)
 * [FFmpeg](https://github.com/FFmpeg/FFmpeg) (required)
 * [FIDO2](https://github.com/Yubico/libfido2) (required, falls back to the bundled copy if not found)
 * [GeoClue](https://gitlab.freedesktop.org/geoclue/geoclue) (Linux-only, runtime-only optional dependency)
@@ -53,7 +53,7 @@ To build in the packaged building mode, as of October 10, 2026, you need:
     * [Libtool](https://www.gnu.org/software/libtool/) (g-ir-scanner doesn't use `-Wl,--export-dynamic` without it for whatever reason what leads to build error)
 * [Grand Central Dispatch](https://github.com/apple/swift-corelibs-libdispatch) (Linux-only, optional, falls back to TooManyCooks if not found)
 * [Guidelines Support Library](https://github.com/Microsoft/GSL) (required, falls back to the bundled copy if not found)
-* [Hunspell](https://github.com/hunspell/hunspell) (Linux + Windows 7 only, required, falls back to the bundled copy if not found, can be replaced with enchant on Linux with **DESKTOP_APP_USE_ENCHANT**, but you should know that enchant backend is proven to crash continuously and drain your RAM if you have too much dictionaries installed)
+* [Hunspell](https://github.com/hunspell/hunspell) (Linux + Windows 7 only, required, falls back to the bundled copy if not found)
 * [HIME](https://github.com/hime-ime/hime) (Linux-only, always bundled, can be disabled with **DESKTOP_APP_DISABLE_QT_PLUGINS**)
 * [JPEG](https://github.com/mozilla/mozjpeg) (required)
 * [KCoreAddons](https://invent.kde.org/frameworks/kcoreaddons) (required, falls back to the bundled copy if not found)
@@ -62,6 +62,7 @@ To build in the packaged building mode, as of October 10, 2026, you need:
     * [AVIF](https://github.com/AOMediaCodec/libavif) (optional)
     * [HEIF](https://github.com/strukturag/libheif) (optional)
     * [JPEG XL](https://github.com/libjxl/libjxl) (optional)
+* [litehtml](https://github.com/litehtml/litehtml) (always bundled fork as a part of [twidget](https://github.com/TelegramMessenger/twidget))
 * [LZ4](https://github.com/lz4/lz4) (falls back to the bundled copy if not found, can be disabled with **DESKTOP_APP_LOTTIE_USE_CACHE**=OFF)
 * [MicroTeX](https://github.com/NanoMichael/MicroTeX) (required, always bundled fork)
 * minizip (part of [zlib](https://github.com/madler/zlib), required)
@@ -75,6 +76,7 @@ To build in the packaged building mode, as of October 10, 2026, you need:
 * [tl-expected](https://github.com/TartanLlama/expected) (required, falls back to the bundled copy if not found)
 * [tlottie](https://github.com/dkaraush/tlottie) (required)
 * [TooManyCooks](https://github.com/tzcnt/TooManyCooks) (Linux-only, falls back to the bundled copy if not found)
+* [QuickJS](https://github.com/quickjs-ng/quickjs) (always bundled via [widget-sandbox](https://github.com/TelegramMessenger/widget-sandbox))
 * [wallet-engine](https://github.com/i582/wallet-engine) (required)
 * [wayland-client](https://gitlab.freedesktop.org/wayland/wayland) (Linux-only, runtime-only optional dependency)
 * [WebKitGTK](https://github.com/WebKit/WebKit) (Linux-only, runtime-only optional dependency)
