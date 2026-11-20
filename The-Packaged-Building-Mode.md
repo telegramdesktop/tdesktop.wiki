@@ -62,7 +62,7 @@ To build in the packaged building mode, as of November 20, 2026, you need:
     * [AVIF](https://github.com/AOMediaCodec/libavif) (optional)
     * [HEIF](https://github.com/strukturag/libheif) (optional)
     * [JPEG XL](https://github.com/libjxl/libjxl) (optional)
-* [litehtml](https://github.com/litehtml/litehtml) (always bundled fork as a part of [twidget](https://github.com/TelegramMessenger/twidget))
+* [litehtml](https://github.com/litehtml/litehtml) (required, always bundled fork as a part of [twidget](https://github.com/TelegramMessenger/twidget))
 * [LZ4](https://github.com/lz4/lz4) (falls back to the bundled copy if not found, can be disabled with **DESKTOP_APP_LOTTIE_USE_CACHE**=OFF)
 * [MicroTeX](https://github.com/NanoMichael/MicroTeX) (required, always bundled fork)
 * minizip (part of [zlib](https://github.com/madler/zlib), required)
@@ -76,13 +76,14 @@ To build in the packaged building mode, as of November 20, 2026, you need:
 * [tl-expected](https://github.com/TartanLlama/expected) (required, falls back to the bundled copy if not found)
 * [tlottie](https://github.com/dkaraush/tlottie) (required)
 * [TooManyCooks](https://github.com/tzcnt/TooManyCooks) (Linux-only, falls back to the bundled copy if not found)
-* [QuickJS](https://github.com/quickjs-ng/quickjs) (always bundled via [widget-sandbox](https://github.com/TelegramMessenger/widget-sandbox))
+* [QuickJS](https://github.com/quickjs-ng/quickjs) (required, always bundled via [widget-sandbox](https://github.com/TelegramMessenger/widget-sandbox))
 * [wallet-engine](https://github.com/i582/wallet-engine) (required)
 * [wayland-client](https://gitlab.freedesktop.org/wayland/wayland) (Linux-only, runtime-only optional dependency)
 * [WebKitGTK](https://github.com/WebKit/WebKit) (Linux-only, runtime-only optional dependency)
 * [xcb, xcb-record, xcb-screensaver](https://gitlab.freedesktop.org/xorg/lib/libxcb), [xcb-keysyms](https://gitlab.freedesktop.org/xorg/lib/libxcb-keysyms) (Linux-only, runtime-only optional dependency)
 * [xxHash](https://github.com/Cyan4973/xxHash) (required, falls back to the bundled copy if not found)
 * [zlib](https://github.com/madler/zlib) (required)
+* [zxcvbn-c](https://github.com/tsyrogit/zxcvbn-c) (required, always bundled)
 
 As of October 11, 2021, packaged mode is the default, it's controlled by **DESKTOP_APP_USE_PACKAGED**. Its default value depends on **DESKTOP_APP_SPECIAL_TARGET** that indicates official building mode. That is, you should never override **DESKTOP_APP_SPECIAL_TARGET** default value or you can end up with hardcoded paths, autoupdater and the requesting of private keys you don't have.
 
