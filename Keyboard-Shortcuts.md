@@ -111,7 +111,11 @@
 <!---- Search ------>
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="4" align="center"><b> Search </b></td>
+      <td rowspan="5" align="center"><b> Search </b></td>
+    </tr>
+    <tr>
+      <td> Focus Search Box </td>
+      <td align="center"> Tab </td>
     </tr>
     <tr>
       <td> Search Selected Chat </td>
