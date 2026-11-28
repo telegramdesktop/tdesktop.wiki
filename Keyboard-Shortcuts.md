@@ -18,7 +18,7 @@
 <!-- Chat -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="9" align="center"><b> Chats </b></td>
+      <td rowspan="12" align="center"><b> Chats </b></td>
     </tr>
     <tr>
       <td> In-Chat Navigation </td>
@@ -38,18 +38,30 @@
     </tr>
     <tr>
       <td> Move to the Chat Below </td>
-      <td align="center"> Ctrl + Tab <br> Ctrl + PageDown <br> Alt + ↓ </td>
+      <td align="center"> Ctrl + PageDown <br> Alt + ↓ </td>
     </tr>
     <tr>
       <td> Move to the Chat Above </td>
-      <td align="center"> Ctrl + Shift + Tab <br> Ctrl + PageUp <br> Alt + ↑ </td>
+      <td align="center"> Ctrl + PageUp <br> Alt + ↑ </td>
+    </tr>
+    <tr>
+      <td> Quick Chat Switcher <br> (press Q to close the selected chat) </td>
+      <td align="center"> Ctrl + Tab <br> Ctrl + Shift + Tab </td>
+    </tr>
+    <tr>
+      <td> Show Chat Menu </td>
+      <td align="center"> Ctrl + \ </td>
+    </tr>
+    <tr>
+      <td> Mark Chat as Read </td>
+      <td align="center"> Ctrl + R </td>
     </tr>
     <tr>
       <td> Exit <br> Go Back <br> Cancel Current Action </td>
       <td align="center"> Esc </td>
     </tr>
     <tr>
-      <td> Send File </td>
+      <td> Attach a File </td>
       <td align="center"> Ctrl + O </td>
     </tr>
 <!-- End Chat -->
@@ -57,7 +69,7 @@
 <!-- Folders -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="5" align="center"><b> Folders </b></td>
+      <td rowspan="4" align="center"><b> Folders </b></td>
     </tr>
     <tr>
       <td> Move to the folder below </td>
@@ -69,21 +81,17 @@
     </tr>
     <tr>
       <td> Jump directly to the folder </td>
-      <td align="center"> Ctrl + 1 <br> Ctrl + 2 <br> Ctrl + 3 <br> Ctrl + 4 <br> Ctrl + 5 <br> Ctrl + 6 <br> Ctrl + 7 </td>
-    </tr>
-    <tr>
-      <td> Jump to the last folder </td>
-      <td align="center"> Ctrl + 8 </td>
+      <td align="center"> Ctrl + 1 … 8 </td>
     </tr>
 <!-- End Folders -->
 <!-------------->
 <!-- Messages -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="8" align="center"><b> Messages </b></td>
+      <td rowspan="10" align="center"><b> Messages </b></td>
     </tr>
     <tr>
-      <td> Reply to a Message </td>
+      <td> Reply to Previous Message <br> Reply to Next Message </td>
       <td align="center"> Ctrl + ↑ <br> Ctrl + ↓ </td>
     </tr>
     <tr>
@@ -97,6 +105,18 @@
     <tr>
       <td> Delete Currently Selected Message </td>
       <td align="center"> Delete </td>
+    </tr>
+    <tr>
+      <td> Stash or Restore the Message You're Typing </td>
+      <td align="center"> Ctrl + S </td>
+    </tr>
+    <tr>
+      <td> Paste as Plain Text </td>
+      <td align="center"> Ctrl + Shift + V </td>
+    </tr>
+    <tr>
+      <td> Record Voice Message </td>
+      <td align="center"> Ctrl + R </td>
     </tr>
     <tr>
       <td> Zoom Image/Video In<br> Zoom Image/Video Out </td>
@@ -126,7 +146,7 @@
       <td align="center"> Esc </td>
     </tr>
     <tr>
-      <td> Search Contact </td>
+      <td> Contacts List <br> Search Contact </td>
       <td align="center"> Ctrl + J </td>
     </tr>
 <!---- End Search ------>
@@ -169,7 +189,7 @@
     </tr>
     <tr>
       <td> Jump directly to pinned chat (if there is no folder) </td>
-      <td align="center"> Ctrl + 1 <br> Ctrl + 2 <br> Ctrl + 3 <br> Ctrl + 4 <br> Ctrl + 5</td>
+      <td align="center"> Ctrl + 1 … 8 </td>
     </tr>
     <tr>
       <td> Archived Chat </td>
@@ -180,10 +200,14 @@
 <!--- Windows ----->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="5" align="center"><b> Window Related </b></td>
+      <td rowspan="6" align="center"><b> Window Related </b></td>
     </tr>
     <tr>
-      <td> Minimize to System Tray </td>
+      <td> Show Shortcuts and Gestures </td>
+      <td align="center"> Shift + ? </td>
+    </tr>
+    <tr>
+      <td> Close the Window <br> Minimize to System Tray </td>
       <td align="center"> Ctrl + W <br> Alt + F4 </td>
     </tr>
     <tr>
@@ -203,7 +227,11 @@
 <!-- Selected Text -->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="10" align="center"><b> Selected Text </b></td>
+      <td rowspan="11" align="center"><b> Selected Text </b></td>
+    </tr>
+    <tr>
+      <td> Extend Text Selection </td>
+      <td align="center"> Shift + ← / → </td>
     </tr>
     <tr>
       <td> Bold </td>
@@ -243,10 +271,100 @@
     </tr>
 <!-- End Selected Text -->
 <!----------------------->
+<!-- Media Viewer ------->
+    <tr colspan="3"><td></td></tr>
+    <tr>
+      <td rowspan="16" align="center"><b> Media Viewer </b></td>
+    </tr>
+    <tr>
+      <td> Play or Pause </td>
+      <td align="center"> Space <br> K </td>
+    </tr>
+    <tr>
+      <td> Hold for 2x Speed </td>
+      <td align="center"> Hold Space </td>
+    </tr>
+    <tr>
+      <td> Previous / Next Media </td>
+      <td align="center"> ← / → </td>
+    </tr>
+    <tr>
+      <td> Seek Backward / Forward </td>
+      <td align="center"> J / L <br> ← / → (fullscreen video) </td>
+    </tr>
+    <tr>
+      <td> Jump to 0–90% of the Video (fullscreen video) </td>
+      <td align="center"> 0 … 9 </td>
+    </tr>
+    <tr>
+      <td> Frame-Step While Paused </td>
+      <td align="center"> , / . </td>
+    </tr>
+    <tr>
+      <td> Previous / Next Chapter </td>
+      <td align="center"> Alt + ← / Alt + → </td>
+    </tr>
+    <tr>
+      <td> Toggle Fullscreen Video </td>
+      <td align="center"> Ctrl + F </td>
+    </tr>
+    <tr>
+      <td> Flip Photo Horizontally / Vertically </td>
+      <td align="center"> H / V </td>
+    </tr>
+    <tr>
+      <td> Zoom In or Out </td>
+      <td align="center"> Ctrl + Wheel </td>
+    </tr>
+    <tr>
+      <td> Reset Zoom </td>
+      <td align="center"> Ctrl + 0 </td>
+    </tr>
+    <tr>
+      <td> Save Media </td>
+      <td align="center"> Ctrl + S </td>
+    </tr>
+    <tr>
+      <td> Fit to Screen <br> Toggle Fullscreen </td>
+      <td align="center"> Middle click <br> Double click </td>
+    </tr>
+    <tr>
+      <td> Hold to Speed Up Playback, Drag to Scrub the Speed </td>
+      <td align="center"> Click and hold </td>
+    </tr>
+    <tr>
+      <td> Close the Viewer <br> Exit Fullscreen </td>
+      <td align="center"> Esc </td>
+    </tr>
+<!-- End Media Viewer --->
+<!----------------------->
+<!-- Instant View ------->
+    <tr colspan="3"><td></td></tr>
+    <tr>
+      <td rowspan="5" align="center"><b> Instant View </b></td>
+    </tr>
+    <tr>
+      <td> Zoom the Page </td>
+      <td align="center"> Ctrl + + / Ctrl + − </td>
+    </tr>
+    <tr>
+      <td> Reset Zoom </td>
+      <td align="center"> Ctrl + 0 </td>
+    </tr>
+    <tr>
+      <td> Search the Page </td>
+      <td align="center"> Ctrl + F </td>
+    </tr>
+    <tr>
+      <td> Close Instant View </td>
+      <td align="center"> Esc </td>
+    </tr>
+<!-- End Instant View --->
+<!----------------------->
 <!-- Mouse Shortcuts ---->
     <tr colspan="3"><td></td></tr>
     <tr>
-      <td rowspan="9" align="center"><b> Mouse Shortcuts </b></td>
+      <td rowspan="13" align="center"><b> Mouse Shortcuts </b></td>
     </tr>
     <tr>
       <td> Reply </td>
@@ -255,6 +373,22 @@
     <tr>
       <td> Select Messages </td>
       <td align="center"> Drag outside the messages </td>
+    </tr>
+    <tr>
+      <td> Select Text Instead of Opening Links </td>
+      <td align="center"> Alt + Drag </td>
+    </tr>
+    <tr>
+      <td> Autoscroll the Chat </td>
+      <td align="center"> Middle drag </td>
+    </tr>
+    <tr>
+      <td> Open Chat in a New Window </td>
+      <td align="center"> Ctrl + Click the chat in the list </td>
+    </tr>
+    <tr>
+      <td> Show a Quick Chat Preview </td>
+      <td align="center"> Alt + Click the chat in the list </td>
     </tr>
     <tr>
       <td> Info about Messages </td>
